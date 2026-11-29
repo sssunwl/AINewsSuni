@@ -1,71 +1,84 @@
 {
-  "updated": "2026-11-28 16:39 HKT",
+  "updated": "2026-11-29 16:16 HKT",
   "news": [
     {
-      "title": "Android 的 DIY 小部件帶有一點氛圍編碼的樂趣",
-      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "summary": "除了處理我的日曆之外，我還想讓人工智慧做一件事：告訴我我是否會錯過公車。我需要什麼…",
+      "title": "三星正在測試一項可以改變已拍攝照片角度的功能",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "summary": "Android Authority 在 One UI 9.5 的測試版中發現了程式碼，其中提到了一個名為 Recompose 的功能，該功能可能會讓您改變…",
       "source": "The Verge"
     },
     {
-      "title": "下載：35 歲以下創新者提名已開放，仿生學之窗進入心靈",
-      "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the wor…",
-      "source": "MIT Tech"
+      "title": "人類否認Claude“受過破壞工作的訓練”",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic 一直在努力解決有關該公司聊天機器人 Claude 破壞某些類型工作的指控。",
+      "source": "TechCrunch"
     },
     {
-      "title": "我們的 2027 年 35 歲以下創新者競賽現已開放",
-      "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-      "summary": "每年，《麻省理工科技評論》的編輯都會選出 35 位世界頂尖的年輕科學家、企業家和發明家…",
-      "source": "MIT Tech"
+      "title": "OpenAI 的新反訴指控蘋果“非法向供應商施壓”",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "今年夏天蘋果起訴 OpenAI 後，OpenAI 也發起反訴予以回擊。",
+      "source": "TechCrunch"
     },
     {
-      "title": "尖端義肢如何幫助探索人類思維",
-      "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-      "summary": "在過去的幾周里，我一直在與亞歷山大（阿維）戴維森交談。 Avi 有很多值得注意的事情。 ……",
-      "source": "MIT Tech"
+      "title": "Sakana AI 執行長表示，其本土模型不僅關乎日本國家安全",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "summary": "Sakana AI 旨在透過本土人工智慧模式增強日本的產業競爭力。",
+      "source": "TechCrunch"
     }
   ],
   "tools": [
     {
-      "title": "空調室 (airoom)",
-      "link": "https://www.producthunt.com/products/airoom",
-      "desc": "為您的 Claude Code 代理提供的開源控制室關聯",
-      "title_en": "airoom"
+      "title": "GLM-5.4",
+      "link": "https://www.producthunt.com/products/z-ai",
+      "desc": "Z.ai 的第一個循環變壓器，專為編碼而設計關聯",
+      "title_en": "GLM-5.4"
     },
     {
-      "title": "腸道檢查 (gutcheck)",
-      "link": "https://www.producthunt.com/products/gutcheck-2",
-      "desc": "Check your gut against the internet, inside Claude Code Discussion | Link",
-      "title_en": "gutcheck"
+      "title": "助理 (Aide)",
+      "link": "https://www.producthunt.com/products/aide-4",
+      "desc": "Mac 版極簡活動監視器討論 |關聯",
+      "title_en": "Aide"
     },
     {
-      "title": "保留智商 (RetainIQ)",
-      "link": "https://www.producthunt.com/products/retainiq-2",
-      "desc": "了解哪些客戶需要關注、原因以及下一步該做什麼 討論 |關聯",
-      "title_en": "RetainIQ"
+      "title": "代理商內容 (ContentIn for Agents)",
+      "link": "https://www.producthunt.com/products/contentin",
+      "desc": "從 Claude 或 ChatGPT 安排 LinkedIn 帖子，免費討論 |關聯",
+      "title_en": "ContentIn for Agents"
     },
     {
-      "title": "堆疊追蹤 (Stacktrace)",
-      "link": "https://www.producthunt.com/products/stacktrace",
-      "desc": "AI 代理的即時轉向和護欄討論 |關聯",
-      "title_en": "Stacktrace"
+      "title": "醇厚 (mellow)",
+      "link": "https://www.producthunt.com/products/mellow-9",
+      "desc": "打電話給 AI 朋友並練習說 8 種語言 討論 |關聯",
+      "title_en": "mellow"
     },
     {
-      "title": "星火人工智慧 (Spark AI)",
-      "link": "https://www.producthunt.com/products/spark-ai-7",
-      "desc": "AI-native permitting & diligence services for data centers Discussion | Link",
-      "title_en": "Spark AI"
+      "title": "廣告新郎 (AdsGroom)",
+      "link": "https://www.producthunt.com/products/adsgroom",
+      "desc": "利用 AI 推出元廣告和 Google 搜尋廣告討論 |關聯",
+      "title_en": "AdsGroom"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
-  "major": [],
+  "major": [
+    {
+      "title": "人類否認Claude“受過破壞工作的訓練”",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic 一直在努力解決有關該公司聊天機器人 Claude 破壞某些類型工作的指控。",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "OpenAI 的新反訴指控蘋果“非法向供應商施壓”",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "今年夏天蘋果起訴 OpenAI 後，OpenAI 也發起反訴予以回擊。",
+      "source": "TechCrunch"
+    }
+  ],
   "pick": {
-    "title": "Android 的 DIY 小部件帶有一點氛圍編碼的樂趣",
-    "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-    "summary": "除了處理我的日曆之外，我還想讓人工智慧做一件事：告訴我我是否會錯過公車。我需要什麼…",
-    "source": "The Verge"
+    "title": "人類否認Claude“受過破壞工作的訓練”",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "summary": "Anthropic 一直在努力解決有關該公司聊天機器人 Claude 破壞某些類型工作的指控。",
+    "source": "TechCrunch"
   },
   "steve_ideas": [],
   "history": {
@@ -18587,6 +18600,89 @@
         "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
         "summary": "除了處理我的日曆之外，我還想讓人工智慧做一件事：告訴我我是否會錯過公車。我需要什麼…",
         "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-11-29": {
+      "news": [
+        {
+          "title": "三星正在測試一項可以改變已拍攝照片角度的功能",
+          "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+          "summary": "Android Authority 在 One UI 9.5 的測試版中發現了程式碼，其中提到了一個名為 Recompose 的功能，該功能可能會讓您改變…",
+          "source": "The Verge"
+        },
+        {
+          "title": "人類否認Claude“受過破壞工作的訓練”",
+          "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "summary": "Anthropic 一直在努力解決有關該公司聊天機器人 Claude 破壞某些類型工作的指控。",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "OpenAI 的新反訴指控蘋果“非法向供應商施壓”",
+          "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "summary": "今年夏天蘋果起訴 OpenAI 後，OpenAI 也發起反訴予以回擊。",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Sakana AI 執行長表示，其本土模型不僅關乎日本國家安全",
+          "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "summary": "Sakana AI 旨在透過本土人工智慧模式增強日本的產業競爭力。",
+          "source": "TechCrunch"
+        }
+      ],
+      "tools": [
+        {
+          "title": "GLM-5.4",
+          "link": "https://www.producthunt.com/products/z-ai",
+          "desc": "Z.ai 的第一個循環變壓器，專為編碼而設計關聯",
+          "title_en": "GLM-5.4"
+        },
+        {
+          "title": "助理 (Aide)",
+          "link": "https://www.producthunt.com/products/aide-4",
+          "desc": "Mac 版極簡活動監視器討論 |關聯",
+          "title_en": "Aide"
+        },
+        {
+          "title": "代理商內容 (ContentIn for Agents)",
+          "link": "https://www.producthunt.com/products/contentin",
+          "desc": "從 Claude 或 ChatGPT 安排 LinkedIn 帖子，免費討論 |關聯",
+          "title_en": "ContentIn for Agents"
+        },
+        {
+          "title": "醇厚 (mellow)",
+          "link": "https://www.producthunt.com/products/mellow-9",
+          "desc": "打電話給 AI 朋友並練習說 8 種語言 討論 |關聯",
+          "title_en": "mellow"
+        },
+        {
+          "title": "廣告新郎 (AdsGroom)",
+          "link": "https://www.producthunt.com/products/adsgroom",
+          "desc": "利用 AI 推出元廣告和 Google 搜尋廣告討論 |關聯",
+          "title_en": "AdsGroom"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "人類否認Claude“受過破壞工作的訓練”",
+          "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "summary": "Anthropic 一直在努力解決有關該公司聊天機器人 Claude 破壞某些類型工作的指控。",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "OpenAI 的新反訴指控蘋果“非法向供應商施壓”",
+          "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "summary": "今年夏天蘋果起訴 OpenAI 後，OpenAI 也發起反訴予以回擊。",
+          "source": "TechCrunch"
+        }
+      ],
+      "pick": {
+        "title": "人類否認Claude“受過破壞工作的訓練”",
+        "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "summary": "Anthropic 一直在努力解決有關該公司聊天機器人 Claude 破壞某些類型工作的指控。",
+        "source": "TechCrunch"
       },
       "steve_ideas": []
     }
