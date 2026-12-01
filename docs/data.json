@@ -1,70 +1,113 @@
 {
-  "updated": "2026-11-30 17:24 HKT",
+  "updated": "2026-12-02 00:58 HKT",
   "news": [
     {
-      "title": "黃仁勳定於本週在國會作證",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "summary": "英偉達時斷時續的執行長定於本週在國會兩院作證。 Nvidia 總法律顧問...",
+      "title": "閱讀黃仁勳在國會的開場白：“我犯了嚴重的錯誤”",
+      "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "summary": "英偉達執行長黃仁勳表示，在他與愛麗絲·黃的「互動」過程中，他「不相信」黃愛麗是間諜或中國資產…",
       "source": "The Verge"
     },
     {
-      "title": "從智慧隱形眼鏡到智慧繃帶，科技離人體越來越近",
-      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "summary": "兩家新創公司正在探索穿戴式科技的下一個前沿領域，將電子產品直接帶入人眼…",
-      "source": "TechCrunch"
+      "title": "Nvidia 公佈了專為 SpaceX 衛星設計的人工智慧伺服器，該衛星將於明年發射",
+      "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "summary": "Nvidia 表示，它與 SpaceX 合作共同設計了一個新的 Kyber Galaxy AI 伺服器設置，可以連接 72 個 Nvidia Rubin GPU…",
+      "source": "The Verge"
     },
     {
-      "title": "無論你用人工智慧做什麼，都不要用它來秘密記錄你的日期",
-      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "summary": "一位對沖基金經理人如此沉迷於優化他對浪漫的追求，以至於他秘密地記錄了他的約會。",
-      "source": "TechCrunch"
+      "title": "由於 AI 氾濫，Valve 取消了獨立遊戲展示",
+      "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "summary": "Valve 取消了原定於 2027 年 2 月舉行的 Steam Next Fest 活動，因為它很難容納“實質…”",
+      "source": "The Verge"
     },
     {
-      "title": "Lovable 和 Replit 的印度競爭對手 Rocket 即將關閉",
-      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "summary": "在 Accel 和 Salesforce Ventures 的支持下，Rocket 表示，在投資者取消專案後，它只剩下幾個月的時間了…",
-      "source": "TechCrunch"
+      "title": "Anthropic 表示其人工智慧並未違反目前的加密標準",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "summary": "週日清晨（或週六深夜），Anthropic 軟體工程師 Steve Weis 在 X 上發布了一條神秘消息：「Cr…",
+      "source": "The Verge"
+    },
+    {
+      "title": "美國大學理事會表示 SAT 考生資料在人工智慧的幫助下被洩露",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "summary": "大學理事會表示，它遭遇了資料洩露，暴露了學生和公關人員的姓名和電子郵件地址…",
+      "source": "The Verge"
+    },
+    {
+      "title": "OpenAI 反訴蘋果涉嫌竊取商業機密",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "summary": "幾個月前，蘋果起訴 OpenAI 涉嫌竊取商業機密，現在 OpenAI 做出了回應，聲稱 App...",
+      "source": "The Verge"
+    },
+    {
+      "title": "蘋果透過與多家新聞出版商達成許可協議來改善 Siri 人工智慧的反應",
+      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "summary": "繼 Meta、Anthropic 和 OpenAI 等公司之後，蘋果今天也宣布與幾家公司建立「商業合作夥伴關係」…",
+      "source": "The Verge"
+    },
+    {
+      "title": "Anthropic 的執行長仍在呼籲有人給人工智慧踩煞車",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "summary": "Anthropic 執行長 Dario Amodei 再次呼籲放慢人工智慧開發速度，儘管該公司繼續發布…",
+      "source": "The Verge"
     }
   ],
   "tools": [
     {
-      "title": "AEO體 (AEOsome)",
-      "link": "https://www.producthunt.com/products/aeosome",
-      "desc": "幫助商店獲得AI推薦的產品討論|關聯",
-      "title_en": "AEOsome"
+      "title": "RELAI 代理評估循環 (RELAI Agent Eval Loop)",
+      "link": "https://www.producthunt.com/products/relai-agent-eval-loop",
+      "desc": "Make your coding agent measurably better at your codebase Discussion | Link",
+      "title_en": "RELAI Agent Eval Loop"
     },
     {
-      "title": "桌面安裝 (DeskFit)",
-      "link": "https://www.producthunt.com/products/deskfit",
-      "desc": "您的人工智慧運動警報和問責應用程式關聯",
-      "title_en": "DeskFit"
+      "title": "一 (One)",
+      "link": "https://www.producthunt.com/products/one-11",
+      "desc": "人工智慧代理的信任層討論 |關聯",
+      "title_en": "One"
     },
     {
-      "title": "獎杯2.0 (Trophy 2.0)",
-      "link": "https://www.producthunt.com/products/trophy-1-0",
-      "desc": "消費者應用程式的人工智慧生命週期行銷代理討論 |關聯",
-      "title_en": "Trophy 2.0"
+      "title": "印巴 (Inba)",
+      "link": "https://www.producthunt.com/products/inba",
+      "desc": "群聊，您的 AI 代理可以共享上下文 討論 |關聯",
+      "title_en": "Inba"
     },
     {
-      "title": "法斯特 (fastn)",
-      "link": "https://www.producthunt.com/products/fastn-ai",
-      "desc": "AI 代理建立您的客戶可以自訂的整合關聯",
-      "title_en": "fastn"
+      "title": "人類+ (Human+)",
+      "link": "https://www.producthunt.com/products/human-6",
+      "desc": "用於銷售、管理和困難對話的人工智慧角色扮演。討論 |關聯",
+      "title_en": "Human+"
     },
     {
-      "title": "科維奧2.0 (Kogvio 2.0)",
-      "link": "https://www.producthunt.com/products/kogvio",
-      "desc": "全系統AI視覺副駕駛討論|關聯",
-      "title_en": "Kogvio 2.0"
+      "title": "按鍵膏 (keypaste)",
+      "link": "https://www.producthunt.com/products/keypaste-2",
+      "desc": "密碼、金鑰和 AI 代理存取位於您擁有的一個檔案中關聯",
+      "title_en": "keypaste"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
-  "major": [],
+  "major": [
+    {
+      "title": "Anthropic 表示其人工智慧並未違反目前的加密標準",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "summary": "週日清晨（或週六深夜），Anthropic 軟體工程師 Steve Weis 在 X 上發布了一條神秘消息：「Cr…",
+      "source": "The Verge"
+    },
+    {
+      "title": "OpenAI 反訴蘋果涉嫌竊取商業機密",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "summary": "幾個月前，蘋果起訴 OpenAI 涉嫌竊取商業機密，現在 OpenAI 做出了回應，聲稱 App...",
+      "source": "The Verge"
+    },
+    {
+      "title": "蘋果透過與多家新聞出版商達成許可協議來改善 Siri 人工智慧的反應",
+      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "summary": "繼 Meta、Anthropic 和 OpenAI 等公司之後，蘋果今天也宣布與幾家公司建立「商業合作夥伴關係」…",
+      "source": "The Verge"
+    }
+  ],
   "pick": {
-    "title": "黃仁勳定於本週在國會作證",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-    "summary": "英偉達時斷時續的執行長定於本週在國會兩院作證。 Nvidia 總法律顧問...",
+    "title": "Anthropic 表示其人工智慧並未違反目前的加密標準",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+    "summary": "週日清晨（或週六深夜），Anthropic 軟體工程師 Steve Weis 在 X 上發布了一條神秘消息：「Cr…",
     "source": "The Verge"
   },
   "steve_ideas": [],
@@ -18739,6 +18782,119 @@
         "title": "黃仁勳定於本週在國會作證",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
         "summary": "英偉達時斷時續的執行長定於本週在國會兩院作證。 Nvidia 總法律顧問...",
+        "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-02": {
+      "news": [
+        {
+          "title": "閱讀黃仁勳在國會的開場白：“我犯了嚴重的錯誤”",
+          "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+          "summary": "英偉達執行長黃仁勳表示，在他與愛麗絲·黃的「互動」過程中，他「不相信」黃愛麗是間諜或中國資產…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Nvidia 公佈了專為 SpaceX 衛星設計的人工智慧伺服器，該衛星將於明年發射",
+          "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+          "summary": "Nvidia 表示，它與 SpaceX 合作共同設計了一個新的 Kyber Galaxy AI 伺服器設置，可以連接 72 個 Nvidia Rubin GPU…",
+          "source": "The Verge"
+        },
+        {
+          "title": "由於 AI 氾濫，Valve 取消了獨立遊戲展示",
+          "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+          "summary": "Valve 取消了原定於 2027 年 2 月舉行的 Steam Next Fest 活動，因為它很難容納“實質…”",
+          "source": "The Verge"
+        },
+        {
+          "title": "Anthropic 表示其人工智慧並未違反目前的加密標準",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "summary": "週日清晨（或週六深夜），Anthropic 軟體工程師 Steve Weis 在 X 上發布了一條神秘消息：「Cr…",
+          "source": "The Verge"
+        },
+        {
+          "title": "美國大學理事會表示 SAT 考生資料在人工智慧的幫助下被洩露",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+          "summary": "大學理事會表示，它遭遇了資料洩露，暴露了學生和公關人員的姓名和電子郵件地址…",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI 反訴蘋果涉嫌竊取商業機密",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "summary": "幾個月前，蘋果起訴 OpenAI 涉嫌竊取商業機密，現在 OpenAI 做出了回應，聲稱 App...",
+          "source": "The Verge"
+        },
+        {
+          "title": "蘋果透過與多家新聞出版商達成許可協議來改善 Siri 人工智慧的反應",
+          "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+          "summary": "繼 Meta、Anthropic 和 OpenAI 等公司之後，蘋果今天也宣布與幾家公司建立「商業合作夥伴關係」…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Anthropic 的執行長仍在呼籲有人給人工智慧踩煞車",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "summary": "Anthropic 執行長 Dario Amodei 再次呼籲放慢人工智慧開發速度，儘管該公司繼續發布…",
+          "source": "The Verge"
+        }
+      ],
+      "tools": [
+        {
+          "title": "RELAI 代理評估循環 (RELAI Agent Eval Loop)",
+          "link": "https://www.producthunt.com/products/relai-agent-eval-loop",
+          "desc": "Make your coding agent measurably better at your codebase Discussion | Link",
+          "title_en": "RELAI Agent Eval Loop"
+        },
+        {
+          "title": "一 (One)",
+          "link": "https://www.producthunt.com/products/one-11",
+          "desc": "人工智慧代理的信任層討論 |關聯",
+          "title_en": "One"
+        },
+        {
+          "title": "印巴 (Inba)",
+          "link": "https://www.producthunt.com/products/inba",
+          "desc": "群聊，您的 AI 代理可以共享上下文 討論 |關聯",
+          "title_en": "Inba"
+        },
+        {
+          "title": "人類+ (Human+)",
+          "link": "https://www.producthunt.com/products/human-6",
+          "desc": "用於銷售、管理和困難對話的人工智慧角色扮演。討論 |關聯",
+          "title_en": "Human+"
+        },
+        {
+          "title": "按鍵膏 (keypaste)",
+          "link": "https://www.producthunt.com/products/keypaste-2",
+          "desc": "密碼、金鑰和 AI 代理存取位於您擁有的一個檔案中關聯",
+          "title_en": "keypaste"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "Anthropic 表示其人工智慧並未違反目前的加密標準",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "summary": "週日清晨（或週六深夜），Anthropic 軟體工程師 Steve Weis 在 X 上發布了一條神秘消息：「Cr…",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI 反訴蘋果涉嫌竊取商業機密",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "summary": "幾個月前，蘋果起訴 OpenAI 涉嫌竊取商業機密，現在 OpenAI 做出了回應，聲稱 App...",
+          "source": "The Verge"
+        },
+        {
+          "title": "蘋果透過與多家新聞出版商達成許可協議來改善 Siri 人工智慧的反應",
+          "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+          "summary": "繼 Meta、Anthropic 和 OpenAI 等公司之後，蘋果今天也宣布與幾家公司建立「商業合作夥伴關係」…",
+          "source": "The Verge"
+        }
+      ],
+      "pick": {
+        "title": "Anthropic 表示其人工智慧並未違反目前的加密標準",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+        "summary": "週日清晨（或週六深夜），Anthropic 軟體工程師 Steve Weis 在 X 上發布了一條神秘消息：「Cr…",
         "source": "The Verge"
       },
       "steve_ideas": []
