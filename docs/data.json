@@ -1,120 +1,107 @@
 {
-  "updated": "2026-12-03 06:21 HKT",
+  "updated": "2026-12-04 09:42 HKT",
   "news": [
     {
-      "title": "Google表示，其新的 Gemini 4 語音模型速度更快，並且可以在你說話之前說話",
-      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "summary": "谷歌正在推出 Gemini 4 Live，這是其語音人工智慧模型的最新版本，該公司稱該模型可以響應三次…",
+      "title": "矽谷，這是你的王嗎？",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "summary": "你知道，很多人工智慧支持者告訴我，黃仁勳是一位不可或缺的天才，Nvidia——不，整個…",
       "source": "The Verge"
     },
     {
-      "title": "Instagram 禁止推薦“未標記的真實人工智慧內容”",
-      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "summary": "Meta 正在引入新規則，以幫助 Instagram 和 Facebook 用戶避免在他們的 feed 中看到未經處理的 AI 假貨。",
+      "title": "關於加密人工智慧末日的謠言不斷出現",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "summary": "警告已經變得可怕。 Cloudflare 執行長 Matthew Prince 在 X 上寫道：“不要忽視這一點。不要低估它。”",
       "source": "The Verge"
     },
     {
-      "title": "OpenAI 剛剛將 Dots 的成本每月降低了 80 美元",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "summary": "該公司宣布，OpenAI 的 Dots AI 代理商將從今天開始在 ChatGPT 的每月 20 美元的 Plus 套餐中提供。哦…",
+      "title": "OpenAI 因其氣候污染而遭到人權投訴",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "summary": "OpenAI 未能防止能源消耗大的人工智慧資料中心對氣候的影響所帶來的「人權損害」…",
       "source": "The Verge"
     },
     {
-      "title": "Google 讓您在搜尋、發現和 AI 模式下更輕鬆地找到您喜愛的網站",
-      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-      "summary": "谷歌正在推出搜尋更新，旨在顯示更多您喜歡的網站，並幫助發布商了解…的頻率。",
+      "title": "谷歌推出新遊戲製作工具，可與人工智慧“共同創造”",
+      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "summary": "谷歌宣布推出一款名為 Pillowfort 的新實驗性人工智慧遊戲製作工具，旨在「與人工智慧共同創造」…",
       "source": "The Verge"
     },
     {
-      "title": "國會會因為體育因素追捕黃仁勳嗎？",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-      "summary": "在我看來，矽谷決定追求「偉人」的競爭理論在策略上是相當愚蠢的…",
+      "title": "我的人工智慧購物代理在黑色星期五讓我失望了",
+      "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "summary": "在假期購物季到來之前，科技公司推出了面向消費者的機器人，可以讀取一個人的…",
       "source": "The Verge"
     },
     {
-      "title": "谷歌將允許你選擇退出人工智慧培訓而不會失去你的搜尋歷史記錄",
-      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "summary": "Google正在推出一項新設置，讓你可以阻止其人工智慧模型對你的活動進行訓練，而無需關閉...",
+      "title": "LinkedIn 仍然有大量人工智慧帖子",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "summary": "人工智慧內容檢測公司 GPTZero 表示，其結果顯示了其檢測到的 LinkedIn 貼文中書面內容的百分比…",
       "source": "The Verge"
     },
     {
-      "title": "Anthropic 似乎準備好結束隱私——然後它的研究就放棄了",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "summary": "幾天來，人工智慧世界的謠言一直猖獗——不是關於所謂的中國間諜或大規模首次公開募股，而是…",
+      "title": "亞馬遜禁止教導孩子束縛和尋找刀具的人工智慧玩具",
+      "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropr…",
       "source": "The Verge"
     },
     {
-      "title": "據報道，谷歌計劃利用人工智慧「從根本上改變」搜索",
-      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "summary": "谷歌計劃將搜尋變成一個“個人知識代理”，它了解你的興趣，並可以根據你的行為採取行動…",
+      "title": "人工智慧加密風險警告後比特幣價格暴跌",
+      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "summary": "在亞馬遜、Anthropic、蘋果、Google、OpenAI、微軟、Cloudflare 和甲骨文之後，比特幣價格跌至兩年低點…",
       "source": "The Verge"
     }
   ],
   "tools": [
     {
-      "title": "威洛斯2.0 (Wellows 2.0)",
-      "link": "https://www.producthunt.com/products/wellows-3",
-      "desc": "在 ChatGPT 和 Google AI 中被引用，並保持被引用 討論 |關聯",
-      "title_en": "Wellows 2.0"
+      "title": "運動員數據MCP (athletedata MCP)",
+      "link": "https://www.producthunt.com/products/athletedata-mcp",
+      "desc": "Garmin、WHOOP 和 40 多個應用程序，全部在 Claude 和 ChatGPT 內關聯",
+      "title_en": "athletedata MCP"
     },
     {
-      "title": "滾刀船員 (HobCrew)",
-      "link": "https://www.producthunt.com/products/hobcrew",
-      "desc": "日常工作的現成人工智慧團隊 討論 |關聯",
-      "title_en": "HobCrew"
+      "title": "Rook 代理保證 (Rook for Agent Assurance)",
+      "link": "https://www.producthunt.com/products/lambdatest",
+      "desc": "跨工作流程、工具和操作測試您的 AI 代理關聯",
+      "title_en": "Rook for Agent Assurance"
     },
     {
-      "title": "亞馬遜爾格 (Amazon Ergo)",
-      "link": "https://www.producthunt.com/products/amazon-ergo",
-      "desc": "亞馬遜的開放權重編碼 AI 速度超過 400 個代幣/秒 討論 |關聯",
-      "title_en": "Amazon Ergo"
+      "title": "背景 (Backdrop)",
+      "link": "https://www.producthunt.com/products/backdrop",
+      "desc": "為任何工作流程建立人工智慧同事關聯",
+      "title_en": "Backdrop"
     },
     {
-      "title": "本地英雄.ai (Localhero.ai)",
-      "link": "https://www.producthunt.com/products/localhero-ai",
-      "desc": "讓您的應用程式支援多種語言關聯",
-      "title_en": "Localhero.ai"
+      "title": "威羅人工智慧 (Wiro AI)",
+      "link": "https://www.producthunt.com/products/wiro-ai",
+      "desc": "人工智慧代理用自己的電腦完成您外包的工作關聯",
+      "title_en": "Wiro AI"
     },
     {
-      "title": "星期五 (Friday)",
-      "link": "https://www.producthunt.com/products/friday-work",
-      "desc": "Claude·科德寫的。食品法典委員會對其進行了審查。你運送它。討論 |關聯",
-      "title_en": "Friday"
+      "title": "瓦庫代理 (Waku Agent)",
+      "link": "https://www.producthunt.com/products/waku-one",
+      "desc": "在手機上說一次，每個人工智慧代理都會記住關聯",
+      "title_en": "Waku Agent"
     }
   ],
-  "suniverse_news": [
-    {
-      "title": "Instagram 禁止推薦“未標記的真實人工智慧內容”",
-      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "summary": "Meta 正在引入新規則，以幫助 Instagram 和 Facebook 用戶避免在他們的 feed 中看到未經處理的 AI 假貨。",
-      "source": "The Verge"
-    }
-  ],
+  "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "Google表示，其新的 Gemini 4 語音模型速度更快，並且可以在你說話之前說話",
-      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "summary": "谷歌正在推出 Gemini 4 Live，這是其語音人工智慧模型的最新版本，該公司稱該模型可以響應三次…",
+      "title": "OpenAI 因其氣候污染而遭到人權投訴",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "summary": "OpenAI 未能防止能源消耗大的人工智慧資料中心對氣候的影響所帶來的「人權損害」…",
       "source": "The Verge"
     },
     {
-      "title": "OpenAI 剛剛將 Dots 的成本每月降低了 80 美元",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "summary": "該公司宣布，OpenAI 的 Dots AI 代理商將從今天開始在 ChatGPT 的每月 20 美元的 Plus 套餐中提供。哦…",
-      "source": "The Verge"
-    },
-    {
-      "title": "Anthropic 似乎準備好結束隱私——然後它的研究就放棄了",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "summary": "幾天來，人工智慧世界的謠言一直猖獗——不是關於所謂的中國間諜或大規模首次公開募股，而是…",
+      "title": "人工智慧加密風險警告後比特幣價格暴跌",
+      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "summary": "在亞馬遜、Anthropic、蘋果、Google、OpenAI、微軟、Cloudflare 和甲骨文之後，比特幣價格跌至兩年低點…",
       "source": "The Verge"
     }
   ],
   "pick": {
-    "title": "Google表示，其新的 Gemini 4 語音模型速度更快，並且可以在你說話之前說話",
-    "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-    "summary": "谷歌正在推出 Gemini 4 Live，這是其語音人工智慧模型的最新版本，該公司稱該模型可以響應三次…",
+    "title": "OpenAI 因其氣候污染而遭到人權投訴",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "summary": "OpenAI 未能防止能源消耗大的人工智慧資料中心對氣候的影響所帶來的「人權損害」…",
     "source": "The Verge"
   },
   "steve_ideas": [],
@@ -19022,6 +19009,113 @@
         "title": "Google表示，其新的 Gemini 4 語音模型速度更快，並且可以在你說話之前說話",
         "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
         "summary": "谷歌正在推出 Gemini 4 Live，這是其語音人工智慧模型的最新版本，該公司稱該模型可以響應三次…",
+        "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-04": {
+      "news": [
+        {
+          "title": "矽谷，這是你的王嗎？",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+          "summary": "你知道，很多人工智慧支持者告訴我，黃仁勳是一位不可或缺的天才，Nvidia——不，整個…",
+          "source": "The Verge"
+        },
+        {
+          "title": "關於加密人工智慧末日的謠言不斷出現",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+          "summary": "警告已經變得可怕。 Cloudflare 執行長 Matthew Prince 在 X 上寫道：“不要忽視這一點。不要低估它。”",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI 因其氣候污染而遭到人權投訴",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+          "summary": "OpenAI 未能防止能源消耗大的人工智慧資料中心對氣候的影響所帶來的「人權損害」…",
+          "source": "The Verge"
+        },
+        {
+          "title": "谷歌推出新遊戲製作工具，可與人工智慧“共同創造”",
+          "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+          "summary": "谷歌宣布推出一款名為 Pillowfort 的新實驗性人工智慧遊戲製作工具，旨在「與人工智慧共同創造」…",
+          "source": "The Verge"
+        },
+        {
+          "title": "我的人工智慧購物代理在黑色星期五讓我失望了",
+          "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+          "summary": "在假期購物季到來之前，科技公司推出了面向消費者的機器人，可以讀取一個人的…",
+          "source": "The Verge"
+        },
+        {
+          "title": "LinkedIn 仍然有大量人工智慧帖子",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+          "summary": "人工智慧內容檢測公司 GPTZero 表示，其結果顯示了其檢測到的 LinkedIn 貼文中書面內容的百分比…",
+          "source": "The Verge"
+        },
+        {
+          "title": "亞馬遜禁止教導孩子束縛和尋找刀具的人工智慧玩具",
+          "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+          "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropr…",
+          "source": "The Verge"
+        },
+        {
+          "title": "人工智慧加密風險警告後比特幣價格暴跌",
+          "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+          "summary": "在亞馬遜、Anthropic、蘋果、Google、OpenAI、微軟、Cloudflare 和甲骨文之後，比特幣價格跌至兩年低點…",
+          "source": "The Verge"
+        }
+      ],
+      "tools": [
+        {
+          "title": "運動員數據MCP (athletedata MCP)",
+          "link": "https://www.producthunt.com/products/athletedata-mcp",
+          "desc": "Garmin、WHOOP 和 40 多個應用程序，全部在 Claude 和 ChatGPT 內關聯",
+          "title_en": "athletedata MCP"
+        },
+        {
+          "title": "Rook 代理保證 (Rook for Agent Assurance)",
+          "link": "https://www.producthunt.com/products/lambdatest",
+          "desc": "跨工作流程、工具和操作測試您的 AI 代理關聯",
+          "title_en": "Rook for Agent Assurance"
+        },
+        {
+          "title": "背景 (Backdrop)",
+          "link": "https://www.producthunt.com/products/backdrop",
+          "desc": "為任何工作流程建立人工智慧同事關聯",
+          "title_en": "Backdrop"
+        },
+        {
+          "title": "威羅人工智慧 (Wiro AI)",
+          "link": "https://www.producthunt.com/products/wiro-ai",
+          "desc": "人工智慧代理用自己的電腦完成您外包的工作關聯",
+          "title_en": "Wiro AI"
+        },
+        {
+          "title": "瓦庫代理 (Waku Agent)",
+          "link": "https://www.producthunt.com/products/waku-one",
+          "desc": "在手機上說一次，每個人工智慧代理都會記住關聯",
+          "title_en": "Waku Agent"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "OpenAI 因其氣候污染而遭到人權投訴",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+          "summary": "OpenAI 未能防止能源消耗大的人工智慧資料中心對氣候的影響所帶來的「人權損害」…",
+          "source": "The Verge"
+        },
+        {
+          "title": "人工智慧加密風險警告後比特幣價格暴跌",
+          "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+          "summary": "在亞馬遜、Anthropic、蘋果、Google、OpenAI、微軟、Cloudflare 和甲骨文之後，比特幣價格跌至兩年低點…",
+          "source": "The Verge"
+        }
+      ],
+      "pick": {
+        "title": "OpenAI 因其氣候污染而遭到人權投訴",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "summary": "OpenAI 未能防止能源消耗大的人工智慧資料中心對氣候的影響所帶來的「人權損害」…",
         "source": "The Verge"
       },
       "steve_ideas": []
