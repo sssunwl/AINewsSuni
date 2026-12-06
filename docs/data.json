@@ -1,108 +1,103 @@
 {
-  "updated": "2026-12-05 16:44 HKT",
+  "updated": "2026-12-06 16:30 HKT",
   "news": [
     {
-      "title": "川普對黃仁勳態度反覆無常──真的是這樣嗎？",
-      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "summary": "唐納德·特朗普總統暫時支持陷入困境的英偉達首席執行官黃仁勳。周五早上，经过黄两天的……",
+      "title": "布魯克林藝術空間在舉辦 Palantir 假日派對後面臨強烈反對",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "summary": "位於布魯克林雷德胡克的非營利藝術場所先鋒作品 (Pioneer Works) 正面臨強烈反對，並被迫道歉…",
       "source": "The Verge"
     },
     {
-      "title": "DoorDash 系統被「自動化人工智慧工具」攻擊",
-      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "summary": "DoorDash 披露了一起資料外洩事件，該事件導致其用戶的地址和聯絡資訊在遭受駭客襲擊後暴露。",
+      "title": "OpenAI 和 Anthropic 發現網路密碼學的“弱點”",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，稱他們已經分別發現了密碼學中的弱點…",
       "source": "The Verge"
     },
     {
-      "title": "人工智慧影片現在可以重構現實，讓辨別真實情況變得比以往更加困難",
-      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "summary": "人工智慧產生的影片不是真實的。但是，對於一個以真實鏡頭開頭、向你展示真實人物的視頻，你會有什麼感覺…",
+      "title": "與奧德賽執行長奧利佛·卡梅倫一起訓練你的機器人",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "summary": "今天我們有一個有趣的 Decoder 節目 - 我們在 AWS re:Invent 會議上與 Oliver Cameron 進行了現場錄音。他是…",
       "source": "The Verge"
     },
     {
-      "title": "在新的 SEC 文件中，隨著黃的調查繼續進行，英偉達指責自己的老闆",
-      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "summary": "在解釋其季度報告為何遲到時，該公司指出了「高層基調」的問題。",
+      "title": "OpenAI 和 Anthropic 表示新發現的加密漏洞“並不是直接威脅”",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，討論了最近的研究，這些研究顯然引起了聯邦安全局的警覺…",
       "source": "TechCrunch"
     },
     {
-      "title": "據報道 OpenAI 年化收入徘徊在 $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "summary": "據報道，該季度收入停滯不前，但該公司的兩種新前沿模式也存在計費問題…",
+      "title": "YouTube 表示將取消訂閱付費中的「全人工智慧」曲目",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube 並沒有刪除或完全取消人工智慧產生的音樂。",
       "source": "TechCrunch"
     },
     {
-      "title": "台積電為亞利桑那州工廠增資 100B 美元，因為每個人都渴望晶片",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "summary": "你想要籌碼嗎？台積電將再投資 1000 億美元建設位於亞利桑那州的新晶片工廠。",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "阿波羅研究公司高層表示，OpenAI 正在限制其獨立評估人員",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "summary": "OpenAI 在其實驗室中託管獨立評估員的試點已經遭到投訴。",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "黃仁勳的證詞讓英偉達的爛攤子變得更大了",
-      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "summary": "黃仁勳前往國會山莊阻止了晶片走私事件，但效果卻適得其反。",
+      "title": "黃仁勳不記得了",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "英偉達執行長黃仁勳在閉門大會期間說了 138 次「我不記得」和 122 次「我不知道」…",
       "source": "TechCrunch"
     }
   ],
   "tools": [
     {
+      "title": "間諜作品 (Spyfolio)",
+      "link": "https://www.producthunt.com/products/spyfolio",
+      "desc": "SaaS 競爭對手分析及 48 小時電子郵件更新關聯",
+      "title_en": "Spyfolio"
+    },
+    {
+      "title": "Google Pillowfort",
+      "link": "https://www.producthunt.com/products/google",
+      "desc": "Google 的 AI 畫布可用於繪製、建立和編輯可玩遊戲關聯",
+      "title_en": "Google Pillowfort"
+    },
+    {
+      "title": "尼布 (Nibbu)",
+      "link": "https://www.producthunt.com/products/nibbu",
+      "desc": "適合每台 Mac 的動態島，討論中包含 Claude Code |關聯",
+      "title_en": "Nibbu"
+    },
+    {
+      "title": "人力需求 (Human Required)",
+      "link": "https://www.producthunt.com/products/human-required",
+      "desc": "Human Required is a Mac focus app for AI coding Discussion | Link",
+      "title_en": "Human Required"
+    },
+    {
       "title": "ROOTKey MCP",
       "link": "https://www.producthunt.com/products/rootkey-mcp",
       "desc": "使用您的權限將任何 AI 助理連接到 ROOTKey 討論 |關聯",
       "title_en": "ROOTKey MCP"
-    },
-    {
-      "title": "概念筆記員 (Notion Notetaker)",
-      "link": "https://www.producthunt.com/products/notion",
-      "desc": "Meeting memory for you, your team and your AI agents Discussion | Link",
-      "title_en": "Notion Notetaker"
-    },
-    {
-      "title": "射擊計數 (SHOTCOUNT)",
-      "link": "https://www.producthunt.com/products/shotcount",
-      "desc": "人工智慧可以透過手機即時統計每一次籃球投籃 討論 |關聯",
-      "title_en": "SHOTCOUNT"
-    },
-    {
-      "title": "人物角色 (Personae)",
-      "link": "https://www.producthunt.com/products/personae-4",
-      "desc": "一次運行多個Claude帳戶關聯",
-      "title_en": "Personae"
-    },
-    {
-      "title": "蟾蜍 (Toat)",
-      "link": "https://www.producthunt.com/products/toat",
-      "desc": "自備手機的AI助手，讓你愛不釋手 討論 |關聯",
-      "title_en": "Toat"
     }
   ],
-  "suniverse_news": [],
+  "suniverse_news": [
+    {
+      "title": "YouTube 表示將取消訂閱付費中的「全人工智慧」曲目",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube 並沒有刪除或完全取消人工智慧產生的音樂。",
+      "source": "TechCrunch"
+    }
+  ],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "據報道 OpenAI 年化收入徘徊在 $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "summary": "據報道，該季度收入停滯不前，但該公司的兩種新前沿模式也存在計費問題…",
-      "source": "TechCrunch"
+      "title": "OpenAI 和 Anthropic 發現網路密碼學的“弱點”",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，稱他們已經分別發現了密碼學中的弱點…",
+      "source": "The Verge"
     },
     {
-      "title": "阿波羅研究公司高層表示，OpenAI 正在限制其獨立評估人員",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "summary": "OpenAI 在其實驗室中託管獨立評估員的試點已經遭到投訴。",
+      "title": "OpenAI 和 Anthropic 表示新發現的加密漏洞“並不是直接威脅”",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，討論了最近的研究，這些研究顯然引起了聯邦安全局的警覺…",
       "source": "TechCrunch"
     }
   ],
   "pick": {
-    "title": "據報道 OpenAI 年化收入徘徊在 $50B",
-    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "summary": "據報道，該季度收入停滯不前，但該公司的兩種新前沿模式也存在計費問題…",
-    "source": "TechCrunch"
+    "title": "OpenAI 和 Anthropic 發現網路密碼學的“弱點”",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，稱他們已經分別發現了密碼學中的弱點…",
+    "source": "The Verge"
   },
   "steve_ideas": [],
   "history": {
@@ -19224,6 +19219,108 @@
         "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
         "summary": "據報道，該季度收入停滯不前，但該公司的兩種新前沿模式也存在計費問題…",
         "source": "TechCrunch"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-06": {
+      "news": [
+        {
+          "title": "布魯克林藝術空間在舉辦 Palantir 假日派對後面臨強烈反對",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "summary": "位於布魯克林雷德胡克的非營利藝術場所先鋒作品 (Pioneer Works) 正面臨強烈反對，並被迫道歉…",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI 和 Anthropic 發現網路密碼學的“弱點”",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，稱他們已經分別發現了密碼學中的弱點…",
+          "source": "The Verge"
+        },
+        {
+          "title": "與奧德賽執行長奧利佛·卡梅倫一起訓練你的機器人",
+          "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "summary": "今天我們有一個有趣的 Decoder 節目 - 我們在 AWS re:Invent 會議上與 Oliver Cameron 進行了現場錄音。他是…",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI 和 Anthropic 表示新發現的加密漏洞“並不是直接威脅”",
+          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，討論了最近的研究，這些研究顯然引起了聯邦安全局的警覺…",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "YouTube 表示將取消訂閱付費中的「全人工智慧」曲目",
+          "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "summary": "YouTube 並沒有刪除或完全取消人工智慧產生的音樂。",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "黃仁勳不記得了",
+          "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "summary": "英偉達執行長黃仁勳在閉門大會期間說了 138 次「我不記得」和 122 次「我不知道」…",
+          "source": "TechCrunch"
+        }
+      ],
+      "tools": [
+        {
+          "title": "間諜作品 (Spyfolio)",
+          "link": "https://www.producthunt.com/products/spyfolio",
+          "desc": "SaaS 競爭對手分析及 48 小時電子郵件更新關聯",
+          "title_en": "Spyfolio"
+        },
+        {
+          "title": "Google Pillowfort",
+          "link": "https://www.producthunt.com/products/google",
+          "desc": "Google 的 AI 畫布可用於繪製、建立和編輯可玩遊戲關聯",
+          "title_en": "Google Pillowfort"
+        },
+        {
+          "title": "尼布 (Nibbu)",
+          "link": "https://www.producthunt.com/products/nibbu",
+          "desc": "適合每台 Mac 的動態島，討論中包含 Claude Code |關聯",
+          "title_en": "Nibbu"
+        },
+        {
+          "title": "人力需求 (Human Required)",
+          "link": "https://www.producthunt.com/products/human-required",
+          "desc": "Human Required is a Mac focus app for AI coding Discussion | Link",
+          "title_en": "Human Required"
+        },
+        {
+          "title": "ROOTKey MCP",
+          "link": "https://www.producthunt.com/products/rootkey-mcp",
+          "desc": "使用您的權限將任何 AI 助理連接到 ROOTKey 討論 |關聯",
+          "title_en": "ROOTKey MCP"
+        }
+      ],
+      "suniverse_news": [
+        {
+          "title": "YouTube 表示將取消訂閱付費中的「全人工智慧」曲目",
+          "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "summary": "YouTube 並沒有刪除或完全取消人工智慧產生的音樂。",
+          "source": "TechCrunch"
+        }
+      ],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "OpenAI 和 Anthropic 發現網路密碼學的“弱點”",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，稱他們已經分別發現了密碼學中的弱點…",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI 和 Anthropic 表示新發現的加密漏洞“並不是直接威脅”",
+          "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，討論了最近的研究，這些研究顯然引起了聯邦安全局的警覺…",
+          "source": "TechCrunch"
+        }
+      ],
+      "pick": {
+        "title": "OpenAI 和 Anthropic 發現網路密碼學的“弱點”",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，稱他們已經分別發現了密碼學中的弱點…",
+        "source": "The Verge"
       },
       "steve_ideas": []
     }
