@@ -1,102 +1,96 @@
 {
-  "updated": "2026-12-06 16:30 HKT",
+  "updated": "2026-12-07 17:23 HKT",
   "news": [
     {
-      "title": "布魯克林藝術空間在舉辦 Palantir 假日派對後面臨強烈反對",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "summary": "位於布魯克林雷德胡克的非營利藝術場所先鋒作品 (Pioneer Works) 正面臨強烈反對，並被迫道歉…",
+      "title": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party ser…",
       "source": "The Verge"
     },
     {
-      "title": "OpenAI 和 Anthropic 發現網路密碼學的“弱點”",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，稱他們已經分別發現了密碼學中的弱點…",
+      "title": "YouTube is demonetizing AI music",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms includin…",
       "source": "The Verge"
     },
     {
-      "title": "與奧德賽執行長奧利佛·卡梅倫一起訓練你的機器人",
-      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "summary": "今天我們有一個有趣的 Decoder 節目 - 我們在 AWS re:Invent 會議上與 Oliver Cameron 進行了現場錄音。他是…",
-      "source": "The Verge"
-    },
-    {
-      "title": "OpenAI 和 Anthropic 表示新發現的加密漏洞“並不是直接威脅”",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，討論了最近的研究，這些研究顯然引起了聯邦安全局的警覺…",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
       "source": "TechCrunch"
     },
     {
-      "title": "YouTube 表示將取消訂閱付費中的「全人工智慧」曲目",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "summary": "YouTube 並沒有刪除或完全取消人工智慧產生的音樂。",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "summary": "This was probably inevitable.",
       "source": "TechCrunch"
     },
     {
-      "title": "黃仁勳不記得了",
-      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "summary": "英偉達執行長黃仁勳在閉門大會期間說了 138 次「我不記得」和 122 次「我不知道」…",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
       "source": "TechCrunch"
     }
   ],
   "tools": [
     {
-      "title": "間諜作品 (Spyfolio)",
-      "link": "https://www.producthunt.com/products/spyfolio",
-      "desc": "SaaS 競爭對手分析及 48 小時電子郵件更新關聯",
-      "title_en": "Spyfolio"
+      "title": "Morrow",
+      "link": "https://www.producthunt.com/products/morrow-5",
+      "desc": "One brain for your company's people and AI agents Discussion | Link",
+      "title_en": "Morrow"
     },
     {
-      "title": "Google Pillowfort",
-      "link": "https://www.producthunt.com/products/google",
-      "desc": "Google 的 AI 畫布可用於繪製、建立和編輯可玩遊戲關聯",
-      "title_en": "Google Pillowfort"
+      "title": "Postproxy Ads",
+      "link": "https://www.producthunt.com/products/postproxy",
+      "desc": "Boost posts and run ad campaigns via API or your agent Discussion | Link",
+      "title_en": "Postproxy Ads"
     },
     {
-      "title": "尼布 (Nibbu)",
-      "link": "https://www.producthunt.com/products/nibbu",
-      "desc": "適合每台 Mac 的動態島，討論中包含 Claude Code |關聯",
-      "title_en": "Nibbu"
+      "title": "HippO",
+      "link": "https://www.producthunt.com/products/hippo-3",
+      "desc": "Your workstation's AI coding agents, in your pocket Discussion | Link",
+      "title_en": "HippO"
     },
     {
-      "title": "人力需求 (Human Required)",
-      "link": "https://www.producthunt.com/products/human-required",
-      "desc": "Human Required is a Mac focus app for AI coding Discussion | Link",
-      "title_en": "Human Required"
+      "title": "HelpRange",
+      "link": "https://www.producthunt.com/products/helprange",
+      "desc": "Let buyers ask their own AI about your data room Discussion | Link",
+      "title_en": "HelpRange"
     },
     {
-      "title": "ROOTKey MCP",
-      "link": "https://www.producthunt.com/products/rootkey-mcp",
-      "desc": "使用您的權限將任何 AI 助理連接到 ROOTKey 討論 |關聯",
-      "title_en": "ROOTKey MCP"
+      "title": "Motn 2.0",
+      "link": "https://www.producthunt.com/products/motn-ai",
+      "desc": "Make video ads in Claude & ChatGPT, edit them on a canvas Discussion | Link",
+      "title_en": "Motn 2.0"
     }
   ],
   "suniverse_news": [
     {
-      "title": "YouTube 表示將取消訂閱付費中的「全人工智慧」曲目",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "summary": "YouTube 並沒有刪除或完全取消人工智慧產生的音樂。",
-      "source": "TechCrunch"
-    }
-  ],
-  "suniverse_tools": [],
-  "major": [
-    {
-      "title": "OpenAI 和 Anthropic 發現網路密碼學的“弱點”",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，稱他們已經分別發現了密碼學中的弱點…",
+      "title": "YouTube is demonetizing AI music",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms includin…",
       "source": "The Verge"
-    },
-    {
-      "title": "OpenAI 和 Anthropic 表示新發現的加密漏洞“並不是直接威脅”",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，討論了最近的研究，這些研究顯然引起了聯邦安全局的警覺…",
-      "source": "TechCrunch"
     }
   ],
+  "suniverse_tools": [
+    {
+      "title": "Motn 2.0",
+      "link": "https://www.producthunt.com/products/motn-ai",
+      "desc": "Make video ads in Claude & ChatGPT, edit them on a canvas Discussion | Link",
+      "title_en": "Motn 2.0"
+    }
+  ],
+  "major": [],
   "pick": {
-    "title": "OpenAI 和 Anthropic 發現網路密碼學的“弱點”",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-    "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，稱他們已經分別發現了密碼學中的弱點…",
+    "title": "Apple could build an App Store for AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party ser…",
     "source": "The Verge"
   },
   "steve_ideas": [],
@@ -19320,6 +19314,102 @@
         "title": "OpenAI 和 Anthropic 發現網路密碼學的“弱點”",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
         "summary": "OpenAI 和 Anthropic 發布了一份聯合聲明，稱他們已經分別發現了密碼學中的弱點…",
+        "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-07": {
+      "news": [
+        {
+          "title": "Apple could build an App Store for AI agents",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party ser…",
+          "source": "The Verge"
+        },
+        {
+          "title": "YouTube is demonetizing AI music",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms includin…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+          "summary": "This was probably inevitable.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+          "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+          "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+          "source": "TechCrunch"
+        }
+      ],
+      "tools": [
+        {
+          "title": "Morrow",
+          "link": "https://www.producthunt.com/products/morrow-5",
+          "desc": "One brain for your company's people and AI agents Discussion | Link",
+          "title_en": "Morrow"
+        },
+        {
+          "title": "Postproxy Ads",
+          "link": "https://www.producthunt.com/products/postproxy",
+          "desc": "Boost posts and run ad campaigns via API or your agent Discussion | Link",
+          "title_en": "Postproxy Ads"
+        },
+        {
+          "title": "HippO",
+          "link": "https://www.producthunt.com/products/hippo-3",
+          "desc": "Your workstation's AI coding agents, in your pocket Discussion | Link",
+          "title_en": "HippO"
+        },
+        {
+          "title": "HelpRange",
+          "link": "https://www.producthunt.com/products/helprange",
+          "desc": "Let buyers ask their own AI about your data room Discussion | Link",
+          "title_en": "HelpRange"
+        },
+        {
+          "title": "Motn 2.0",
+          "link": "https://www.producthunt.com/products/motn-ai",
+          "desc": "Make video ads in Claude & ChatGPT, edit them on a canvas Discussion | Link",
+          "title_en": "Motn 2.0"
+        }
+      ],
+      "suniverse_news": [
+        {
+          "title": "YouTube is demonetizing AI music",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms includin…",
+          "source": "The Verge"
+        }
+      ],
+      "suniverse_tools": [
+        {
+          "title": "Motn 2.0",
+          "link": "https://www.producthunt.com/products/motn-ai",
+          "desc": "Make video ads in Claude & ChatGPT, edit them on a canvas Discussion | Link",
+          "title_en": "Motn 2.0"
+        }
+      ],
+      "major": [],
+      "pick": {
+        "title": "Apple could build an App Store for AI agents",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party ser…",
         "source": "The Verge"
       },
       "steve_ideas": []
