@@ -1,113 +1,101 @@
 {
-  "updated": "2026-12-08 19:36 HKT",
+  "updated": "2026-12-09 20:18 HKT",
   "news": [
     {
-      "title": "Nvidia、微軟和 OpenAI 聯手連接人工智慧代理",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "summary": "OpenAI、Nvidia、微軟和 Notion 正在支援一項新計劃，旨在跨平台連接人工智慧代理，因為…",
+      "title": "紐約州州長表示，她在人工智慧的幫助下進行了「500多項」改革",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "summary": "紐約州州長凱西·霍赫爾 (Kathy Hochul) 宣布了數十個州機構的數百項監管改革和變革…",
       "source": "The Verge"
     },
     {
-      "title": "歡迎來到人工智慧偏執時代",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "summary": "好萊塢越來越接受人工智慧，但許多人已經明確表示，他們不會支援...",
+      "title": "Anthropic 阻止Claude參與可能破解加密的網路安全研究",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "summary": "人類現在將阻止Claude開發新的或改進的方法來破解密碼學——互聯網的支柱…",
       "source": "The Verge"
     },
     {
-      "title": "Inco AI 希望使用人工智慧代理來加速人工智慧推理",
-      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "summary": "Inco 是一家成立六個月的新創公司，剛剛籌集了 4500 萬美元，它使用人工智慧代理讓其他人工智慧運行得更快、更便宜，但…",
-      "source": "TechCrunch"
+      "title": "美國司法部將 Megaspeed 與涉嫌走私 Nvidia 晶片聯繫起來",
+      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "summary": "美國司法部聲稱一名中國科技高管代表 Megaspeed 轉移 Nvidia 強大的 A...",
+      "source": "The Verge"
     },
     {
-      "title": "Instinct 和 DoorDash 聯手進行代理主導的交付",
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "summary": "想要人工智慧為你點一份墨西哥捲餅嗎？ Instinct 和 DoorDash 之間的新合作夥伴關係可能會將自動駕駛提升到新的水平…",
-      "source": "TechCrunch"
+      "title": "微軟表示“人類已經失去了對人工智慧的控制”，是時候對此採取行動了",
+      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity ha…",
+      "source": "The Verge"
     },
     {
-      "title": "英偉達與北京監管機構的秘密協議幫助中國人工智慧實驗室迎頭趕上",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "summary": "DeepSeek 表示，它使用英偉達與中國政府之間秘密協議規定的技術來訓練前沿…",
-      "source": "TechCrunch"
+      "title": "Canva 的新 AI 代理可以在整個平台上設計",
+      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "summary": "Canva 表示，它正在使用新的人工智慧代理升級其平台，該代理商對其格式和工具有更深入的了解，...",
+      "source": "The Verge"
     },
     {
-      "title": "Suno 希望透過新廠牌重新定義人工智慧產生的音樂",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "summary": "新標籤並不表示創作過程中沒有或很少使用人工智慧。",
-      "source": "TechCrunch"
+      "title": "Google的 Nano Banana 3 AI 圖像生成器可以匹配您的自訂風格",
+      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "summary": "谷歌今天宣布推出新的 Nano Banana 3 影像模型，同時更新了 Gem 中的影像生成體驗…",
+      "source": "The Verge"
     },
     {
-      "title": "由於法官拒絕封存 ChatGPT 對話，OpenAI 尋求駁回校園槍擊訴訟",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "summary": "OpenAI 尋求駁回 Tumbler Ridge 校園槍擊案訴訟，在聯邦法院做出數天後否認承擔法律責任…",
-      "source": "TechCrunch"
+      "title": "Nothing's Ear Note 是一台配備精美耳機的會議錄音機",
+      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "summary": "人工智慧小工具時代可能還很遙遠，但有一種產品已經很受歡迎。它有很多名字…",
+      "source": "The Verge"
     },
     {
-      "title": "特斯拉與 SpaceX 因估值分歧而取消合併",
-      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "summary": "特斯拉表示，它也將解散為處理合併而成立的特別委員會。",
-      "source": "TechCrunch"
+      "title": "The Verge 的 2026 年回顧",
+      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "summary": "無論好壞，2026 年都是值得紀念的一年。下個月，The Verge 將再次發布我們的…",
+      "source": "The Verge"
     }
   ],
   "tools": [
     {
-      "title": "競技 (Athletica)",
-      "link": "https://www.producthunt.com/products/athletica-3",
-      "desc": "混合型運動員的恢復和訓練討論|關聯",
-      "title_en": "Athletica"
+      "title": "切換為Claude (Switch for Claude)",
+      "link": "https://www.producthunt.com/products/switch-for-claude",
+      "desc": "每個Claude帳戶都會立即打開，並具有即時使用限制 討論 |關聯",
+      "title_en": "Switch for Claude"
     },
     {
-      "title": "MagicOS 的 Magic Patterns (MagicOS by Magic Patterns)",
-      "link": "https://www.producthunt.com/products/magicpatterns",
-      "desc": "Claude設計替代討論|關聯",
-      "title_en": "MagicOS by Magic Patterns"
+      "title": "郵件管理員 (MailManager)",
+      "link": "https://www.producthunt.com/products/mailmanager",
+      "desc": "AI 在 Gmail 或 Outlook 中歸檔新舊郵件關聯",
+      "title_en": "MailManager"
     },
     {
-      "title": "制服 (Livery)",
-      "link": "https://www.producthunt.com/products/livery-2",
-      "desc": "用於交易電子郵件的開源白標編輯器關聯",
-      "title_en": "Livery"
+      "title": "成長台 (GrowDesk)",
+      "link": "https://www.producthunt.com/products/growdesk",
+      "desc": "查看 ChatGPT 對您的業務的評價，然後修復它關聯",
+      "title_en": "GrowDesk"
     },
     {
-      "title": "亞克爾 (Yarkr)",
-      "link": "https://www.producthunt.com/products/yarkr",
-      "desc": "探索 469,000 多條專門知識，為 AI 討論而記錄 |關聯",
-      "title_en": "Yarkr"
+      "title": "米娜2.0 (Mina 2.0)",
+      "link": "https://www.producthunt.com/products/mina-meeting-assistant",
+      "desc": "人工智慧銷售隊友可與您的代表一起完成整個通話關聯",
+      "title_en": "Mina 2.0"
     },
     {
-      "title": "AXL 網路研討會 AI 技能 (Webinar AI Skill by AXL)",
-      "link": "https://www.producthunt.com/products/axl-2",
-      "desc": "將您的 AI 變成網路研討會製作人和銷售團隊關聯",
-      "title_en": "Webinar AI Skill by AXL"
+      "title": "基特瓦斯 (kitvas)",
+      "link": "https://www.producthunt.com/products/kitvas",
+      "desc": "Claude代碼討論 | 來自您自己的設計系統的原型畫面關聯",
+      "title_en": "kitvas"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "Nvidia、微軟和 OpenAI 聯手連接人工智慧代理",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "summary": "OpenAI、Nvidia、微軟和 Notion 正在支援一項新計劃，旨在跨平台連接人工智慧代理，因為…",
+      "title": "Anthropic 阻止Claude參與可能破解加密的網路安全研究",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "summary": "人類現在將阻止Claude開發新的或改進的方法來破解密碼學——互聯網的支柱…",
       "source": "The Verge"
-    },
-    {
-      "title": "英偉達與北京監管機構的秘密協議幫助中國人工智慧實驗室迎頭趕上",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "summary": "DeepSeek 表示，它使用英偉達與中國政府之間秘密協議規定的技術來訓練前沿…",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "由於法官拒絕封存 ChatGPT 對話，OpenAI 尋求駁回校園槍擊訴訟",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "summary": "OpenAI 尋求駁回 Tumbler Ridge 校園槍擊案訴訟，在聯邦法院做出數天後否認承擔法律責任…",
-      "source": "TechCrunch"
     }
   ],
   "pick": {
-    "title": "Nvidia、微軟和 OpenAI 聯手連接人工智慧代理",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-    "summary": "OpenAI、Nvidia、微軟和 Notion 正在支援一項新計劃，旨在跨平台連接人工智慧代理，因為…",
+    "title": "Anthropic 阻止Claude參與可能破解加密的網路安全研究",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "summary": "人類現在將阻止Claude開發新的或改進的方法來破解密碼學——互聯網的支柱…",
     "source": "The Verge"
   },
   "steve_ideas": [],
@@ -19540,6 +19528,107 @@
         "title": "Nvidia、微軟和 OpenAI 聯手連接人工智慧代理",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
         "summary": "OpenAI、Nvidia、微軟和 Notion 正在支援一項新計劃，旨在跨平台連接人工智慧代理，因為…",
+        "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-09": {
+      "news": [
+        {
+          "title": "紐約州州長表示，她在人工智慧的幫助下進行了「500多項」改革",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+          "summary": "紐約州州長凱西·霍赫爾 (Kathy Hochul) 宣布了數十個州機構的數百項監管改革和變革…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Anthropic 阻止Claude參與可能破解加密的網路安全研究",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "summary": "人類現在將阻止Claude開發新的或改進的方法來破解密碼學——互聯網的支柱…",
+          "source": "The Verge"
+        },
+        {
+          "title": "美國司法部將 Megaspeed 與涉嫌走私 Nvidia 晶片聯繫起來",
+          "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+          "summary": "美國司法部聲稱一名中國科技高管代表 Megaspeed 轉移 Nvidia 強大的 A...",
+          "source": "The Verge"
+        },
+        {
+          "title": "微軟表示“人類已經失去了對人工智慧的控制”，是時候對此採取行動了",
+          "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity ha…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Canva 的新 AI 代理可以在整個平台上設計",
+          "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+          "summary": "Canva 表示，它正在使用新的人工智慧代理升級其平台，該代理商對其格式和工具有更深入的了解，...",
+          "source": "The Verge"
+        },
+        {
+          "title": "Google的 Nano Banana 3 AI 圖像生成器可以匹配您的自訂風格",
+          "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+          "summary": "谷歌今天宣布推出新的 Nano Banana 3 影像模型，同時更新了 Gem 中的影像生成體驗…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Nothing's Ear Note 是一台配備精美耳機的會議錄音機",
+          "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+          "summary": "人工智慧小工具時代可能還很遙遠，但有一種產品已經很受歡迎。它有很多名字…",
+          "source": "The Verge"
+        },
+        {
+          "title": "The Verge 的 2026 年回顧",
+          "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+          "summary": "無論好壞，2026 年都是值得紀念的一年。下個月，The Verge 將再次發布我們的…",
+          "source": "The Verge"
+        }
+      ],
+      "tools": [
+        {
+          "title": "切換為Claude (Switch for Claude)",
+          "link": "https://www.producthunt.com/products/switch-for-claude",
+          "desc": "每個Claude帳戶都會立即打開，並具有即時使用限制 討論 |關聯",
+          "title_en": "Switch for Claude"
+        },
+        {
+          "title": "郵件管理員 (MailManager)",
+          "link": "https://www.producthunt.com/products/mailmanager",
+          "desc": "AI 在 Gmail 或 Outlook 中歸檔新舊郵件關聯",
+          "title_en": "MailManager"
+        },
+        {
+          "title": "成長台 (GrowDesk)",
+          "link": "https://www.producthunt.com/products/growdesk",
+          "desc": "查看 ChatGPT 對您的業務的評價，然後修復它關聯",
+          "title_en": "GrowDesk"
+        },
+        {
+          "title": "米娜2.0 (Mina 2.0)",
+          "link": "https://www.producthunt.com/products/mina-meeting-assistant",
+          "desc": "人工智慧銷售隊友可與您的代表一起完成整個通話關聯",
+          "title_en": "Mina 2.0"
+        },
+        {
+          "title": "基特瓦斯 (kitvas)",
+          "link": "https://www.producthunt.com/products/kitvas",
+          "desc": "Claude代碼討論 | 來自您自己的設計系統的原型畫面關聯",
+          "title_en": "kitvas"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "Anthropic 阻止Claude參與可能破解加密的網路安全研究",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "summary": "人類現在將阻止Claude開發新的或改進的方法來破解密碼學——互聯網的支柱…",
+          "source": "The Verge"
+        }
+      ],
+      "pick": {
+        "title": "Anthropic 阻止Claude參與可能破解加密的網路安全研究",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "summary": "人類現在將阻止Claude開發新的或改進的方法來破解密碼學——互聯網的支柱…",
         "source": "The Verge"
       },
       "steve_ideas": []
