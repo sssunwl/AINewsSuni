@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-09 20:18 HKT",
+  "updated": "2026-12-10 23:00 HKT",
   "news": [
+    {
+      "title": "我戴了一週谷歌新潮的人工智慧眼鏡",
+      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "summary": "本週早些時候，我站在紐約公共圖書館外，在出租車的轟鳴聲中大喊著與Gemini聊天。 ……",
+      "source": "The Verge"
+    },
+    {
+      "title": "OpenAI 表示，ChatGPT 針對涉及他人「暴力風險」的對話採取了新的干預措施",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "summary": "OpenAI 詳細介紹了 ChatGPT 中的新保障措施，以乾預「對…表現出持續且令人擔憂的興趣的對話」。",
+      "source": "The Verge"
+    },
+    {
+      "title": "馬修·普林斯 (Matthew Prince) 的安全警告將 X 變成了加密貨幣與 Cloudflare",
+      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "summary": "Cloudflare 執行長 Matthew Prince 在 X 上引發了一場軒然大波，在含糊地暗示…之後，加密社群開始反對他…",
+      "source": "The Verge"
+    },
+    {
+      "title": "向後量子密碼學的過渡緊迫但令人困惑",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "summary": "網路的安全性大部分都建立在這樣的假設上：某些數學問題太難解決了…",
+      "source": "The Verge"
+    },
+    {
+      "title": "谷歌正在推出 Gemini AI 工作代理",
+      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "summary": "谷歌現在正在全球推出 Gemini 代理，這是一種以工作為中心的人工智慧代理，可以完成 Google Wor 內部的任務…",
+      "source": "The Verge"
+    },
     {
       "title": "紐約州州長表示，她在人工智慧的幫助下進行了「500多項」改革",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
@@ -8,94 +38,76 @@
       "source": "The Verge"
     },
     {
-      "title": "Anthropic 阻止Claude參與可能破解加密的網路安全研究",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "summary": "人類現在將阻止Claude開發新的或改進的方法來破解密碼學——互聯網的支柱…",
-      "source": "The Verge"
+      "title": "由於 Nvidia 緊縮政策的影響，Nscale 的 Anthropic 資料中心被擱置",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "summary": "Nvidia 的緊縮時代似乎正在打擊 Nscale，該公司表示，其正在為…建造的資料中心的建設已停止。",
+      "source": "TechCrunch"
     },
     {
-      "title": "美國司法部將 Megaspeed 與涉嫌走私 Nvidia 晶片聯繫起來",
-      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "summary": "美國司法部聲稱一名中國科技高管代表 Megaspeed 轉移 Nvidia 強大的 A...",
-      "source": "The Verge"
-    },
-    {
-      "title": "微軟表示“人類已經失去了對人工智慧的控制”，是時候對此採取行動了",
-      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity ha…",
-      "source": "The Verge"
-    },
-    {
-      "title": "Canva 的新 AI 代理可以在整個平台上設計",
-      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "summary": "Canva 表示，它正在使用新的人工智慧代理升級其平台，該代理商對其格式和工具有更深入的了解，...",
-      "source": "The Verge"
-    },
-    {
-      "title": "Google的 Nano Banana 3 AI 圖像生成器可以匹配您的自訂風格",
-      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "summary": "谷歌今天宣布推出新的 Nano Banana 3 影像模型，同時更新了 Gem 中的影像生成體驗…",
-      "source": "The Verge"
-    },
-    {
-      "title": "Nothing's Ear Note 是一台配備精美耳機的會議錄音機",
-      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-      "summary": "人工智慧小工具時代可能還很遙遠，但有一種產品已經很受歡迎。它有很多名字…",
-      "source": "The Verge"
-    },
-    {
-      "title": "The Verge 的 2026 年回顧",
-      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-      "summary": "無論好壞，2026 年都是值得紀念的一年。下個月，The Verge 將再次發布我們的…",
-      "source": "The Verge"
+      "title": "Palantir 校友押注人工智慧編碼工具錯過了什麼，估值達到 1.35B 美元",
+      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "summary": "隨著投資者加倍押注人工智慧驅動的軟體現代化，Conduct 的估值在不到六個月內躍升了 4.5 倍…",
+      "source": "TechCrunch"
     }
   ],
   "tools": [
     {
-      "title": "切換為Claude (Switch for Claude)",
-      "link": "https://www.producthunt.com/products/switch-for-claude",
-      "desc": "每個Claude帳戶都會立即打開，並具有即時使用限制 討論 |關聯",
-      "title_en": "Switch for Claude"
+      "title": "SKYLARK 的天空 (Sky by SKYLARK)",
+      "link": "https://www.producthunt.com/products/sky-by-skylark",
+      "desc": "您的豪華飯店人工智慧旅行禮賓服務關聯",
+      "title_en": "Sky by SKYLARK"
     },
     {
-      "title": "郵件管理員 (MailManager)",
-      "link": "https://www.producthunt.com/products/mailmanager",
-      "desc": "AI 在 Gmail 或 Outlook 中歸檔新舊郵件關聯",
-      "title_en": "MailManager"
+      "title": "OpenAI 的 Dotmail (Dotmail by OpenAI)",
+      "link": "https://www.producthunt.com/products/openai",
+      "desc": "為您的 ChatGPT 代理提供自己的電子郵件地址關聯",
+      "title_en": "Dotmail by OpenAI"
     },
     {
-      "title": "成長台 (GrowDesk)",
-      "link": "https://www.producthunt.com/products/growdesk",
-      "desc": "查看 ChatGPT 對您的業務的評價，然後修復它關聯",
-      "title_en": "GrowDesk"
+      "title": "層流 (Laminary)",
+      "link": "https://www.producthunt.com/products/laminary",
+      "desc": "每個團隊的 AI 都會看到待處理、進行中和完整的程式碼 討論 |關聯",
+      "title_en": "Laminary"
     },
     {
-      "title": "米娜2.0 (Mina 2.0)",
-      "link": "https://www.producthunt.com/products/mina-meeting-assistant",
-      "desc": "人工智慧銷售隊友可與您的代表一起完成整個通話關聯",
-      "title_en": "Mina 2.0"
+      "title": "Writesonic 的 AI 搜尋控制台 (AI Search Console by Writesonic)",
+      "link": "https://www.producthunt.com/products/writesonic-2",
+      "desc": "ChatGPT 的搜尋控制台：從提及到轉換討論 |關聯",
+      "title_en": "AI Search Console by Writesonic"
     },
     {
-      "title": "基特瓦斯 (kitvas)",
-      "link": "https://www.producthunt.com/products/kitvas",
-      "desc": "Claude代碼討論 | 來自您自己的設計系統的原型畫面關聯",
-      "title_en": "kitvas"
+      "title": "駱駝運作由camelAI (camelRun by camelAI)",
+      "link": "https://www.producthunt.com/products/camelai",
+      "desc": "快速啟動可靠的人工智慧代理。任何型號。閒置時 0 美元。討論 |關聯",
+      "title_en": "camelRun by camelAI"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "Anthropic 阻止Claude參與可能破解加密的網路安全研究",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "summary": "人類現在將阻止Claude開發新的或改進的方法來破解密碼學——互聯網的支柱…",
+      "title": "我戴了一週谷歌新潮的人工智慧眼鏡",
+      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "summary": "本週早些時候，我站在紐約公共圖書館外，在出租車的轟鳴聲中大喊著與Gemini聊天。 ……",
+      "source": "The Verge"
+    },
+    {
+      "title": "OpenAI 表示，ChatGPT 針對涉及他人「暴力風險」的對話採取了新的干預措施",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "summary": "OpenAI 詳細介紹了 ChatGPT 中的新保障措施，以乾預「對…表現出持續且令人擔憂的興趣的對話」。",
+      "source": "The Verge"
+    },
+    {
+      "title": "谷歌正在推出 Gemini AI 工作代理",
+      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "summary": "谷歌現在正在全球推出 Gemini 代理，這是一種以工作為中心的人工智慧代理，可以完成 Google Wor 內部的任務…",
       "source": "The Verge"
     }
   ],
   "pick": {
-    "title": "Anthropic 阻止Claude參與可能破解加密的網路安全研究",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-    "summary": "人類現在將阻止Claude開發新的或改進的方法來破解密碼學——互聯網的支柱…",
+    "title": "我戴了一週谷歌新潮的人工智慧眼鏡",
+    "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+    "summary": "本週早些時候，我站在紐約公共圖書館外，在出租車的轟鳴聲中大喊著與Gemini聊天。 ……",
     "source": "The Verge"
   },
   "steve_ideas": [],
@@ -19629,6 +19641,119 @@
         "title": "Anthropic 阻止Claude參與可能破解加密的網路安全研究",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
         "summary": "人類現在將阻止Claude開發新的或改進的方法來破解密碼學——互聯網的支柱…",
+        "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-10": {
+      "news": [
+        {
+          "title": "我戴了一週谷歌新潮的人工智慧眼鏡",
+          "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+          "summary": "本週早些時候，我站在紐約公共圖書館外，在出租車的轟鳴聲中大喊著與Gemini聊天。 ……",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI 表示，ChatGPT 針對涉及他人「暴力風險」的對話採取了新的干預措施",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "summary": "OpenAI 詳細介紹了 ChatGPT 中的新保障措施，以乾預「對…表現出持續且令人擔憂的興趣的對話」。",
+          "source": "The Verge"
+        },
+        {
+          "title": "馬修·普林斯 (Matthew Prince) 的安全警告將 X 變成了加密貨幣與 Cloudflare",
+          "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+          "summary": "Cloudflare 執行長 Matthew Prince 在 X 上引發了一場軒然大波，在含糊地暗示…之後，加密社群開始反對他…",
+          "source": "The Verge"
+        },
+        {
+          "title": "向後量子密碼學的過渡緊迫但令人困惑",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+          "summary": "網路的安全性大部分都建立在這樣的假設上：某些數學問題太難解決了…",
+          "source": "The Verge"
+        },
+        {
+          "title": "谷歌正在推出 Gemini AI 工作代理",
+          "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "summary": "谷歌現在正在全球推出 Gemini 代理，這是一種以工作為中心的人工智慧代理，可以完成 Google Wor 內部的任務…",
+          "source": "The Verge"
+        },
+        {
+          "title": "紐約州州長表示，她在人工智慧的幫助下進行了「500多項」改革",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+          "summary": "紐約州州長凱西·霍赫爾 (Kathy Hochul) 宣布了數十個州機構的數百項監管改革和變革…",
+          "source": "The Verge"
+        },
+        {
+          "title": "由於 Nvidia 緊縮政策的影響，Nscale 的 Anthropic 資料中心被擱置",
+          "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "summary": "Nvidia 的緊縮時代似乎正在打擊 Nscale，該公司表示，其正在為…建造的資料中心的建設已停止。",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Palantir 校友押注人工智慧編碼工具錯過了什麼，估值達到 1.35B 美元",
+          "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "summary": "隨著投資者加倍押注人工智慧驅動的軟體現代化，Conduct 的估值在不到六個月內躍升了 4.5 倍…",
+          "source": "TechCrunch"
+        }
+      ],
+      "tools": [
+        {
+          "title": "SKYLARK 的天空 (Sky by SKYLARK)",
+          "link": "https://www.producthunt.com/products/sky-by-skylark",
+          "desc": "您的豪華飯店人工智慧旅行禮賓服務關聯",
+          "title_en": "Sky by SKYLARK"
+        },
+        {
+          "title": "OpenAI 的 Dotmail (Dotmail by OpenAI)",
+          "link": "https://www.producthunt.com/products/openai",
+          "desc": "為您的 ChatGPT 代理提供自己的電子郵件地址關聯",
+          "title_en": "Dotmail by OpenAI"
+        },
+        {
+          "title": "層流 (Laminary)",
+          "link": "https://www.producthunt.com/products/laminary",
+          "desc": "每個團隊的 AI 都會看到待處理、進行中和完整的程式碼 討論 |關聯",
+          "title_en": "Laminary"
+        },
+        {
+          "title": "Writesonic 的 AI 搜尋控制台 (AI Search Console by Writesonic)",
+          "link": "https://www.producthunt.com/products/writesonic-2",
+          "desc": "ChatGPT 的搜尋控制台：從提及到轉換討論 |關聯",
+          "title_en": "AI Search Console by Writesonic"
+        },
+        {
+          "title": "駱駝運作由camelAI (camelRun by camelAI)",
+          "link": "https://www.producthunt.com/products/camelai",
+          "desc": "快速啟動可靠的人工智慧代理。任何型號。閒置時 0 美元。討論 |關聯",
+          "title_en": "camelRun by camelAI"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "我戴了一週谷歌新潮的人工智慧眼鏡",
+          "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+          "summary": "本週早些時候，我站在紐約公共圖書館外，在出租車的轟鳴聲中大喊著與Gemini聊天。 ……",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI 表示，ChatGPT 針對涉及他人「暴力風險」的對話採取了新的干預措施",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "summary": "OpenAI 詳細介紹了 ChatGPT 中的新保障措施，以乾預「對…表現出持續且令人擔憂的興趣的對話」。",
+          "source": "The Verge"
+        },
+        {
+          "title": "谷歌正在推出 Gemini AI 工作代理",
+          "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "summary": "谷歌現在正在全球推出 Gemini 代理，這是一種以工作為中心的人工智慧代理，可以完成 Google Wor 內部的任務…",
+          "source": "The Verge"
+        }
+      ],
+      "pick": {
+        "title": "我戴了一週谷歌新潮的人工智慧眼鏡",
+        "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+        "summary": "本週早些時候，我站在紐約公共圖書館外，在出租車的轟鳴聲中大喊著與Gemini聊天。 ……",
         "source": "The Verge"
       },
       "steve_ideas": []
