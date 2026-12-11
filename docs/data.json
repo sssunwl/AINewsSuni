@@ -1,113 +1,107 @@
 {
-  "updated": "2026-12-10 23:00 HKT",
+  "updated": "2026-12-12 00:01 HKT",
   "news": [
     {
-      "title": "我戴了一週谷歌新潮的人工智慧眼鏡",
-      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "summary": "本週早些時候，我站在紐約公共圖書館外，在出租車的轟鳴聲中大喊著與Gemini聊天。 ……",
+      "title": "極簡手機開始解決這個問題",
+      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "summary": "十多年來，建構 Light Phone 的團隊一遍又一遍地聽到同樣的回饋。我…",
       "source": "The Verge"
     },
     {
-      "title": "OpenAI 表示，ChatGPT 針對涉及他人「暴力風險」的對話採取了新的干預措施",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "summary": "OpenAI 詳細介紹了 ChatGPT 中的新保障措施，以乾預「對…表現出持續且令人擔憂的興趣的對話」。",
+      "title": "Meta的繆斯魅力有點太可愛了",
+      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "summary": "Muse Charm 名副其實：迷人。但使用一週後，我一輩子都無法告訴你…",
       "source": "The Verge"
     },
     {
-      "title": "馬修·普林斯 (Matthew Prince) 的安全警告將 X 變成了加密貨幣與 Cloudflare",
-      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "summary": "Cloudflare 執行長 Matthew Prince 在 X 上引發了一場軒然大波，在含糊地暗示…之後，加密社群開始反對他…",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "summary": "參議員伊麗莎白沃倫 (D-MA) 準備利用她即將上任的參議院銀行委員會主席的權力來控制人工智慧——…",
       "source": "The Verge"
     },
     {
-      "title": "向後量子密碼學的過渡緊迫但令人困惑",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "summary": "網路的安全性大部分都建立在這樣的假設上：某些數學問題太難解決了…",
+      "title": "經過強烈抗議後，Chamberlain 決定不擁有您的數據",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "summary": "週五，我們告訴你車庫門開啟器巨頭張伯倫似乎給了自己一個可以做任何事情的永久許可...",
       "source": "The Verge"
     },
     {
-      "title": "谷歌正在推出 Gemini AI 工作代理",
-      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "summary": "谷歌現在正在全球推出 Gemini 代理，這是一種以工作為中心的人工智慧代理，可以完成 Google Wor 內部的任務…",
+      "title": "HomeView 的首次重大更新可讓您與 ChatGPT 和 Claude 等 AI 助理聊天",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "summary": "透過 HomeView Soft，Apple 現在允許 HomeView 用戶與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人進行對話…",
       "source": "The Verge"
     },
     {
-      "title": "紐約州州長表示，她在人工智慧的幫助下進行了「500多項」改革",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "summary": "紐約州州長凱西·霍赫爾 (Kathy Hochul) 宣布了數十個州機構的數百項監管改革和變革…",
+      "title": "黃仁勳表示，英偉達將“保留人工智慧雲端系統的所有權”，以打擊晶片走私",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "summary": "英偉達執行長黃仁勳表示，該公司將採取新的合規政策，以應對晶片走私的擔憂…",
       "source": "The Verge"
     },
     {
-      "title": "由於 Nvidia 緊縮政策的影響，Nscale 的 Anthropic 資料中心被擱置",
-      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "summary": "Nvidia 的緊縮時代似乎正在打擊 Nscale，該公司表示，其正在為…建造的資料中心的建設已停止。",
-      "source": "TechCrunch"
+      "title": "谷歌的新 Gemini 轉錄模型直接內建在該應用程式中",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "summary": "谷歌正在推出兩種新的音訊轉錄人工智慧模型，它們將可在 Gemini 應用程式中使用，...",
+      "source": "The Verge"
     },
     {
-      "title": "Palantir 校友押注人工智慧編碼工具錯過了什麼，估值達到 1.35B 美元",
-      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "summary": "隨著投資者加倍押注人工智慧驅動的軟體現代化，Conduct 的估值在不到六個月內躍升了 4.5 倍…",
-      "source": "TechCrunch"
+      "title": "規範的密碼學",
+      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "summary": "上週，聯邦政府表示，人工智慧公司發現了一些保護…的密碼學的弱點。",
+      "source": "The Verge"
     }
   ],
   "tools": [
     {
-      "title": "SKYLARK 的天空 (Sky by SKYLARK)",
-      "link": "https://www.producthunt.com/products/sky-by-skylark",
-      "desc": "您的豪華飯店人工智慧旅行禮賓服務關聯",
-      "title_en": "Sky by SKYLARK"
+      "title": "尼可 (Nico)",
+      "link": "https://www.producthunt.com/products/nico-2",
+      "desc": "AI桌面好友。分享您的螢幕，談論任何事情。討論 |關聯",
+      "title_en": "Nico"
     },
     {
-      "title": "OpenAI 的 Dotmail (Dotmail by OpenAI)",
-      "link": "https://www.producthunt.com/products/openai",
-      "desc": "為您的 ChatGPT 代理提供自己的電子郵件地址關聯",
-      "title_en": "Dotmail by OpenAI"
+      "title": "氣氛兒童 (Vibe Kids)",
+      "link": "https://www.producthunt.com/products/vibe-kids",
+      "desc": "兒童導向的 Vibe 編碼：製作遊戲並教導 AI，5-12 歲的孩子關聯",
+      "title_en": "Vibe Kids"
     },
     {
-      "title": "層流 (Laminary)",
-      "link": "https://www.producthunt.com/products/laminary",
-      "desc": "每個團隊的 AI 都會看到待處理、進行中和完整的程式碼 討論 |關聯",
-      "title_en": "Laminary"
+      "title": "Claude探索 (Claude Explore)",
+      "link": "https://www.producthunt.com/products/claude-explore",
+      "desc": "尋找、重新混合並分享人們使用 Claude 製作的內容 討論 |關聯",
+      "title_en": "Claude Explore"
     },
     {
-      "title": "Writesonic 的 AI 搜尋控制台 (AI Search Console by Writesonic)",
-      "link": "https://www.producthunt.com/products/writesonic-2",
-      "desc": "ChatGPT 的搜尋控制台：從提及到轉換討論 |關聯",
-      "title_en": "AI Search Console by Writesonic"
+      "title": "行為 (Behavly)",
+      "link": "https://www.producthunt.com/products/behavly-2",
+      "desc": "用於 SaaS 討論的代理分析和生命週期電子郵件關聯",
+      "title_en": "Behavly"
     },
     {
-      "title": "駱駝運作由camelAI (camelRun by camelAI)",
-      "link": "https://www.producthunt.com/products/camelai",
-      "desc": "快速啟動可靠的人工智慧代理。任何型號。閒置時 0 美元。討論 |關聯",
-      "title_en": "camelRun by camelAI"
+      "title": "Claude二重唱 (Claude Duet)",
+      "link": "https://www.producthunt.com/products/claude-cowork-plugins",
+      "desc": "Your AI coworker that spots what needs attention Discussion | Link",
+      "title_en": "Claude Duet"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "我戴了一週谷歌新潮的人工智慧眼鏡",
-      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "summary": "本週早些時候，我站在紐約公共圖書館外，在出租車的轟鳴聲中大喊著與Gemini聊天。 ……",
+      "title": "HomeView 的首次重大更新可讓您與 ChatGPT 和 Claude 等 AI 助理聊天",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "summary": "透過 HomeView Soft，Apple 現在允許 HomeView 用戶與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人進行對話…",
       "source": "The Verge"
     },
     {
-      "title": "OpenAI 表示，ChatGPT 針對涉及他人「暴力風險」的對話採取了新的干預措施",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "summary": "OpenAI 詳細介紹了 ChatGPT 中的新保障措施，以乾預「對…表現出持續且令人擔憂的興趣的對話」。",
-      "source": "The Verge"
-    },
-    {
-      "title": "谷歌正在推出 Gemini AI 工作代理",
-      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "summary": "谷歌現在正在全球推出 Gemini 代理，這是一種以工作為中心的人工智慧代理，可以完成 Google Wor 內部的任務…",
+      "title": "谷歌的新 Gemini 轉錄模型直接內建在該應用程式中",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "summary": "谷歌正在推出兩種新的音訊轉錄人工智慧模型，它們將可在 Gemini 應用程式中使用，...",
       "source": "The Verge"
     }
   ],
   "pick": {
-    "title": "我戴了一週谷歌新潮的人工智慧眼鏡",
-    "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-    "summary": "本週早些時候，我站在紐約公共圖書館外，在出租車的轟鳴聲中大喊著與Gemini聊天。 ……",
+    "title": "HomeView 的首次重大更新可讓您與 ChatGPT 和 Claude 等 AI 助理聊天",
+    "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "summary": "透過 HomeView Soft，Apple 現在允許 HomeView 用戶與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人進行對話…",
     "source": "The Verge"
   },
   "steve_ideas": [],
@@ -19754,6 +19748,113 @@
         "title": "我戴了一週谷歌新潮的人工智慧眼鏡",
         "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
         "summary": "本週早些時候，我站在紐約公共圖書館外，在出租車的轟鳴聲中大喊著與Gemini聊天。 ……",
+        "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-12": {
+      "news": [
+        {
+          "title": "極簡手機開始解決這個問題",
+          "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+          "summary": "十多年來，建構 Light Phone 的團隊一遍又一遍地聽到同樣的回饋。我…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Meta的繆斯魅力有點太可愛了",
+          "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+          "summary": "Muse Charm 名副其實：迷人。但使用一週後，我一輩子都無法告訴你…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+          "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+          "summary": "參議員伊麗莎白沃倫 (D-MA) 準備利用她即將上任的參議院銀行委員會主席的權力來控制人工智慧——…",
+          "source": "The Verge"
+        },
+        {
+          "title": "經過強烈抗議後，Chamberlain 決定不擁有您的數據",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+          "summary": "週五，我們告訴你車庫門開啟器巨頭張伯倫似乎給了自己一個可以做任何事情的永久許可...",
+          "source": "The Verge"
+        },
+        {
+          "title": "HomeView 的首次重大更新可讓您與 ChatGPT 和 Claude 等 AI 助理聊天",
+          "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "summary": "透過 HomeView Soft，Apple 現在允許 HomeView 用戶與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人進行對話…",
+          "source": "The Verge"
+        },
+        {
+          "title": "黃仁勳表示，英偉達將“保留人工智慧雲端系統的所有權”，以打擊晶片走私",
+          "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "summary": "英偉達執行長黃仁勳表示，該公司將採取新的合規政策，以應對晶片走私的擔憂…",
+          "source": "The Verge"
+        },
+        {
+          "title": "谷歌的新 Gemini 轉錄模型直接內建在該應用程式中",
+          "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "summary": "谷歌正在推出兩種新的音訊轉錄人工智慧模型，它們將可在 Gemini 應用程式中使用，...",
+          "source": "The Verge"
+        },
+        {
+          "title": "規範的密碼學",
+          "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+          "summary": "上週，聯邦政府表示，人工智慧公司發現了一些保護…的密碼學的弱點。",
+          "source": "The Verge"
+        }
+      ],
+      "tools": [
+        {
+          "title": "尼可 (Nico)",
+          "link": "https://www.producthunt.com/products/nico-2",
+          "desc": "AI桌面好友。分享您的螢幕，談論任何事情。討論 |關聯",
+          "title_en": "Nico"
+        },
+        {
+          "title": "氣氛兒童 (Vibe Kids)",
+          "link": "https://www.producthunt.com/products/vibe-kids",
+          "desc": "兒童導向的 Vibe 編碼：製作遊戲並教導 AI，5-12 歲的孩子關聯",
+          "title_en": "Vibe Kids"
+        },
+        {
+          "title": "Claude探索 (Claude Explore)",
+          "link": "https://www.producthunt.com/products/claude-explore",
+          "desc": "尋找、重新混合並分享人們使用 Claude 製作的內容 討論 |關聯",
+          "title_en": "Claude Explore"
+        },
+        {
+          "title": "行為 (Behavly)",
+          "link": "https://www.producthunt.com/products/behavly-2",
+          "desc": "用於 SaaS 討論的代理分析和生命週期電子郵件關聯",
+          "title_en": "Behavly"
+        },
+        {
+          "title": "Claude二重唱 (Claude Duet)",
+          "link": "https://www.producthunt.com/products/claude-cowork-plugins",
+          "desc": "Your AI coworker that spots what needs attention Discussion | Link",
+          "title_en": "Claude Duet"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "HomeView 的首次重大更新可讓您與 ChatGPT 和 Claude 等 AI 助理聊天",
+          "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "summary": "透過 HomeView Soft，Apple 現在允許 HomeView 用戶與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人進行對話…",
+          "source": "The Verge"
+        },
+        {
+          "title": "谷歌的新 Gemini 轉錄模型直接內建在該應用程式中",
+          "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "summary": "谷歌正在推出兩種新的音訊轉錄人工智慧模型，它們將可在 Gemini 應用程式中使用，...",
+          "source": "The Verge"
+        }
+      ],
+      "pick": {
+        "title": "HomeView 的首次重大更新可讓您與 ChatGPT 和 Claude 等 AI 助理聊天",
+        "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+        "summary": "透過 HomeView Soft，Apple 現在允許 HomeView 用戶與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人進行對話…",
         "source": "The Verge"
       },
       "steve_ideas": []
