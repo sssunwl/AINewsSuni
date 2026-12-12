@@ -1,10 +1,28 @@
 {
-  "updated": "2026-12-12 00:01 HKT",
+  "updated": "2026-12-12 23:19 HKT",
   "news": [
+    {
+      "title": "人工智慧粉絲電影不具備低成本前輩的人性魅力",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "summary": "今年大多數大型人工智慧“電影”，例如《奧德修斯：隕落》，都只是電影大片的蒼白模仿。這…",
+      "source": "The Verge"
+    },
+    {
+      "title": "Google 的 SynthID 偵測器現在正在檢查 C2PA 元數據",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edite…",
+      "source": "The Verge"
+    },
+    {
+      "title": "OpenAI 表示 GPT-6.3 Astra 現在可以原生理解視訊和音訊",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "summary": "OpenAI 正在推出 GPT-6.3 Astra，這是其新的、更高效的旗艦人工智慧模型，該公司稱該模型可以感知音訊…",
+      "source": "The Verge"
+    },
     {
       "title": "極簡手機開始解決這個問題",
       "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "summary": "十多年來，建構 Light Phone 的團隊一遍又一遍地聽到同樣的回饋。我…",
+      "summary": "十多年来，构建 Light Phone 的团队一遍又一遍地听到同样的反馈。我…",
       "source": "The Verge"
     },
     {
@@ -14,94 +32,70 @@
       "source": "The Verge"
     },
     {
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "title": "伊麗莎白沃倫 (Elizabeth Warren) 正在為人工智慧產業磨刀霍霍",
       "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
       "summary": "參議員伊麗莎白沃倫 (D-MA) 準備利用她即將上任的參議院銀行委員會主席的權力來控制人工智慧——…",
       "source": "The Verge"
     },
     {
-      "title": "經過強烈抗議後，Chamberlain 決定不擁有您的數據",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "summary": "週五，我們告訴你車庫門開啟器巨頭張伯倫似乎給了自己一個可以做任何事情的永久許可...",
-      "source": "The Verge"
+      "title": "Zoox聯合創始人的最新項目是變形送貨機器人",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "summary": "由 Tim Kentley-Klay 共同創立的 Hyprlabs 公司表示，它致力於建立一種消除交付的商業模式…",
+      "source": "TechCrunch"
     },
     {
-      "title": "HomeView 的首次重大更新可讓您與 ChatGPT 和 Claude 等 AI 助理聊天",
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "summary": "透過 HomeView Soft，Apple 現在允許 HomeView 用戶與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人進行對話…",
-      "source": "The Verge"
-    },
-    {
-      "title": "黃仁勳表示，英偉達將“保留人工智慧雲端系統的所有權”，以打擊晶片走私",
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "summary": "英偉達執行長黃仁勳表示，該公司將採取新的合規政策，以應對晶片走私的擔憂…",
-      "source": "The Verge"
-    },
-    {
-      "title": "谷歌的新 Gemini 轉錄模型直接內建在該應用程式中",
-      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "summary": "谷歌正在推出兩種新的音訊轉錄人工智慧模型，它們將可在 Gemini 應用程式中使用，...",
-      "source": "The Verge"
-    },
-    {
-      "title": "規範的密碼學",
-      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "summary": "上週，聯邦政府表示，人工智慧公司發現了一些保護…的密碼學的弱點。",
-      "source": "The Verge"
+      "title": "SpaceX 正在其資料中心周圍建造一堵 64 英尺高的牆。會停止投訴嗎？",
+      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "summary": "SpaceX 的 Colossus 資料中心一直是訴訟的目標，聲稱它們有噪音滋擾。也許一堵牆可以解決…",
+      "source": "TechCrunch"
     }
   ],
   "tools": [
     {
-      "title": "尼可 (Nico)",
-      "link": "https://www.producthunt.com/products/nico-2",
-      "desc": "AI桌面好友。分享您的螢幕，談論任何事情。討論 |關聯",
-      "title_en": "Nico"
+      "title": "韋弗 (Weaver)",
+      "link": "https://www.producthunt.com/products/weaver-5",
+      "desc": "您的電子郵件和訊息主動人工智慧代理關聯",
+      "title_en": "Weaver"
     },
     {
-      "title": "氣氛兒童 (Vibe Kids)",
-      "link": "https://www.producthunt.com/products/vibe-kids",
-      "desc": "兒童導向的 Vibe 編碼：製作遊戲並教導 AI，5-12 歲的孩子關聯",
-      "title_en": "Vibe Kids"
+      "title": "GPT-6.3 阿斯特拉 (GPT-6.3 Astra)",
+      "link": "https://www.producthunt.com/products/openai",
+      "desc": "OpenAI 的新旗艦，可觀看、聆聽並工作數小時 討論 |關聯",
+      "title_en": "GPT-6.3 Astra"
     },
     {
-      "title": "Claude探索 (Claude Explore)",
-      "link": "https://www.producthunt.com/products/claude-explore",
-      "desc": "尋找、重新混合並分享人們使用 Claude 製作的內容 討論 |關聯",
-      "title_en": "Claude Explore"
+      "title": "側邊脈衝 (SidePulse)",
+      "link": "https://www.producthunt.com/products/sidepulse",
+      "desc": "您的 AI 代理程式的狀態，在 MacBook 的 SD 插槽中發光關聯",
+      "title_en": "SidePulse"
     },
     {
-      "title": "行為 (Behavly)",
-      "link": "https://www.producthunt.com/products/behavly-2",
-      "desc": "用於 SaaS 討論的代理分析和生命週期電子郵件關聯",
-      "title_en": "Behavly"
+      "title": "羅馬人 (Roma)",
+      "link": "https://www.producthunt.com/products/roma-2",
+      "desc": "人工智慧代理的待辦事項清單關聯",
+      "title_en": "Roma"
     },
     {
-      "title": "Claude二重唱 (Claude Duet)",
-      "link": "https://www.producthunt.com/products/claude-cowork-plugins",
-      "desc": "Your AI coworker that spots what needs attention Discussion | Link",
-      "title_en": "Claude Duet"
+      "title": "亞馬遜培訓3SR (Amazon Trainium3SR)",
+      "link": "https://www.producthunt.com/products/amazon-trainium3sr",
+      "desc": "AWS 的兩晶片推理系統可實現更快的令牌輸出 討論 |關聯",
+      "title_en": "Amazon Trainium3SR"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "HomeView 的首次重大更新可讓您與 ChatGPT 和 Claude 等 AI 助理聊天",
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "summary": "透過 HomeView Soft，Apple 現在允許 HomeView 用戶與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人進行對話…",
-      "source": "The Verge"
-    },
-    {
-      "title": "谷歌的新 Gemini 轉錄模型直接內建在該應用程式中",
-      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "summary": "谷歌正在推出兩種新的音訊轉錄人工智慧模型，它們將可在 Gemini 應用程式中使用，...",
+      "title": "OpenAI 表示 GPT-6.3 Astra 現在可以原生理解視訊和音訊",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "summary": "OpenAI 正在推出 GPT-6.3 Astra，這是其新的、更高效的旗艦人工智慧模型，該公司稱該模型可以感知音訊…",
       "source": "The Verge"
     }
   ],
   "pick": {
-    "title": "HomeView 的首次重大更新可讓您與 ChatGPT 和 Claude 等 AI 助理聊天",
-    "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-    "summary": "透過 HomeView Soft，Apple 現在允許 HomeView 用戶與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人進行對話…",
+    "title": "OpenAI 表示 GPT-6.3 Astra 現在可以原生理解視訊和音訊",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "summary": "OpenAI 正在推出 GPT-6.3 Astra，這是其新的、更高效的旗艦人工智慧模型，該公司稱該模型可以感知音訊…",
     "source": "The Verge"
   },
   "steve_ideas": [],
@@ -19755,9 +19749,27 @@
     "2026-12-12": {
       "news": [
         {
+          "title": "人工智慧粉絲電影不具備低成本前輩的人性魅力",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+          "summary": "今年大多數大型人工智慧“電影”，例如《奧德修斯：隕落》，都只是電影大片的蒼白模仿。這…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Google 的 SynthID 偵測器現在正在檢查 C2PA 元數據",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edite…",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI 表示 GPT-6.3 Astra 現在可以原生理解視訊和音訊",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "summary": "OpenAI 正在推出 GPT-6.3 Astra，這是其新的、更高效的旗艦人工智慧模型，該公司稱該模型可以感知音訊…",
+          "source": "The Verge"
+        },
+        {
           "title": "極簡手機開始解決這個問題",
           "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-          "summary": "十多年來，建構 Light Phone 的團隊一遍又一遍地聽到同樣的回饋。我…",
+          "summary": "十多年来，构建 Light Phone 的团队一遍又一遍地听到同样的反馈。我…",
           "source": "The Verge"
         },
         {
@@ -19767,94 +19779,70 @@
           "source": "The Verge"
         },
         {
-          "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+          "title": "伊麗莎白沃倫 (Elizabeth Warren) 正在為人工智慧產業磨刀霍霍",
           "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
           "summary": "參議員伊麗莎白沃倫 (D-MA) 準備利用她即將上任的參議院銀行委員會主席的權力來控制人工智慧——…",
           "source": "The Verge"
         },
         {
-          "title": "經過強烈抗議後，Chamberlain 決定不擁有您的數據",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-          "summary": "週五，我們告訴你車庫門開啟器巨頭張伯倫似乎給了自己一個可以做任何事情的永久許可...",
-          "source": "The Verge"
+          "title": "Zoox聯合創始人的最新項目是變形送貨機器人",
+          "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+          "summary": "由 Tim Kentley-Klay 共同創立的 Hyprlabs 公司表示，它致力於建立一種消除交付的商業模式…",
+          "source": "TechCrunch"
         },
         {
-          "title": "HomeView 的首次重大更新可讓您與 ChatGPT 和 Claude 等 AI 助理聊天",
-          "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "summary": "透過 HomeView Soft，Apple 現在允許 HomeView 用戶與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人進行對話…",
-          "source": "The Verge"
-        },
-        {
-          "title": "黃仁勳表示，英偉達將“保留人工智慧雲端系統的所有權”，以打擊晶片走私",
-          "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-          "summary": "英偉達執行長黃仁勳表示，該公司將採取新的合規政策，以應對晶片走私的擔憂…",
-          "source": "The Verge"
-        },
-        {
-          "title": "谷歌的新 Gemini 轉錄模型直接內建在該應用程式中",
-          "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-          "summary": "谷歌正在推出兩種新的音訊轉錄人工智慧模型，它們將可在 Gemini 應用程式中使用，...",
-          "source": "The Verge"
-        },
-        {
-          "title": "規範的密碼學",
-          "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-          "summary": "上週，聯邦政府表示，人工智慧公司發現了一些保護…的密碼學的弱點。",
-          "source": "The Verge"
+          "title": "SpaceX 正在其資料中心周圍建造一堵 64 英尺高的牆。會停止投訴嗎？",
+          "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "summary": "SpaceX 的 Colossus 資料中心一直是訴訟的目標，聲稱它們有噪音滋擾。也許一堵牆可以解決…",
+          "source": "TechCrunch"
         }
       ],
       "tools": [
         {
-          "title": "尼可 (Nico)",
-          "link": "https://www.producthunt.com/products/nico-2",
-          "desc": "AI桌面好友。分享您的螢幕，談論任何事情。討論 |關聯",
-          "title_en": "Nico"
+          "title": "韋弗 (Weaver)",
+          "link": "https://www.producthunt.com/products/weaver-5",
+          "desc": "您的電子郵件和訊息主動人工智慧代理關聯",
+          "title_en": "Weaver"
         },
         {
-          "title": "氣氛兒童 (Vibe Kids)",
-          "link": "https://www.producthunt.com/products/vibe-kids",
-          "desc": "兒童導向的 Vibe 編碼：製作遊戲並教導 AI，5-12 歲的孩子關聯",
-          "title_en": "Vibe Kids"
+          "title": "GPT-6.3 阿斯特拉 (GPT-6.3 Astra)",
+          "link": "https://www.producthunt.com/products/openai",
+          "desc": "OpenAI 的新旗艦，可觀看、聆聽並工作數小時 討論 |關聯",
+          "title_en": "GPT-6.3 Astra"
         },
         {
-          "title": "Claude探索 (Claude Explore)",
-          "link": "https://www.producthunt.com/products/claude-explore",
-          "desc": "尋找、重新混合並分享人們使用 Claude 製作的內容 討論 |關聯",
-          "title_en": "Claude Explore"
+          "title": "側邊脈衝 (SidePulse)",
+          "link": "https://www.producthunt.com/products/sidepulse",
+          "desc": "您的 AI 代理程式的狀態，在 MacBook 的 SD 插槽中發光關聯",
+          "title_en": "SidePulse"
         },
         {
-          "title": "行為 (Behavly)",
-          "link": "https://www.producthunt.com/products/behavly-2",
-          "desc": "用於 SaaS 討論的代理分析和生命週期電子郵件關聯",
-          "title_en": "Behavly"
+          "title": "羅馬人 (Roma)",
+          "link": "https://www.producthunt.com/products/roma-2",
+          "desc": "人工智慧代理的待辦事項清單關聯",
+          "title_en": "Roma"
         },
         {
-          "title": "Claude二重唱 (Claude Duet)",
-          "link": "https://www.producthunt.com/products/claude-cowork-plugins",
-          "desc": "Your AI coworker that spots what needs attention Discussion | Link",
-          "title_en": "Claude Duet"
+          "title": "亞馬遜培訓3SR (Amazon Trainium3SR)",
+          "link": "https://www.producthunt.com/products/amazon-trainium3sr",
+          "desc": "AWS 的兩晶片推理系統可實現更快的令牌輸出 討論 |關聯",
+          "title_en": "Amazon Trainium3SR"
         }
       ],
       "suniverse_news": [],
       "suniverse_tools": [],
       "major": [
         {
-          "title": "HomeView 的首次重大更新可讓您與 ChatGPT 和 Claude 等 AI 助理聊天",
-          "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "summary": "透過 HomeView Soft，Apple 現在允許 HomeView 用戶與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人進行對話…",
-          "source": "The Verge"
-        },
-        {
-          "title": "谷歌的新 Gemini 轉錄模型直接內建在該應用程式中",
-          "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-          "summary": "谷歌正在推出兩種新的音訊轉錄人工智慧模型，它們將可在 Gemini 應用程式中使用，...",
+          "title": "OpenAI 表示 GPT-6.3 Astra 現在可以原生理解視訊和音訊",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "summary": "OpenAI 正在推出 GPT-6.3 Astra，這是其新的、更高效的旗艦人工智慧模型，該公司稱該模型可以感知音訊…",
           "source": "The Verge"
         }
       ],
       "pick": {
-        "title": "HomeView 的首次重大更新可讓您與 ChatGPT 和 Claude 等 AI 助理聊天",
-        "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-        "summary": "透過 HomeView Soft，Apple 現在允許 HomeView 用戶與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人進行對話…",
+        "title": "OpenAI 表示 GPT-6.3 Astra 現在可以原生理解視訊和音訊",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+        "summary": "OpenAI 正在推出 GPT-6.3 Astra，這是其新的、更高效的旗艦人工智慧模型，該公司稱該模型可以感知音訊…",
         "source": "The Verge"
       },
       "steve_ideas": []
