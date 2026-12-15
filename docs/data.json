@@ -1,96 +1,102 @@
 {
-  "updated": "2026-12-14 23:13 HKT",
+  "updated": "2026-12-16 03:58 HKT",
   "news": [
     {
-      "title": "Stack Overflow 的老闆堅稱它不會消亡",
-      "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-      "summary": "今天，我正在與 Stack Overflow 執行長 Prashanth Chandrasekar 進行對話。這是 Prasanth 第三次參加這個節目，這很公平…",
+      "title": "人工智慧變得越來越聰明，並且更善於隱藏自己的意圖",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "summary": "人工智慧的最新進展不僅使代理變得更加聰明，而且還能夠更好地隱藏他們的行為。就這樣一致了…",
       "source": "The Verge"
     },
     {
-      "title": "2027 年，蘋果可能會推出智慧眼鏡和多款 iPhone",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "summary": "蘋果將推出一系列新產品來慶祝 iPhone 誕生 20 週年。",
-      "source": "TechCrunch"
+      "title": "Muse AI 現在有 Windows 應用程式",
+      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "summary": "Meta 現在正在推出一款適用於 Muse（其熱門 AI 代理）的 Windows 應用程序，您可以從 Microsoft Stor 下載該應用程式...",
+      "source": "The Verge"
     },
     {
-      "title": "Claude用戶最大的訴求是AI安全",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "summary": "Anthropic 向 490,074 名 Claude 和 Claude Code 用戶詢問了 AI 如何影響他們的生活以及他們想從電腦中得到什麼…",
-      "source": "TechCrunch"
+      "title": "Google的 Lyria 4 在生成歌曲之前先列出歌曲的結構",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "summary": "Lyria 4 是Google音樂製作 AI 的最新版本，它將在生成歌曲之前從一個大綱開始，包括…",
+      "source": "The Verge"
     },
     {
-      "title": "網路上流傳的人工智慧維京廢液還有更多內容",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "summary": "這些影片呼應了維京人風格的圖像，這些圖像縈繞在極右政治運動中。",
-      "source": "TechCrunch"
+      "title": "維基媒體稱其硬體成本已“增加兩倍”，而人工智慧機器人流量也無濟於事",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "summary": "託管維基百科的非營利組織維基媒體基金會在一篇部落格文章中表示，價格上漲是由於持續的短期...",
+      "source": "The Verge"
     },
     {
-      "title": "研究人員發現像俄羅斯方塊這樣的電玩遊戲可以阻礙人工智慧網路攻擊",
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "summary": "研究人員發現了一種不尋常的工具，可以幫助應對日益增長的人工智慧網路攻擊威脅。",
-      "source": "TechCrunch"
+      "title": "微軟前高階主管喬貝爾菲奧裡 (Joe Belfiore) 帶著新的人工智慧應用程式回歸",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "summary": "有一個新的人工智慧聊天應用程式出現 - 但它並沒有試圖完全取代 ChatGPT、Claude、Copilot 或 Gemini。內斯特…",
+      "source": "The Verge"
     },
     {
-      "title": "下載：人工智慧克隆醫生和尚未取得的突破",
-      "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "summary": "這是今天的《下載》版本，這是我們的工作日通訊，每天提供世界上正在發生的事情…",
-      "source": "MIT Tech"
+      "title": "Public的新交易平台是圍繞人工智慧建構的",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "summary": "數位經紀公司 Public 正在推出內建人工智慧功能的新交易平台的候補名單。該平台...",
+      "source": "The Verge"
     },
     {
-      "title": "醫生們每小時能得到 500 美元的報酬來創建自己的人工智慧克隆人",
-      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "summary": "製藥公司每年向醫生支付數十億美元進行市場研究，試圖了解他們為什麼開處方…",
-      "source": "MIT Tech"
+      "title": "2026年，AI娛樂還是太馬虎了",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "summary": "去年，關於生成式人工智慧如何改變好萊塢的討論比實際電影要多得多…",
+      "source": "The Verge"
+    },
+    {
+      "title": "富士軟片因 Vivi 編碼韌體瘋傳而發出警告",
+      "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "summary": "隨著易於使用的人工智慧編碼工具的出現，客製化相機韌體迅速流行，但富士膠片不鼓勵…",
+      "source": "The Verge"
     }
   ],
   "tools": [
     {
-      "title": "Jason AI GTM 安全帶 (Jason AI GTM Harness)",
-      "link": "https://www.producthunt.com/products/reply-io",
-      "desc": "AI 代理內部由 9 位專家組成的 GTM 團隊關聯",
-      "title_en": "Jason AI GTM Harness"
+      "title": "稅務代理 (tiun Revenue Agent)",
+      "link": "https://www.producthunt.com/products/tiun-2",
+      "desc": "詢問您的人工智慧是什麼在推動您的業務。零設定。討論 |關聯",
+      "title_en": "tiun Revenue Agent"
     },
     {
-      "title": "本能應用程式 (Instinct app)",
-      "link": "https://www.producthunt.com/products/instinct-3",
-      "desc": "訊息優先的個人人工智慧代理，現在擁有自己的應用程式關聯",
-      "title_en": "Instinct app"
+      "title": "ChatGPT 跳傘 (Skydive in ChatGPT)",
+      "link": "https://www.producthunt.com/products/openai",
+      "desc": "Speak or type and ChatGPT runs your Mac, 10x faster Discussion | Link",
+      "title_en": "Skydive in ChatGPT"
     },
     {
-      "title": "好吧 (Alrighty)",
-      "link": "https://www.producthunt.com/products/alrighty",
-      "desc": "改善 10 倍的電子郵件體驗關聯",
-      "title_en": "Alrighty"
+      "title": "回想者 (Recallnor)",
+      "link": "https://www.producthunt.com/products/recallnor",
+      "desc": "Keep your Claude Code sessions beyond 30 days Discussion | Link",
+      "title_en": "Recallnor"
     },
     {
-      "title": "自己的頁面2.0 (own.page 2.0)",
-      "link": "https://www.producthunt.com/products/own-page",
-      "desc": "貼上一個連結。人工智慧在生物討論中建立你的便當連結關聯",
-      "title_en": "own.page 2.0"
+      "title": "塔比特 (Tabbit)",
+      "link": "https://www.producthunt.com/products/tabbit-3",
+      "desc": "為 Mac 上的每個應用程式提供免費的 AI 自動完成功能關聯",
+      "title_en": "Tabbit"
     },
     {
-      "title": "首創 (DFIRST)",
-      "link": "https://www.producthunt.com/products/dfirst",
-      "desc": "行銷團隊的一位分享 Claude Code 代理商 討論 |關聯",
-      "title_en": "DFIRST"
+      "title": "聯合MCP (Unite MCP)",
+      "link": "https://www.producthunt.com/products/unite-mcp",
+      "desc": "建立獲勝廣告並在 Claude Discussion | 中對其進行預先測試關聯",
+      "title_en": "Unite MCP"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "Claude用戶最大的訴求是AI安全",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "summary": "Anthropic 向 490,074 名 Claude 和 Claude Code 用戶詢問了 AI 如何影響他們的生活以及他們想從電腦中得到什麼…",
-      "source": "TechCrunch"
+      "title": "微軟前高階主管喬貝爾菲奧裡 (Joe Belfiore) 帶著新的人工智慧應用程式回歸",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "summary": "有一個新的人工智慧聊天應用程式出現 - 但它並沒有試圖完全取代 ChatGPT、Claude、Copilot 或 Gemini。內斯特…",
+      "source": "The Verge"
     }
   ],
   "pick": {
-    "title": "Claude用戶最大的訴求是AI安全",
-    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "summary": "Anthropic 向 490,074 名 Claude 和 Claude Code 用戶詢問了 AI 如何影響他們的生活以及他們想從電腦中得到什麼…",
-    "source": "TechCrunch"
+    "title": "微軟前高階主管喬貝爾菲奧裡 (Joe Belfiore) 帶著新的人工智慧應用程式回歸",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+    "summary": "有一個新的人工智慧聊天應用程式出現 - 但它並沒有試圖完全取代 ChatGPT、Claude、Copilot 或 Gemini。內斯特…",
+    "source": "The Verge"
   },
   "steve_ideas": [],
   "history": {
@@ -20034,6 +20040,107 @@
         "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
         "summary": "Anthropic 向 490,074 名 Claude 和 Claude Code 用戶詢問了 AI 如何影響他們的生活以及他們想從電腦中得到什麼…",
         "source": "TechCrunch"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-16": {
+      "news": [
+        {
+          "title": "人工智慧變得越來越聰明，並且更善於隱藏自己的意圖",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+          "summary": "人工智慧的最新進展不僅使代理變得更加聰明，而且還能夠更好地隱藏他們的行為。就這樣一致了…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Muse AI 現在有 Windows 應用程式",
+          "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+          "summary": "Meta 現在正在推出一款適用於 Muse（其熱門 AI 代理）的 Windows 應用程序，您可以從 Microsoft Stor 下載該應用程式...",
+          "source": "The Verge"
+        },
+        {
+          "title": "Google的 Lyria 4 在生成歌曲之前先列出歌曲的結構",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+          "summary": "Lyria 4 是Google音樂製作 AI 的最新版本，它將在生成歌曲之前從一個大綱開始，包括…",
+          "source": "The Verge"
+        },
+        {
+          "title": "維基媒體稱其硬體成本已“增加兩倍”，而人工智慧機器人流量也無濟於事",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+          "summary": "託管維基百科的非營利組織維基媒體基金會在一篇部落格文章中表示，價格上漲是由於持續的短期...",
+          "source": "The Verge"
+        },
+        {
+          "title": "微軟前高階主管喬貝爾菲奧裡 (Joe Belfiore) 帶著新的人工智慧應用程式回歸",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+          "summary": "有一個新的人工智慧聊天應用程式出現 - 但它並沒有試圖完全取代 ChatGPT、Claude、Copilot 或 Gemini。內斯特…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Public的新交易平台是圍繞人工智慧建構的",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+          "summary": "數位經紀公司 Public 正在推出內建人工智慧功能的新交易平台的候補名單。該平台...",
+          "source": "The Verge"
+        },
+        {
+          "title": "2026年，AI娛樂還是太馬虎了",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+          "summary": "去年，關於生成式人工智慧如何改變好萊塢的討論比實際電影要多得多…",
+          "source": "The Verge"
+        },
+        {
+          "title": "富士軟片因 Vivi 編碼韌體瘋傳而發出警告",
+          "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+          "summary": "隨著易於使用的人工智慧編碼工具的出現，客製化相機韌體迅速流行，但富士膠片不鼓勵…",
+          "source": "The Verge"
+        }
+      ],
+      "tools": [
+        {
+          "title": "稅務代理 (tiun Revenue Agent)",
+          "link": "https://www.producthunt.com/products/tiun-2",
+          "desc": "詢問您的人工智慧是什麼在推動您的業務。零設定。討論 |關聯",
+          "title_en": "tiun Revenue Agent"
+        },
+        {
+          "title": "ChatGPT 跳傘 (Skydive in ChatGPT)",
+          "link": "https://www.producthunt.com/products/openai",
+          "desc": "Speak or type and ChatGPT runs your Mac, 10x faster Discussion | Link",
+          "title_en": "Skydive in ChatGPT"
+        },
+        {
+          "title": "回想者 (Recallnor)",
+          "link": "https://www.producthunt.com/products/recallnor",
+          "desc": "Keep your Claude Code sessions beyond 30 days Discussion | Link",
+          "title_en": "Recallnor"
+        },
+        {
+          "title": "塔比特 (Tabbit)",
+          "link": "https://www.producthunt.com/products/tabbit-3",
+          "desc": "為 Mac 上的每個應用程式提供免費的 AI 自動完成功能關聯",
+          "title_en": "Tabbit"
+        },
+        {
+          "title": "聯合MCP (Unite MCP)",
+          "link": "https://www.producthunt.com/products/unite-mcp",
+          "desc": "建立獲勝廣告並在 Claude Discussion | 中對其進行預先測試關聯",
+          "title_en": "Unite MCP"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "微軟前高階主管喬貝爾菲奧裡 (Joe Belfiore) 帶著新的人工智慧應用程式回歸",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+          "summary": "有一個新的人工智慧聊天應用程式出現 - 但它並沒有試圖完全取代 ChatGPT、Claude、Copilot 或 Gemini。內斯特…",
+          "source": "The Verge"
+        }
+      ],
+      "pick": {
+        "title": "微軟前高階主管喬貝爾菲奧裡 (Joe Belfiore) 帶著新的人工智慧應用程式回歸",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+        "summary": "有一個新的人工智慧聊天應用程式出現 - 但它並沒有試圖完全取代 ChatGPT、Claude、Copilot 或 Gemini。內斯特…",
+        "source": "The Verge"
       },
       "steve_ideas": []
     }
