@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-16 20:02 HKT",
+  "updated": "2026-12-17 14:51 HKT",
   "news": [
+    {
+      "title": "現在你可以透過 Meta 的 AI 智慧眼鏡與 Muse 對話",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glas…",
+      "source": "The Verge"
+    },
+    {
+      "title": "谷歌放棄了強迫學校允許人工智慧摘要使用搜尋的計劃",
+      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "summary": "谷歌在與…達成的和解協議中，改變了要求在學校產品中提供人工智慧概述和其他功能的政策。",
+      "source": "The Verge"
+    },
+    {
+      "title": "OpenAI 認為人工智慧代理需要變得更簡單",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's developme…",
+      "source": "The Verge"
+    },
+    {
+      "title": "Photoshop 和 Lightroom 將讓您停用生成式 AI",
+      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "summary": "在越來越多地將生成式人工智慧塞進其創意雲端應用程式後，Adobe 現在讓用戶能夠阻止…",
+      "source": "The Verge"
+    },
+    {
+      "title": "各國起訴人工智慧巨頭，要求其停止「超危險」人工智慧開發",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "summary": "四個州正在起訴一些世界上最大的人工智慧公司，包括 OpenAI、Anthropic、Google、Meta 和 SpaceX，我…",
+      "source": "The Verge"
+    },
+    {
+      "title": "ChatGPT 的 Skydive 是對人工智慧電腦未來的大膽想像",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "summary": "當有合理的替代方案時，我通常不願意與技術交談。但使用 ChatGPT 的 Skydive 語音後…",
+      "source": "The Verge"
+    },
     {
       "title": "人工智慧購物有問題、混亂，但也許對商業很有好處",
       "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
@@ -8,59 +44,35 @@
       "source": "The Verge"
     },
     {
-      "title": "Gemini 的電腦現在在 Mac 上免費使用",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "summary": "Google表示，既然電腦可以用於…，你可以讓 Gemini 在你的桌面上處理繁瑣或重複的任務。",
-      "source": "The Verge"
-    },
-    {
-      "title": "《紐約時報》與Google達成人工智慧授權協議",
-      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "summary": "出版商週二宣布，《紐約時報》已與Google達成人工智慧內容授權協議。畝下…",
-      "source": "The Verge"
-    },
-    {
-      "title": "人工智慧變得越來越聰明，並且更善於隱藏自己的意圖",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "summary": "人工智慧的最新進展不僅使智能體變得更加智能，而且能夠更好地隱藏自己的行為。就這樣一致了…",
-      "source": "The Verge"
-    },
-    {
-      "title": "Muse AI 現在有 Windows 應用程式",
-      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "summary": "Meta 現在正在推出一款適用於 Muse 的 Windows 應用程式（其熱門的 AI 代理程式），您可以從 Microsoft Stor 下載該應用程式...",
-      "source": "The Verge"
-    },
-    {
-      "title": "Google的 Lyria 4 在生成歌曲之前先列出歌曲的結構",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "summary": "Lyria 4 是Google音樂製作 AI 的最新版本，它將在生成歌曲之前從一個大綱開始，包括…",
-      "source": "The Verge"
-    },
-    {
-      "title": "維基媒體稱其硬體成本已“增加兩倍”，而人工智慧機器人流量也無濟於事",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "summary": "託管維基百科的非營利組織維基媒體基金會在一篇部落格文章中表示，價格上漲是由於持續的短期...",
-      "source": "The Verge"
-    },
-    {
-      "title": "微軟前高階主管喬貝爾菲奧裡 (Joe Belfiore) 帶著新的人工智慧應用程式回歸",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "summary": "有一個新的人工智慧聊天應用程式出現 - 但它並沒有試圖完全取代 ChatGPT、Claude、Copilot 或 Gemini。內斯特…",
-      "source": "The Verge"
+      "title": "Higgsfield 如何圍繞 AI 影片建立快速成長的業務",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com…",
+      "source": "TechCrunch"
     }
   ],
   "tools": [
     {
-      "title": "Nemotron 3.5 決策 (Nemotron 3.5 Decision)",
-      "link": "https://www.producthunt.com/products/nvidia",
-      "desc": "AI 代理的智慧決策討論 |關聯",
-      "title_en": "Nemotron 3.5 Decision"
+      "title": "適用於 Linux 的 Blip AI (Blip AI for Linux)",
+      "link": "https://www.producthunt.com/products/blip-ai-for-linux",
+      "desc": "適用於每個 Linux 應用程式的語音轉文字關聯",
+      "title_en": "Blip AI for Linux"
+    },
+    {
+      "title": "固體實驗室 (Solid Labs)",
+      "link": "https://www.producthunt.com/products/solid-labs",
+      "desc": "AI創意引擎，根據真實素材製作影片廣告 討論 |關聯",
+      "title_en": "Solid Labs"
+    },
+    {
+      "title": "觀塔.ai (viewtower.ai)",
+      "link": "https://www.producthunt.com/products/viewtower-ai",
+      "desc": "在您的團隊和座席中管理和同步 AI 座席技能。討論 |關聯",
+      "title_en": "viewtower.ai"
     },
     {
       "title": "麻雀客戶關係管理 (SparrowCRM)",
       "link": "https://www.producthunt.com/products/sparrowcrm",
-      "desc": "用於研究、接觸和留住客戶的統一情境 AI CRM 討論 |關聯",
+      "desc": "統一情境 AI CRM 用於研究、接觸和留住客戶關聯",
       "title_en": "SparrowCRM"
     },
     {
@@ -68,40 +80,47 @@
       "link": "https://www.producthunt.com/products/gleap",
       "desc": "人工智慧代理將用戶支援票證轉化為合併代碼關聯",
       "title_en": "Gleap 2"
-    },
-    {
-      "title": "適用於 Linux 的 Blip AI (Blip AI for Linux)",
-      "link": "https://www.producthunt.com/products/blip-ai-for-linux",
-      "desc": "適用於所有 Linux 應用程式的語音轉文字關聯",
-      "title_en": "Blip AI for Linux"
-    },
-    {
-      "title": "魯森 (Loosn)",
-      "link": "https://www.producthunt.com/products/loosn",
-      "desc": "13 分鐘 AI 物理治療，由有執照的 PT 提供支援 討論 |關聯",
-      "title_en": "Loosn"
     }
   ],
-  "suniverse_news": [],
-  "suniverse_tools": [],
-  "major": [
+  "suniverse_news": [
     {
-      "title": "Gemini 的電腦現在在 Mac 上免費使用",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "summary": "Google表示，既然電腦可以用於…，你可以讓 Gemini 在你的桌面上處理繁瑣或重複的任務。",
+      "title": "Photoshop 和 Lightroom 將讓您停用生成式 AI",
+      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "summary": "在越來越多地將生成式人工智慧塞進其創意雲端應用程式後，Adobe 現在讓用戶能夠阻止…",
       "source": "The Verge"
     },
     {
-      "title": "微軟前高階主管喬貝爾菲奧裡 (Joe Belfiore) 帶著新的人工智慧應用程式回歸",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "summary": "有一個新的人工智慧聊天應用程式出現 - 但它並沒有試圖完全取代 ChatGPT、Claude、Copilot 或 Gemini。內斯特…",
+      "title": "Higgsfield 如何圍繞 AI 影片建立快速成長的業務",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com…",
+      "source": "TechCrunch"
+    }
+  ],
+  "suniverse_tools": [],
+  "major": [
+    {
+      "title": "OpenAI 認為人工智慧代理需要變得更簡單",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's developme…",
+      "source": "The Verge"
+    },
+    {
+      "title": "各國起訴人工智慧巨頭，要求其停止「超危險」人工智慧開發",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "summary": "四個州正在起訴一些世界上最大的人工智慧公司，包括 OpenAI、Anthropic、Google、Meta 和 SpaceX，我…",
+      "source": "The Verge"
+    },
+    {
+      "title": "ChatGPT 的 Skydive 是對人工智慧電腦未來的大膽想像",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "summary": "當有合理的替代方案時，我通常不願意與技術交談。但使用 ChatGPT 的 Skydive 語音後…",
       "source": "The Verge"
     }
   ],
   "pick": {
-    "title": "Gemini 的電腦現在在 Mac 上免費使用",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-    "summary": "Google表示，既然電腦可以用於…，你可以讓 Gemini 在你的桌面上處理繁瑣或重複的任務。",
+    "title": "OpenAI 認為人工智慧代理需要變得更簡單",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's developme…",
     "source": "The Verge"
   },
   "steve_ideas": [],
@@ -20152,6 +20171,132 @@
         "title": "Gemini 的電腦現在在 Mac 上免費使用",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
         "summary": "Google表示，既然電腦可以用於…，你可以讓 Gemini 在你的桌面上處理繁瑣或重複的任務。",
+        "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-17": {
+      "news": [
+        {
+          "title": "現在你可以透過 Meta 的 AI 智慧眼鏡與 Muse 對話",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glas…",
+          "source": "The Verge"
+        },
+        {
+          "title": "谷歌放棄了強迫學校允許人工智慧摘要使用搜尋的計劃",
+          "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "summary": "谷歌在與…達成的和解協議中，改變了要求在學校產品中提供人工智慧概述和其他功能的政策。",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI 認為人工智慧代理需要變得更簡單",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's developme…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Photoshop 和 Lightroom 將讓您停用生成式 AI",
+          "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+          "summary": "在越來越多地將生成式人工智慧塞進其創意雲端應用程式後，Adobe 現在讓用戶能夠阻止…",
+          "source": "The Verge"
+        },
+        {
+          "title": "各國起訴人工智慧巨頭，要求其停止「超危險」人工智慧開發",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "summary": "四個州正在起訴一些世界上最大的人工智慧公司，包括 OpenAI、Anthropic、Google、Meta 和 SpaceX，我…",
+          "source": "The Verge"
+        },
+        {
+          "title": "ChatGPT 的 Skydive 是對人工智慧電腦未來的大膽想像",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+          "summary": "當有合理的替代方案時，我通常不願意與技術交談。但使用 ChatGPT 的 Skydive 語音後…",
+          "source": "The Verge"
+        },
+        {
+          "title": "人工智慧購物有問題、混亂，但也許對商業很有好處",
+          "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+          "summary": "1916 年 9 月，在田納西州孟菲斯的一家新雜貨店，企業精神仍然活躍。那裡，在…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Higgsfield 如何圍繞 AI 影片建立快速成長的業務",
+          "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com…",
+          "source": "TechCrunch"
+        }
+      ],
+      "tools": [
+        {
+          "title": "適用於 Linux 的 Blip AI (Blip AI for Linux)",
+          "link": "https://www.producthunt.com/products/blip-ai-for-linux",
+          "desc": "適用於每個 Linux 應用程式的語音轉文字關聯",
+          "title_en": "Blip AI for Linux"
+        },
+        {
+          "title": "固體實驗室 (Solid Labs)",
+          "link": "https://www.producthunt.com/products/solid-labs",
+          "desc": "AI創意引擎，根據真實素材製作影片廣告 討論 |關聯",
+          "title_en": "Solid Labs"
+        },
+        {
+          "title": "觀塔.ai (viewtower.ai)",
+          "link": "https://www.producthunt.com/products/viewtower-ai",
+          "desc": "在您的團隊和座席中管理和同步 AI 座席技能。討論 |關聯",
+          "title_en": "viewtower.ai"
+        },
+        {
+          "title": "麻雀客戶關係管理 (SparrowCRM)",
+          "link": "https://www.producthunt.com/products/sparrowcrm",
+          "desc": "統一情境 AI CRM 用於研究、接觸和留住客戶關聯",
+          "title_en": "SparrowCRM"
+        },
+        {
+          "title": "格萊普 2 (Gleap 2)",
+          "link": "https://www.producthunt.com/products/gleap",
+          "desc": "人工智慧代理將用戶支援票證轉化為合併代碼關聯",
+          "title_en": "Gleap 2"
+        }
+      ],
+      "suniverse_news": [
+        {
+          "title": "Photoshop 和 Lightroom 將讓您停用生成式 AI",
+          "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+          "summary": "在越來越多地將生成式人工智慧塞進其創意雲端應用程式後，Adobe 現在讓用戶能夠阻止…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Higgsfield 如何圍繞 AI 影片建立快速成長的業務",
+          "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com…",
+          "source": "TechCrunch"
+        }
+      ],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "OpenAI 認為人工智慧代理需要變得更簡單",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's developme…",
+          "source": "The Verge"
+        },
+        {
+          "title": "各國起訴人工智慧巨頭，要求其停止「超危險」人工智慧開發",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "summary": "四個州正在起訴一些世界上最大的人工智慧公司，包括 OpenAI、Anthropic、Google、Meta 和 SpaceX，我…",
+          "source": "The Verge"
+        },
+        {
+          "title": "ChatGPT 的 Skydive 是對人工智慧電腦未來的大膽想像",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+          "summary": "當有合理的替代方案時，我通常不願意與技術交談。但使用 ChatGPT 的 Skydive 語音後…",
+          "source": "The Verge"
+        }
+      ],
+      "pick": {
+        "title": "OpenAI 認為人工智慧代理需要變得更簡單",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+        "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's developme…",
         "source": "The Verge"
       },
       "steve_ideas": []
