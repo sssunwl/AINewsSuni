@@ -1,126 +1,101 @@
 {
-  "updated": "2026-12-17 14:51 HKT",
+  "updated": "2026-12-18 14:10 HKT",
   "news": [
     {
-      "title": "現在你可以透過 Meta 的 AI 智慧眼鏡與 Muse 對話",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glas…",
+      "title": "Meta 的大型人工智慧資料中心正在考驗國會的新許可法",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "summary": "為了為 Meta 在路易斯安那州農村地區規劃的資料中心供電，當地公用事業公司 Entergy 希望建造 7 個新的燃氣發電廠…",
       "source": "The Verge"
     },
     {
-      "title": "谷歌放棄了強迫學校允許人工智慧摘要使用搜尋的計劃",
-      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "summary": "谷歌在與…達成的和解協議中，改變了要求在學校產品中提供人工智慧概述和其他功能的政策。",
+      "title": "國會發現了一個比黃仁勳更讓他們生氣的人",
+      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "summary": "商務部長霍華德·盧特尼克面對持懷疑態度且常常公開表示輕蔑的兩黨參議員小組…",
       "source": "The Verge"
     },
     {
-      "title": "OpenAI 認為人工智慧代理需要變得更簡單",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's developme…",
+      "title": "人們正在病毒般地將 GPT-6.3 Astra 變成監控機器",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "summary": "從猜測 PIN 碼和讀唇語，到重建撕碎的文件和從動作中破解筆跡…",
       "source": "The Verge"
     },
     {
-      "title": "Photoshop 和 Lightroom 將讓您停用生成式 AI",
-      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "summary": "在越來越多地將生成式人工智慧塞進其創意雲端應用程式後，Adobe 現在讓用戶能夠阻止…",
+      "title": "現在您可以使用 Claude 在其他應用程式和網站中聽寫文本",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "summary": "Claude桌面應用程式中的一個新的快速寫入測試版功能可讓您在文字中使用人工智慧輸入，就像您直接在其他語言中說話一樣…",
       "source": "The Verge"
     },
     {
-      "title": "各國起訴人工智慧巨頭，要求其停止「超危險」人工智慧開發",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "summary": "四個州正在起訴一些世界上最大的人工智慧公司，包括 OpenAI、Anthropic、Google、Meta 和 SpaceX，我…",
+      "title": "Signal 的 Meredith Whittaker 警告人工智慧可能會在兩年內結束私人訊息傳遞",
+      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "summary": "今天，我正在與信號基金會主席梅雷迪思·惠特克（Meredith Whittaker）交談，信號基金會是一個監督加密貨幣的非營利組織…",
       "source": "The Verge"
     },
     {
-      "title": "ChatGPT 的 Skydive 是對人工智慧電腦未來的大膽想像",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "summary": "當有合理的替代方案時，我通常不願意與技術交談。但使用 ChatGPT 的 Skydive 語音後…",
+      "title": "誰對人工智慧代理用你的錢做什麼負責？沒有人確定",
+      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "summary": "過去幾個月，花旗銀行、美國銀行、摩根大通等金融機構都發出警告…",
       "source": "The Verge"
     },
     {
-      "title": "人工智慧購物有問題、混亂，但也許對商業很有好處",
-      "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-      "summary": "1916 年 9 月，在田納西州孟菲斯的一家新雜貨店，企業精神仍然活躍。那裡，在…",
-      "source": "The Verge"
+      "title": "Thinking Machines 在首次展示大約七個月後推出了其實時人工智慧模型的有限預覽版",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was comi…",
+      "source": "TechCrunch"
     },
     {
-      "title": "Higgsfield 如何圍繞 AI 影片建立快速成長的業務",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com…",
+      "title": "印度深層的科技野心與其創投公司的風險偏好相衝突",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell …",
       "source": "TechCrunch"
     }
   ],
   "tools": [
     {
-      "title": "適用於 Linux 的 Blip AI (Blip AI for Linux)",
-      "link": "https://www.producthunt.com/products/blip-ai-for-linux",
-      "desc": "適用於每個 Linux 應用程式的語音轉文字關聯",
-      "title_en": "Blip AI for Linux"
+      "title": "阿特夫 (Ateve)",
+      "link": "https://www.producthunt.com/products/ateve",
+      "desc": "為 AI 代理構建的搜索，成本僅為 Exa 討論的一小部分 |關聯",
+      "title_en": "Ateve"
     },
     {
-      "title": "固體實驗室 (Solid Labs)",
-      "link": "https://www.producthunt.com/products/solid-labs",
-      "desc": "AI創意引擎，根據真實素材製作影片廣告 討論 |關聯",
-      "title_en": "Solid Labs"
+      "title": "麥迪魯姆工作室 (Madiroom Studio)",
+      "link": "https://www.producthunt.com/products/madiroom-studio",
+      "desc": "適用於 DAW、Synth V 和 Suno 封面討論的 AI 多軌 MIDI 工作室關聯",
+      "title_en": "Madiroom Studio"
     },
     {
-      "title": "觀塔.ai (viewtower.ai)",
-      "link": "https://www.producthunt.com/products/viewtower-ai",
-      "desc": "在您的團隊和座席中管理和同步 AI 座席技能。討論 |關聯",
-      "title_en": "viewtower.ai"
+      "title": "谷歌地圖駕駛模擬器 (Google Maps Driving Simulator)",
+      "link": "https://www.producthunt.com/products/google-maps-driving-simulator",
+      "desc": "在瀏覽器中在地球上的任何地方駕駛汽車和火車關聯",
+      "title_en": "Google Maps Driving Simulator"
     },
     {
-      "title": "麻雀客戶關係管理 (SparrowCRM)",
-      "link": "https://www.producthunt.com/products/sparrowcrm",
-      "desc": "統一情境 AI CRM 用於研究、接觸和留住客戶關聯",
-      "title_en": "SparrowCRM"
+      "title": "沃奇 (Vocci)",
+      "link": "https://www.producthunt.com/products/vocci",
+      "desc": "將對話轉換為 Claude 或 Codex 的任務 討論 |關聯",
+      "title_en": "Vocci"
     },
     {
-      "title": "格萊普 2 (Gleap 2)",
-      "link": "https://www.producthunt.com/products/gleap",
-      "desc": "人工智慧代理將用戶支援票證轉化為合併代碼關聯",
-      "title_en": "Gleap 2"
+      "title": "Replit、Claude Code 的免費 AI 滲透測試 (Free AI pentest for Replit, Claude Code)",
+      "link": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps",
+      "desc": "1-Replit（和其他vive工具）的提示安全性+修復討論|關聯",
+      "title_en": "Free AI pentest for Replit, Claude Code"
     }
   ],
-  "suniverse_news": [
-    {
-      "title": "Photoshop 和 Lightroom 將讓您停用生成式 AI",
-      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "summary": "在越來越多地將生成式人工智慧塞進其創意雲端應用程式後，Adobe 現在讓用戶能夠阻止…",
-      "source": "The Verge"
-    },
-    {
-      "title": "Higgsfield 如何圍繞 AI 影片建立快速成長的業務",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com…",
-      "source": "TechCrunch"
-    }
-  ],
+  "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "OpenAI 認為人工智慧代理需要變得更簡單",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's developme…",
-      "source": "The Verge"
-    },
-    {
-      "title": "各國起訴人工智慧巨頭，要求其停止「超危險」人工智慧開發",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "summary": "四個州正在起訴一些世界上最大的人工智慧公司，包括 OpenAI、Anthropic、Google、Meta 和 SpaceX，我…",
-      "source": "The Verge"
-    },
-    {
-      "title": "ChatGPT 的 Skydive 是對人工智慧電腦未來的大膽想像",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "summary": "當有合理的替代方案時，我通常不願意與技術交談。但使用 ChatGPT 的 Skydive 語音後…",
+      "title": "現在您可以使用 Claude 在其他應用程式和網站中聽寫文本",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "summary": "Claude桌面應用程式中的一個新的快速寫入測試版功能可讓您在文字中使用人工智慧輸入，就像您直接在其他語言中說話一樣…",
       "source": "The Verge"
     }
   ],
   "pick": {
-    "title": "OpenAI 認為人工智慧代理需要變得更簡單",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-    "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's developme…",
+    "title": "現在您可以使用 Claude 在其他應用程式和網站中聽寫文本",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+    "summary": "Claude桌面應用程式中的一個新的快速寫入測試版功能可讓您在文字中使用人工智慧輸入，就像您直接在其他語言中說話一樣…",
     "source": "The Verge"
   },
   "steve_ideas": [],
@@ -20297,6 +20272,107 @@
         "title": "OpenAI 認為人工智慧代理需要變得更簡單",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
         "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's developme…",
+        "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-18": {
+      "news": [
+        {
+          "title": "Meta 的大型人工智慧資料中心正在考驗國會的新許可法",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "summary": "為了為 Meta 在路易斯安那州農村地區規劃的資料中心供電，當地公用事業公司 Entergy 希望建造 7 個新的燃氣發電廠…",
+          "source": "The Verge"
+        },
+        {
+          "title": "國會發現了一個比黃仁勳更讓他們生氣的人",
+          "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+          "summary": "商務部長霍華德·盧特尼克面對持懷疑態度且常常公開表示輕蔑的兩黨參議員小組…",
+          "source": "The Verge"
+        },
+        {
+          "title": "人們正在病毒般地將 GPT-6.3 Astra 變成監控機器",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "summary": "從猜測 PIN 碼和讀唇語，到重建撕碎的文件和從動作中破解筆跡…",
+          "source": "The Verge"
+        },
+        {
+          "title": "現在您可以使用 Claude 在其他應用程式和網站中聽寫文本",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "summary": "Claude桌面應用程式中的一個新的快速寫入測試版功能可讓您在文字中使用人工智慧輸入，就像您直接在其他語言中說話一樣…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Signal 的 Meredith Whittaker 警告人工智慧可能會在兩年內結束私人訊息傳遞",
+          "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+          "summary": "今天，我正在與信號基金會主席梅雷迪思·惠特克（Meredith Whittaker）交談，信號基金會是一個監督加密貨幣的非營利組織…",
+          "source": "The Verge"
+        },
+        {
+          "title": "誰對人工智慧代理用你的錢做什麼負責？沒有人確定",
+          "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "summary": "過去幾個月，花旗銀行、美國銀行、摩根大通等金融機構都發出警告…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Thinking Machines 在首次展示大約七個月後推出了其實時人工智慧模型的有限預覽版",
+          "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was comi…",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "印度深層的科技野心與其創投公司的風險偏好相衝突",
+          "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell …",
+          "source": "TechCrunch"
+        }
+      ],
+      "tools": [
+        {
+          "title": "阿特夫 (Ateve)",
+          "link": "https://www.producthunt.com/products/ateve",
+          "desc": "為 AI 代理構建的搜索，成本僅為 Exa 討論的一小部分 |關聯",
+          "title_en": "Ateve"
+        },
+        {
+          "title": "麥迪魯姆工作室 (Madiroom Studio)",
+          "link": "https://www.producthunt.com/products/madiroom-studio",
+          "desc": "適用於 DAW、Synth V 和 Suno 封面討論的 AI 多軌 MIDI 工作室關聯",
+          "title_en": "Madiroom Studio"
+        },
+        {
+          "title": "谷歌地圖駕駛模擬器 (Google Maps Driving Simulator)",
+          "link": "https://www.producthunt.com/products/google-maps-driving-simulator",
+          "desc": "在瀏覽器中在地球上的任何地方駕駛汽車和火車關聯",
+          "title_en": "Google Maps Driving Simulator"
+        },
+        {
+          "title": "沃奇 (Vocci)",
+          "link": "https://www.producthunt.com/products/vocci",
+          "desc": "將對話轉換為 Claude 或 Codex 的任務 討論 |關聯",
+          "title_en": "Vocci"
+        },
+        {
+          "title": "Replit、Claude Code 的免費 AI 滲透測試 (Free AI pentest for Replit, Claude Code)",
+          "link": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps",
+          "desc": "1-Replit（和其他vive工具）的提示安全性+修復討論|關聯",
+          "title_en": "Free AI pentest for Replit, Claude Code"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "現在您可以使用 Claude 在其他應用程式和網站中聽寫文本",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "summary": "Claude桌面應用程式中的一個新的快速寫入測試版功能可讓您在文字中使用人工智慧輸入，就像您直接在其他語言中說話一樣…",
+          "source": "The Verge"
+        }
+      ],
+      "pick": {
+        "title": "現在您可以使用 Claude 在其他應用程式和網站中聽寫文本",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+        "summary": "Claude桌面應用程式中的一個新的快速寫入測試版功能可讓您在文字中使用人工智慧輸入，就像您直接在其他語言中說話一樣…",
         "source": "The Verge"
       },
       "steve_ideas": []
