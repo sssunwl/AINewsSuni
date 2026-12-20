@@ -1,114 +1,84 @@
 {
-  "updated": "2026-12-19 13:54 HKT",
+  "updated": "2026-12-20 13:52 HKT",
   "news": [
     {
-      "title": "ChatGPT 的 Skydive 語音控制現已登陸 Windows",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "summary": "OpenAI 本週早些時候剛剛在 macOS 上推出了適用於電腦的 Skydive 語音控制模式，但現在可以在…",
+      "title": "這一年人工智慧變得更好，但反對聲音變得更嚴重",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions abo…",
       "source": "The Verge"
     },
     {
-      "title": "FTC 和 DOJ 表示反向收購需要經過反托拉斯審查",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "summary": "一家公司從另一家公司收購人才和技術的交易對於科技巨頭吞併你來說已經很常見了…",
+      "title": "當然AI無法製作GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "summary": "今年最大、最具影響力的文化之所以引人注目，很大程度上是因為它是由人們創造的…",
       "source": "The Verge"
     },
     {
-      "title": "Anthropic 希望科學家測試Claude的數千項生物學“發現”",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "summary": "Anthropic 表示，其 Claude AI 代理程式已經在生物學領域產生了「數以萬計」的潛在發現。現在，公司...",
+      "title": "2026 年我們最喜歡的安裝程序",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "summary": "嗨，朋友們！歡迎來到安裝程式第 156 號，這是世界上最好、最前沿的東西的指南。 （如果你是新來的...",
       "source": "The Verge"
     },
     {
-      "title": "Meta 的大型人工智慧資料中心正在考驗國會的新許可法",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "summary": "為了為 Meta 在路易斯安那州農村地區規劃的資料中心供電，當地公用事業公司 Entergy 希望建造 7 個新的燃氣發電廠…",
-      "source": "The Verge"
-    },
-    {
-      "title": "a16z 明星 Martin Casado 談為什麼我們不應該擔心人工智慧安全災難",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "summary": "安德森·霍洛維茨 (Andreessen Horowitz) 的明星人工智慧投資者馬丁·卡薩多 (Martin Casado) 談到了所有困擾他的人工智慧問題（他有自己的看法…",
+      "title": "美國聯邦航空局舉報人稱人工智慧的推出讓空中交通管制員“感到困惑和沮喪”",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "summary": "美國聯邦航空管理局的一名空中交通管制員表示，一種名為…的人工智慧工具的“倉促整合”",
       "source": "TechCrunch"
     },
     {
-      "title": "EFF 呼籲谷歌讓所有人關閉搜尋中的人工智慧，並推出人工智慧刪除擴充功能",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "summary": "該數位版權組織還推出了一個免費的瀏覽器擴展，可以從 Google 和 Bi 中刪除人工智慧生成的摘要…",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Anthropic 希望加快人工智慧的發展步伐。華爾街押注加速發展。",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers p…",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "OpenAI 為 ChatGPT 添加即時視訊聊天",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "summary": "這意味著用戶可以透過手機相機向 ChatGPT 展示他們周圍的情況，以便根據他們所看到的內容獲得答案…",
+      "title": "Anthropic 限制人工智慧研究是為了安全，還是為了「壓制」其競爭對手？",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "Anthropic 表示，“我們預計這種方法不會受歡迎。”",
       "source": "TechCrunch"
     }
   ],
   "tools": [
     {
-      "title": "欣托拉 (Hintora)",
-      "link": "https://www.producthunt.com/products/hintora",
-      "desc": "與可以看到您螢幕的人工智慧進行 Facetime 討論 |關聯",
-      "title_en": "Hintora"
+      "title": "一旦UI 3.x (Once UI 3.x)",
+      "link": "https://www.producthunt.com/products/once-ui-for-figma",
+      "desc": "您的人工智慧代理編寫、檢查和運行的設計系統關聯",
+      "title_en": "Once UI 3.x"
     },
     {
-      "title": "穆希德瀏覽器 (Murshid Browser)",
-      "link": "https://www.producthunt.com/products/murshid-browser",
-      "desc": "⌘T 討論中使用 WebBrain AI 的開源 Arc 替代方案關聯",
-      "title_en": "Murshid Browser"
+      "title": "擰2.0 (Wring 2.0)",
+      "link": "https://www.producthunt.com/products/wring",
+      "desc": "在 Mac 上離線貼上到 AI 之前編輯機密關聯",
+      "title_en": "Wring 2.0"
     },
     {
-      "title": "萬德奧 (Wandeo)",
-      "link": "https://www.producthunt.com/products/wandeo",
-      "desc": "您的產品視訊端對端 AI 總監關聯",
-      "title_en": "Wandeo"
+      "title": "ABBYY FineParser",
+      "link": "https://www.producthunt.com/products/abbyy-fineparser",
+      "desc": "自託管文檔解析可將 LLM 代幣減少 40% 討論 |關聯",
+      "title_en": "ABBYY FineParser"
     },
     {
-      "title": "神經畫布 (Neural Canvas)",
-      "link": "https://www.producthunt.com/products/neural-canvas-3",
-      "desc": "人工智慧邊說話邊畫畫。你改變接下來發生的事。討論 |關聯",
-      "title_en": "Neural Canvas"
+      "title": "Agentrail",
+      "link": "https://www.producthunt.com/products/agentrail-2",
+      "desc": "Analytics, Evals & Gateway for AI Agent Users Discussion | Link",
+      "title_en": "Agentrail"
     },
     {
-      "title": "開放Qodex (OpenQodex)",
-      "link": "https://www.producthunt.com/products/openqodex",
-      "desc": "使用您自己的 AI 訂閱進行開源 AI 程式碼審查 討論 |關聯",
-      "title_en": "OpenQodex"
+      "title": "HeyGen 身份庫 (HeyGen Identity Vault)",
+      "link": "https://www.producthunt.com/products/heygen",
+      "desc": "保護您的肖像免遭未經授權的 AI 頭像創建 討論 |關聯",
+      "title_en": "HeyGen Identity Vault"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "ChatGPT 的 Skydive 語音控制現已登陸 Windows",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "summary": "OpenAI 本週早些時候剛剛在 macOS 上推出了適用於電腦的 Skydive 語音控制模式，但現在可以在…",
-      "source": "The Verge"
-    },
-    {
-      "title": "Anthropic 希望科學家測試Claude的數千項生物學“發現”",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "summary": "Anthropic 表示，其 Claude AI 代理程式已經在生物學領域產生了「數以萬計」的潛在發現。現在，公司...",
-      "source": "The Verge"
-    },
-    {
-      "title": "Anthropic 希望加快人工智慧的發展步伐。華爾街押注加速發展。",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers p…",
+      "title": "Anthropic 限制人工智慧研究是為了安全，還是為了「壓制」其競爭對手？",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "Anthropic 表示，“我們預計這種方法不會受歡迎。”",
       "source": "TechCrunch"
     }
   ],
   "pick": {
-    "title": "ChatGPT 的 Skydive 語音控制現已登陸 Windows",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-    "summary": "OpenAI 本週早些時候剛剛在 macOS 上推出了適用於電腦的 Skydive 語音控制模式，但現在可以在…",
-    "source": "The Verge"
+    "title": "Anthropic 限制人工智慧研究是為了安全，還是為了「壓制」其競爭對手？",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "summary": "Anthropic 表示，“我們預計這種方法不會受歡迎。”",
+    "source": "TechCrunch"
   },
   "steve_ideas": [],
   "history": {
@@ -20499,6 +20469,89 @@
         "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
         "summary": "OpenAI 本週早些時候剛剛在 macOS 上推出了適用於電腦的 Skydive 語音控制模式，但現在可以在…",
         "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-20": {
+      "news": [
+        {
+          "title": "這一年人工智慧變得更好，但反對聲音變得更嚴重",
+          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions abo…",
+          "source": "The Verge"
+        },
+        {
+          "title": "當然AI無法製作GTA VI",
+          "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "summary": "今年最大、最具影響力的文化之所以引人注目，很大程度上是因為它是由人們創造的…",
+          "source": "The Verge"
+        },
+        {
+          "title": "2026 年我們最喜歡的安裝程序",
+          "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "summary": "嗨，朋友們！歡迎來到安裝程式第 156 號，這是世界上最好、最前沿的東西的指南。 （如果你是新來的...",
+          "source": "The Verge"
+        },
+        {
+          "title": "美國聯邦航空局舉報人稱人工智慧的推出讓空中交通管制員“感到困惑和沮喪”",
+          "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "summary": "美國聯邦航空管理局的一名空中交通管制員表示，一種名為…的人工智慧工具的“倉促整合”",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Anthropic 限制人工智慧研究是為了安全，還是為了「壓制」其競爭對手？",
+          "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "summary": "Anthropic 表示，“我們預計這種方法不會受歡迎。”",
+          "source": "TechCrunch"
+        }
+      ],
+      "tools": [
+        {
+          "title": "一旦UI 3.x (Once UI 3.x)",
+          "link": "https://www.producthunt.com/products/once-ui-for-figma",
+          "desc": "您的人工智慧代理編寫、檢查和運行的設計系統關聯",
+          "title_en": "Once UI 3.x"
+        },
+        {
+          "title": "擰2.0 (Wring 2.0)",
+          "link": "https://www.producthunt.com/products/wring",
+          "desc": "在 Mac 上離線貼上到 AI 之前編輯機密關聯",
+          "title_en": "Wring 2.0"
+        },
+        {
+          "title": "ABBYY FineParser",
+          "link": "https://www.producthunt.com/products/abbyy-fineparser",
+          "desc": "自託管文檔解析可將 LLM 代幣減少 40% 討論 |關聯",
+          "title_en": "ABBYY FineParser"
+        },
+        {
+          "title": "Agentrail",
+          "link": "https://www.producthunt.com/products/agentrail-2",
+          "desc": "Analytics, Evals & Gateway for AI Agent Users Discussion | Link",
+          "title_en": "Agentrail"
+        },
+        {
+          "title": "HeyGen 身份庫 (HeyGen Identity Vault)",
+          "link": "https://www.producthunt.com/products/heygen",
+          "desc": "保護您的肖像免遭未經授權的 AI 頭像創建 討論 |關聯",
+          "title_en": "HeyGen Identity Vault"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "Anthropic 限制人工智慧研究是為了安全，還是為了「壓制」其競爭對手？",
+          "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "summary": "Anthropic 表示，“我們預計這種方法不會受歡迎。”",
+          "source": "TechCrunch"
+        }
+      ],
+      "pick": {
+        "title": "Anthropic 限制人工智慧研究是為了安全，還是為了「壓制」其競爭對手？",
+        "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "summary": "Anthropic 表示，“我們預計這種方法不會受歡迎。”",
+        "source": "TechCrunch"
       },
       "steve_ideas": []
     }
