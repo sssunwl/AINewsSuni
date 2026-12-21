@@ -1,84 +1,102 @@
 {
-  "updated": "2026-12-20 13:52 HKT",
+  "updated": "2026-12-21 14:49 HKT",
   "news": [
     {
-      "title": "這一年人工智慧變得更好，但反對聲音變得更嚴重",
-      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions abo…",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and ot…",
       "source": "The Verge"
     },
     {
-      "title": "當然AI無法製作GTA VI",
-      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "summary": "今年最大、最具影響力的文化之所以引人注目，很大程度上是因為它是由人們創造的…",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some o…",
       "source": "The Verge"
     },
     {
-      "title": "2026 年我們最喜歡的安裝程序",
-      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "summary": "嗨，朋友們！歡迎來到安裝程式第 156 號，這是世界上最好、最前沿的東西的指南。 （如果你是新來的...",
-      "source": "The Verge"
-    },
-    {
-      "title": "美國聯邦航空局舉報人稱人工智慧的推出讓空中交通管制員“感到困惑和沮喪”",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "summary": "美國聯邦航空管理局的一名空中交通管制員表示，一種名為…的人工智慧工具的“倉促整合”",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downl…",
       "source": "TechCrunch"
     },
     {
-      "title": "Anthropic 限制人工智慧研究是為了安全，還是為了「壓制」其競爭對手？",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "summary": "Anthropic 表示，“我們預計這種方法不會受歡迎。”",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "summary": "The House could take up the bill on Monday.",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his …",
       "source": "TechCrunch"
     }
   ],
   "tools": [
     {
-      "title": "一旦UI 3.x (Once UI 3.x)",
-      "link": "https://www.producthunt.com/products/once-ui-for-figma",
-      "desc": "您的人工智慧代理編寫、檢查和運行的設計系統關聯",
-      "title_en": "Once UI 3.x"
+      "title": "Hue",
+      "link": "https://www.producthunt.com/products/hue-5",
+      "desc": "Test your AI agent in simulated Gmail, Slack and more Discussion | Link",
+      "title_en": "Hue"
     },
     {
-      "title": "擰2.0 (Wring 2.0)",
-      "link": "https://www.producthunt.com/products/wring",
-      "desc": "在 Mac 上離線貼上到 AI 之前編輯機密關聯",
-      "title_en": "Wring 2.0"
+      "title": "Rocky",
+      "link": "https://www.producthunt.com/products/rocky-2",
+      "desc": "AI Code Review With Your Own Models & Cloud Discussion | Link",
+      "title_en": "Rocky"
     },
     {
-      "title": "ABBYY FineParser",
-      "link": "https://www.producthunt.com/products/abbyy-fineparser",
-      "desc": "自託管文檔解析可將 LLM 代幣減少 40% 討論 |關聯",
-      "title_en": "ABBYY FineParser"
+      "title": "Perch",
+      "link": "https://www.producthunt.com/products/perch-15",
+      "desc": "Your AI coding agents, in the Mac notch Discussion | Link",
+      "title_en": "Perch"
     },
     {
-      "title": "Agentrail",
-      "link": "https://www.producthunt.com/products/agentrail-2",
-      "desc": "Analytics, Evals & Gateway for AI Agent Users Discussion | Link",
-      "title_en": "Agentrail"
+      "title": "ZizkaDB",
+      "link": "https://www.producthunt.com/products/zizka-ai",
+      "desc": "Open-source compliance database for AI agents Discussion | Link",
+      "title_en": "ZizkaDB"
     },
     {
-      "title": "HeyGen 身份庫 (HeyGen Identity Vault)",
-      "link": "https://www.producthunt.com/products/heygen",
-      "desc": "保護您的肖像免遭未經授權的 AI 頭像創建 討論 |關聯",
-      "title_en": "HeyGen Identity Vault"
+      "title": "Morgen MCP",
+      "link": "https://www.producthunt.com/products/morgen",
+      "desc": "Plan your day by asking Claude or ChatGPT Discussion | Link",
+      "title_en": "Morgen MCP"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "Anthropic 限制人工智慧研究是為了安全，還是為了「壓制」其競爭對手？",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "summary": "Anthropic 表示，“我們預計這種方法不會受歡迎。”",
-      "source": "TechCrunch"
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and ot…",
+      "source": "The Verge"
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some o…",
+      "source": "The Verge"
     }
   ],
   "pick": {
-    "title": "Anthropic 限制人工智慧研究是為了安全，還是為了「壓制」其競爭對手？",
-    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "summary": "Anthropic 表示，“我們預計這種方法不會受歡迎。”",
-    "source": "TechCrunch"
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and ot…",
+    "source": "The Verge"
   },
   "steve_ideas": [],
   "history": {
@@ -20552,6 +20570,107 @@
         "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
         "summary": "Anthropic 表示，“我們預計這種方法不會受歡迎。”",
         "source": "TechCrunch"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-21": {
+      "news": [
+        {
+          "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+          "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and ot…",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some o…",
+          "source": "The Verge"
+        },
+        {
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+          "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downl…",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+          "summary": "\"If it replaces human creativity, then there's a problem.\"",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "US Senate passes new chip export controls",
+          "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "summary": "The House could take up the bill on Monday.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+          "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+          "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+          "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his …",
+          "source": "TechCrunch"
+        }
+      ],
+      "tools": [
+        {
+          "title": "Hue",
+          "link": "https://www.producthunt.com/products/hue-5",
+          "desc": "Test your AI agent in simulated Gmail, Slack and more Discussion | Link",
+          "title_en": "Hue"
+        },
+        {
+          "title": "Rocky",
+          "link": "https://www.producthunt.com/products/rocky-2",
+          "desc": "AI Code Review With Your Own Models & Cloud Discussion | Link",
+          "title_en": "Rocky"
+        },
+        {
+          "title": "Perch",
+          "link": "https://www.producthunt.com/products/perch-15",
+          "desc": "Your AI coding agents, in the Mac notch Discussion | Link",
+          "title_en": "Perch"
+        },
+        {
+          "title": "ZizkaDB",
+          "link": "https://www.producthunt.com/products/zizka-ai",
+          "desc": "Open-source compliance database for AI agents Discussion | Link",
+          "title_en": "ZizkaDB"
+        },
+        {
+          "title": "Morgen MCP",
+          "link": "https://www.producthunt.com/products/morgen",
+          "desc": "Plan your day by asking Claude or ChatGPT Discussion | Link",
+          "title_en": "Morgen MCP"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+          "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and ot…",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some o…",
+          "source": "The Verge"
+        }
+      ],
+      "pick": {
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and ot…",
+        "source": "The Verge"
       },
       "steve_ideas": []
     }
