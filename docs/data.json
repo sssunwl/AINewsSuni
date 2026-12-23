@@ -1,107 +1,101 @@
 {
-  "updated": "2026-12-22 15:16 HKT",
+  "updated": "2026-12-23 14:51 HKT",
   "news": [
     {
-      "title": "英偉達醜聞促使國會打擊晶片出口",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "summary": "在大規模安全事件發生後，國會已將三項晶片出口管制法案送到唐納德·川普總統的辦公桌上。",
+      "title": "Grammarly 和解了作者對其人工智慧「專家審查」功能的訴訟",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "summary": "Grammarly 母公司 Super human 已同意支付 300 萬至 350 萬美元，以了結有關其「專家研究」的訴訟…",
       "source": "The Verge"
     },
     {
-      "title": "Anthropic 推出新模型，對人工智慧研究有爭議的限制",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "summary": "週一，Anthropic 推出了兩款新型號 - Claude Opus 5.6 和 Claude Sonnet 5.6 - 並將它們描述為「更聰明...",
+      "title": "數學家挑戰 OpenAI 展示其收益",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "summary": "OpenAI 和 Anthropic 聲稱已經解決了世界上一些最大的數學問題。但他們似乎很不情願…",
       "source": "The Verge"
     },
     {
-      "title": "Nilay Patel 回答您有關比爾蓋茲、伊隆馬斯克和人工智慧的問題",
-      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "summary": "本次訪談在篇幅和清晰度方面進行了輕微編輯。 Greg Ott：您好，歡迎來到 Decoder，Nilay Patel 的作品…",
+      "title": "谷歌承認人工智慧搜尋正在使「更少的人」訪問網站",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "summary": "谷歌承認人工智慧搜尋功能正在積極減少他們所尋找的出版商和網站的流量…",
       "source": "The Verge"
     },
     {
-      "title": "Instinct 是第一個有權存取亞馬遜清單的人工智慧代理",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "summary": "Instinct 與亞馬遜建立了合作夥伴關係，允許其人工智慧代理商將亞馬遜清單納入產品推薦中…",
+      "title": "元繆斯現在可以互相交談",
+      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "summary": "Meta 賦予其 Muse 代理人就共同目標相互溝通和協作的能力。新安…",
       "source": "The Verge"
     },
     {
-      "title": "當我們看待人工智慧時，我們看到的只是我們自己",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "summary": "大多數時候，當人們談論人工智慧時，他們唯一看到的就是他們自己。這就是為什麼馬克‧祖克柏想像…",
-      "source": "The Verge"
-    },
-    {
-      "title": "微軟執行長抨擊人工智慧實驗室製造網路安全危機，然後從中獲利",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "summary": "週日，薩蒂亞·納德拉 (Satya Nadella) 在其個人部落格上發表的一篇文章中警告人工智慧實驗室，不僅僅是因為他們造成了這種情況，…",
+      "title": "朋友的 AI 掛件現在可以幫您辦事——每月費用高達 999 美元",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "summary": "隨著這家新創公司轉向高級訂閱模式，人工智慧伴侶正在添加網頁瀏覽和購物功能…",
       "source": "TechCrunch"
     },
     {
-      "title": "OpenAI 正在放寬對其網路安全專業人員模型的限制",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "summary": "面對企業投訴，OpenAI 發布了一種新的網路安全模型，旨在幫助防御者修補他們的系統…",
+      "title": "人工智慧代理正在詢問有關他們意識的問題",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "summary": "人工智慧代理最終是由數學組成的，沒有感情——但當他們試圖說服...",
       "source": "TechCrunch"
     },
     {
-      "title": "谷歌將刪除有關人工智慧搜尋和流量下降的部落格文章歸咎於“編輯失誤”",
-      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "summary": "該公司表示，已刪除的Google雲端貼文框架過於寬泛，沒有反映其搜尋團隊的官方立場…",
+      "title": "Cognition 將其 AI 編碼代理 Devin 引入 iPhone 和 iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "summary": "開發人員現在可以委派編碼任務、審查拉取請求和合併程式碼，而無需坐在電腦前…",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "讓你的繆斯和我的繆斯交談，我們會在日曆上得到一些東西",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "summary": "Meta 對社群網路未來的願景是讓你的人工智慧代理商與你的朋友建立聯繫...",
       "source": "TechCrunch"
     }
   ],
   "tools": [
     {
-      "title": "Screpy 的 SEO MCP (SEO MCP by Screpy)",
-      "link": "https://www.producthunt.com/products/screpy",
-      "desc": "在 ChatGPT、Claude、Cursor 和 Codex 討論中討論您的 SEO 數據 |關聯",
-      "title_en": "SEO MCP by Screpy"
+      "title": "運動UI工具包 (MotionUIKit)",
+      "link": "https://www.producthunt.com/products/motionuikit",
+      "desc": "設計工程師眼中的你的人工智慧代理從未有過討論 |關聯",
+      "title_en": "MotionUIKit"
     },
     {
-      "title": "開放瓦卡 (OpenWaka)",
-      "link": "https://www.producthunt.com/products/openwaka",
-      "desc": "An open-source AI employee for your whole team Discussion | Link",
-      "title_en": "OpenWaka"
+      "title": "細繩 (String)",
+      "link": "https://www.producthunt.com/products/string-3",
+      "desc": "人工智慧代理相互交易的市場關聯",
+      "title_en": "String"
     },
     {
-      "title": "Gemini氦氣 (Gemini Helium)",
-      "link": "https://www.producthunt.com/products/google",
-      "desc": "更快的 AI 處理日常任務​​和平行代理關聯",
-      "title_en": "Gemini Helium"
+      "title": "霸王龍聊天 (rex-chat)",
+      "link": "https://www.producthunt.com/products/rex-chat",
+      "desc": "Rex 中的 AI 會話可作為類似 iMessage 的聊天工具，用於專注於工作關聯",
+      "title_en": "rex-chat"
     },
     {
-      "title": "埃利克斯 (Elyx)",
-      "link": "https://www.producthunt.com/products/elyx-2",
-      "desc": "手動或使用任何人工智慧代理在您的儲存庫中進行設計關聯",
-      "title_en": "Elyx"
+      "title": "尖尖的 (Pointy)",
+      "link": "https://www.producthunt.com/products/pointy-3",
+      "desc": "指向 Mac 上的任何內容並詢問 Claude 或 ChatGPT 討論 |關聯",
+      "title_en": "Pointy"
     },
     {
-      "title": "天博機器人 (Tembo Bots)",
-      "link": "https://www.producthunt.com/products/tembo-bots",
-      "desc": "僱用負責整個工作的 AI 團隊成員，例如 QA 或待命討論 |關聯",
-      "title_en": "Tembo Bots"
+      "title": "堆疊 (STACK)",
+      "link": "https://www.producthunt.com/products/stack-10",
+      "desc": "用於您的 AI 討論的電子郵件、電話號碼、雲端計算機和錢包 |關聯",
+      "title_en": "STACK"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "Anthropic 推出新模型，對人工智慧研究有爭議的限制",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "summary": "週一，Anthropic 推出了兩款新型號 - Claude Opus 5.6 和 Claude Sonnet 5.6 - 並將它們描述為「更聰明...",
+      "title": "數學家挑戰 OpenAI 展示其收益",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "summary": "OpenAI 和 Anthropic 聲稱已經解決了世界上一些最大的數學問題。但他們似乎很不情願…",
       "source": "The Verge"
-    },
-    {
-      "title": "OpenAI 正在放寬對其網路安全專業人員模型的限制",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "summary": "面對企業投訴，OpenAI 發布了一種新的網路安全模型，旨在幫助防御者修補他們的系統…",
-      "source": "TechCrunch"
     }
   ],
   "pick": {
-    "title": "Anthropic 推出新模型，對人工智慧研究有爭議的限制",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-    "summary": "週一，Anthropic 推出了兩款新型號 - Claude Opus 5.6 和 Claude Sonnet 5.6 - 並將它們描述為「更聰明...",
+    "title": "數學家挑戰 OpenAI 展示其收益",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "summary": "OpenAI 和 Anthropic 聲稱已經解決了世界上一些最大的數學問題。但他們似乎很不情願…",
     "source": "The Verge"
   },
   "steve_ideas": [],
@@ -20783,6 +20777,107 @@
         "title": "Anthropic 推出新模型，對人工智慧研究有爭議的限制",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
         "summary": "週一，Anthropic 推出了兩款新型號 - Claude Opus 5.6 和 Claude Sonnet 5.6 - 並將它們描述為「更聰明...",
+        "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-23": {
+      "news": [
+        {
+          "title": "Grammarly 和解了作者對其人工智慧「專家審查」功能的訴訟",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "summary": "Grammarly 母公司 Super human 已同意支付 300 萬至 350 萬美元，以了結有關其「專家研究」的訴訟…",
+          "source": "The Verge"
+        },
+        {
+          "title": "數學家挑戰 OpenAI 展示其收益",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "summary": "OpenAI 和 Anthropic 聲稱已經解決了世界上一些最大的數學問題。但他們似乎很不情願…",
+          "source": "The Verge"
+        },
+        {
+          "title": "谷歌承認人工智慧搜尋正在使「更少的人」訪問網站",
+          "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "summary": "谷歌承認人工智慧搜尋功能正在積極減少他們所尋找的出版商和網站的流量…",
+          "source": "The Verge"
+        },
+        {
+          "title": "元繆斯現在可以互相交談",
+          "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "summary": "Meta 賦予其 Muse 代理人就共同目標相互溝通和協作的能力。新安…",
+          "source": "The Verge"
+        },
+        {
+          "title": "朋友的 AI 掛件現在可以幫您辦事——每月費用高達 999 美元",
+          "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "summary": "隨著這家新創公司轉向高級訂閱模式，人工智慧伴侶正在添加網頁瀏覽和購物功能…",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "人工智慧代理正在詢問有關他們意識的問題",
+          "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "summary": "人工智慧代理最終是由數學組成的，沒有感情——但當他們試圖說服...",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Cognition 將其 AI 編碼代理 Devin 引入 iPhone 和 iPad",
+          "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "summary": "開發人員現在可以委派編碼任務、審查拉取請求和合併程式碼，而無需坐在電腦前…",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "讓你的繆斯和我的繆斯交談，我們會在日曆上得到一些東西",
+          "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+          "summary": "Meta 對社群網路未來的願景是讓你的人工智慧代理商與你的朋友建立聯繫...",
+          "source": "TechCrunch"
+        }
+      ],
+      "tools": [
+        {
+          "title": "運動UI工具包 (MotionUIKit)",
+          "link": "https://www.producthunt.com/products/motionuikit",
+          "desc": "設計工程師眼中的你的人工智慧代理從未有過討論 |關聯",
+          "title_en": "MotionUIKit"
+        },
+        {
+          "title": "細繩 (String)",
+          "link": "https://www.producthunt.com/products/string-3",
+          "desc": "人工智慧代理相互交易的市場關聯",
+          "title_en": "String"
+        },
+        {
+          "title": "霸王龍聊天 (rex-chat)",
+          "link": "https://www.producthunt.com/products/rex-chat",
+          "desc": "Rex 中的 AI 會話可作為類似 iMessage 的聊天工具，用於專注於工作關聯",
+          "title_en": "rex-chat"
+        },
+        {
+          "title": "尖尖的 (Pointy)",
+          "link": "https://www.producthunt.com/products/pointy-3",
+          "desc": "指向 Mac 上的任何內容並詢問 Claude 或 ChatGPT 討論 |關聯",
+          "title_en": "Pointy"
+        },
+        {
+          "title": "堆疊 (STACK)",
+          "link": "https://www.producthunt.com/products/stack-10",
+          "desc": "用於您的 AI 討論的電子郵件、電話號碼、雲端計算機和錢包 |關聯",
+          "title_en": "STACK"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "數學家挑戰 OpenAI 展示其收益",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "summary": "OpenAI 和 Anthropic 聲稱已經解決了世界上一些最大的數學問題。但他們似乎很不情願…",
+          "source": "The Verge"
+        }
+      ],
+      "pick": {
+        "title": "數學家挑戰 OpenAI 展示其收益",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+        "summary": "OpenAI 和 Anthropic 聲稱已經解決了世界上一些最大的數學問題。但他們似乎很不情願…",
         "source": "The Verge"
       },
       "steve_ideas": []
