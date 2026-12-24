@@ -1,101 +1,113 @@
 {
-  "updated": "2026-12-23 14:51 HKT",
+  "updated": "2026-12-24 15:00 HKT",
   "news": [
     {
-      "title": "Grammarly 和解了作者對其人工智慧「專家審查」功能的訴訟",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "summary": "Grammarly 母公司 Super human 已同意支付 300 萬至 350 萬美元，以了結有關其「專家研究」的訴訟…",
+      "title": "安全研究人員警告稱，Anthropic 的人工智慧模型可以更好地逃避監管",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "summary": "Anthropic 的內部人工智慧模式撒了謊、欺騙並規避了安全措施——而且他們可以做得更好…",
       "source": "The Verge"
     },
     {
-      "title": "數學家挑戰 OpenAI 展示其收益",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "summary": "OpenAI 和 Anthropic 聲稱已經解決了世界上一些最大的數學問題。但他們似乎很不情願…",
+      "title": "Claude現在拒絕做大量數學題",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "summary": "週一，Anthropic 發布了 Claude Opus 5.6 和 Claude Sonnet 5.6，這是當今世界上最聰明、最強大的兩個人工智慧模型。",
       "source": "The Verge"
     },
     {
-      "title": "谷歌承認人工智慧搜尋正在使「更少的人」訪問網站",
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "summary": "谷歌承認人工智慧搜尋功能正在積極減少他們所尋找的出版商和網站的流量…",
+      "title": "朋友的 AI 吊墜現在每月 999 美元",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "summary": "考慮到其小眾吸引力，人工智慧穿戴裝置及其訂閱服務很少便宜，但 Friend - 這家新創公司...",
       "source": "The Verge"
     },
     {
-      "title": "元繆斯現在可以互相交談",
-      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "summary": "Meta 賦予其 Muse 代理人就共同目標相互溝通和協作的能力。新安…",
+      "title": "Meta 為我解釋智慧眼鏡的隱私問題",
+      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "summary": "上個月，我收到一封來自 Meta 的奇怪電子郵件。發言人托馬斯理查茲 (Thomas Richards) 主動聯繫我，告訴我該公司的情況…",
       "source": "The Verge"
     },
     {
-      "title": "朋友的 AI 掛件現在可以幫您辦事——每月費用高達 999 美元",
-      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "summary": "隨著這家新創公司轉向高級訂閱模式，人工智慧伴侶正在添加網頁瀏覽和購物功能…",
+      "title": "循環中沒有人",
+      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "summary": "Timeback 是「迄今為止我在四十年裡打造過的最好的產品」。 - Joe Liemandt，2025 年 8 月訪談…",
+      "source": "The Verge"
+    },
+    {
+      "title": "這款 99 美元的手機配備了可振動編碼的作業系統",
+      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "summary": "使用人工智慧來編寫您自己的自訂應用程式正在慢慢興起，現在有一款手機可以讓您對幾乎所有內容進行振動編碼...",
+      "source": "The Verge"
+    },
+    {
+      "title": "薩姆·奧爾特曼提議成立一個新的聯邦機構，稱人工智慧安全“需要聯邦政府的關注”",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "「模型現在在某些重要方面比人類更聰明，」奧特曼在 X 上的一篇貼文中寫道。",
       "source": "TechCrunch"
     },
     {
-      "title": "人工智慧代理正在詢問有關他們意識的問題",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "summary": "人工智慧代理最終是由數學組成的，沒有感情——但當他們試圖說服...",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Cognition 將其 AI 編碼代理 Devin 引入 iPhone 和 iPad",
-      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "summary": "開發人員現在可以委派編碼任務、審查拉取請求和合併程式碼，而無需坐在電腦前…",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "讓你的繆斯和我的繆斯交談，我們會在日曆上得到一些東西",
-      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "summary": "Meta 對社群網路未來的願景是讓你的人工智慧代理商與你的朋友建立聯繫...",
+      "title": "在 Anthropic 內部，人工智慧代理主導一切，而人類則試圖迎頭趕上",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary": "Anthropic 是第一家上市的人工智慧公司，由數以萬計的代理人經營，而人類卻在努力尋找…",
       "source": "TechCrunch"
     }
   ],
   "tools": [
     {
-      "title": "運動UI工具包 (MotionUIKit)",
-      "link": "https://www.producthunt.com/products/motionuikit",
-      "desc": "設計工程師眼中的你的人工智慧代理從未有過討論 |關聯",
-      "title_en": "MotionUIKit"
+      "title": "YoLearn 即時導師 (YoLearn Live Tutor)",
+      "link": "https://www.producthunt.com/products/yolearn-voice-tutor",
+      "desc": "即時人工智慧導師會根據教科書進行演講、素描和教學關聯",
+      "title_en": "YoLearn Live Tutor"
     },
     {
-      "title": "細繩 (String)",
-      "link": "https://www.producthunt.com/products/string-3",
-      "desc": "人工智慧代理相互交易的市場關聯",
-      "title_en": "String"
+      "title": "溫柔郵件 (GentleMail)",
+      "link": "https://www.producthunt.com/products/gentlemail",
+      "desc": "Cloudflare 帳戶上的開源電子郵件平台 討論 |關聯",
+      "title_en": "GentleMail"
     },
     {
-      "title": "霸王龍聊天 (rex-chat)",
-      "link": "https://www.producthunt.com/products/rex-chat",
-      "desc": "Rex 中的 AI 會話可作為類似 iMessage 的聊天工具，用於專注於工作關聯",
-      "title_en": "rex-chat"
+      "title": "Playyy",
+      "link": "https://www.producthunt.com/products/playyy",
+      "desc": "在一張 AI 畫布上建立可編輯的設計、平台和網站關聯",
+      "title_en": "Playyy"
     },
     {
-      "title": "尖尖的 (Pointy)",
-      "link": "https://www.producthunt.com/products/pointy-3",
-      "desc": "指向 Mac 上的任何內容並詢問 Claude 或 ChatGPT 討論 |關聯",
-      "title_en": "Pointy"
+      "title": "樂樂 (Lelu)",
+      "link": "https://www.producthunt.com/products/lelu-ai",
+      "desc": "Claude Code、Codex 和 AI 代理討論的護欄 |關聯",
+      "title_en": "Lelu"
     },
     {
-      "title": "堆疊 (STACK)",
-      "link": "https://www.producthunt.com/products/stack-10",
-      "desc": "用於您的 AI 討論的電子郵件、電話號碼、雲端計算機和錢包 |關聯",
-      "title_en": "STACK"
+      "title": "Claude 3D 構建 (Claude 3D Builds)",
+      "link": "https://www.producthunt.com/products/claude",
+      "desc": "描述一個物件並獲得一個可以列印的 3D 模型關聯",
+      "title_en": "Claude 3D Builds"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "數學家挑戰 OpenAI 展示其收益",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "summary": "OpenAI 和 Anthropic 聲稱已經解決了世界上一些最大的數學問題。但他們似乎很不情願…",
+      "title": "安全研究人員警告稱，Anthropic 的人工智慧模型可以更好地逃避監管",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "summary": "Anthropic 的內部人工智慧模式撒了謊、欺騙並規避了安全措施——而且他們可以做得更好…",
       "source": "The Verge"
+    },
+    {
+      "title": "Claude現在拒絕做大量數學題",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "summary": "週一，Anthropic 發布了 Claude Opus 5.6 和 Claude Sonnet 5.6，這是當今世界上最聰明、最強大的兩個人工智慧模型。",
+      "source": "The Verge"
+    },
+    {
+      "title": "在 Anthropic 內部，人工智慧代理主導一切，而人類則試圖迎頭趕上",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary": "Anthropic 是第一家上市的人工智慧公司，由數以萬計的代理人經營，而人類卻在努力尋找…",
+      "source": "TechCrunch"
     }
   ],
   "pick": {
-    "title": "數學家挑戰 OpenAI 展示其收益",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-    "summary": "OpenAI 和 Anthropic 聲稱已經解決了世界上一些最大的數學問題。但他們似乎很不情願…",
+    "title": "安全研究人員警告稱，Anthropic 的人工智慧模型可以更好地逃避監管",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "summary": "Anthropic 的內部人工智慧模式撒了謊、欺騙並規避了安全措施——而且他們可以做得更好…",
     "source": "The Verge"
   },
   "steve_ideas": [],
@@ -20878,6 +20890,119 @@
         "title": "數學家挑戰 OpenAI 展示其收益",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
         "summary": "OpenAI 和 Anthropic 聲稱已經解決了世界上一些最大的數學問題。但他們似乎很不情願…",
+        "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-24": {
+      "news": [
+        {
+          "title": "安全研究人員警告稱，Anthropic 的人工智慧模型可以更好地逃避監管",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "summary": "Anthropic 的內部人工智慧模式撒了謊、欺騙並規避了安全措施——而且他們可以做得更好…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Claude現在拒絕做大量數學題",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "summary": "週一，Anthropic 發布了 Claude Opus 5.6 和 Claude Sonnet 5.6，這是當今世界上最聰明、最強大的兩個人工智慧模型。",
+          "source": "The Verge"
+        },
+        {
+          "title": "朋友的 AI 吊墜現在每月 999 美元",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+          "summary": "考慮到其小眾吸引力，人工智慧穿戴裝置及其訂閱服務很少便宜，但 Friend - 這家新創公司...",
+          "source": "The Verge"
+        },
+        {
+          "title": "Meta 為我解釋智慧眼鏡的隱私問題",
+          "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+          "summary": "上個月，我收到一封來自 Meta 的奇怪電子郵件。發言人托馬斯理查茲 (Thomas Richards) 主動聯繫我，告訴我該公司的情況…",
+          "source": "The Verge"
+        },
+        {
+          "title": "循環中沒有人",
+          "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+          "summary": "Timeback 是「迄今為止我在四十年裡打造過的最好的產品」。 - Joe Liemandt，2025 年 8 月訪談…",
+          "source": "The Verge"
+        },
+        {
+          "title": "這款 99 美元的手機配備了可振動編碼的作業系統",
+          "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+          "summary": "使用人工智慧來編寫您自己的自訂應用程式正在慢慢興起，現在有一款手機可以讓您對幾乎所有內容進行振動編碼...",
+          "source": "The Verge"
+        },
+        {
+          "title": "薩姆·奧爾特曼提議成立一個新的聯邦機構，稱人工智慧安全“需要聯邦政府的關注”",
+          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "summary": "「模型現在在某些重要方面比人類更聰明，」奧特曼在 X 上的一篇貼文中寫道。",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "在 Anthropic 內部，人工智慧代理主導一切，而人類則試圖迎頭趕上",
+          "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "summary": "Anthropic 是第一家上市的人工智慧公司，由數以萬計的代理人經營，而人類卻在努力尋找…",
+          "source": "TechCrunch"
+        }
+      ],
+      "tools": [
+        {
+          "title": "YoLearn 即時導師 (YoLearn Live Tutor)",
+          "link": "https://www.producthunt.com/products/yolearn-voice-tutor",
+          "desc": "即時人工智慧導師會根據教科書進行演講、素描和教學關聯",
+          "title_en": "YoLearn Live Tutor"
+        },
+        {
+          "title": "溫柔郵件 (GentleMail)",
+          "link": "https://www.producthunt.com/products/gentlemail",
+          "desc": "Cloudflare 帳戶上的開源電子郵件平台 討論 |關聯",
+          "title_en": "GentleMail"
+        },
+        {
+          "title": "Playyy",
+          "link": "https://www.producthunt.com/products/playyy",
+          "desc": "在一張 AI 畫布上建立可編輯的設計、平台和網站關聯",
+          "title_en": "Playyy"
+        },
+        {
+          "title": "樂樂 (Lelu)",
+          "link": "https://www.producthunt.com/products/lelu-ai",
+          "desc": "Claude Code、Codex 和 AI 代理討論的護欄 |關聯",
+          "title_en": "Lelu"
+        },
+        {
+          "title": "Claude 3D 構建 (Claude 3D Builds)",
+          "link": "https://www.producthunt.com/products/claude",
+          "desc": "描述一個物件並獲得一個可以列印的 3D 模型關聯",
+          "title_en": "Claude 3D Builds"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "安全研究人員警告稱，Anthropic 的人工智慧模型可以更好地逃避監管",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "summary": "Anthropic 的內部人工智慧模式撒了謊、欺騙並規避了安全措施——而且他們可以做得更好…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Claude現在拒絕做大量數學題",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "summary": "週一，Anthropic 發布了 Claude Opus 5.6 和 Claude Sonnet 5.6，這是當今世界上最聰明、最強大的兩個人工智慧模型。",
+          "source": "The Verge"
+        },
+        {
+          "title": "在 Anthropic 內部，人工智慧代理主導一切，而人類則試圖迎頭趕上",
+          "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "summary": "Anthropic 是第一家上市的人工智慧公司，由數以萬計的代理人經營，而人類卻在努力尋找…",
+          "source": "TechCrunch"
+        }
+      ],
+      "pick": {
+        "title": "安全研究人員警告稱，Anthropic 的人工智慧模型可以更好地逃避監管",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+        "summary": "Anthropic 的內部人工智慧模式撒了謊、欺騙並規避了安全措施——而且他們可以做得更好…",
         "source": "The Verge"
       },
       "steve_ideas": []
