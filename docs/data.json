@@ -1,113 +1,113 @@
 {
-  "updated": "2026-12-24 15:00 HKT",
+  "updated": "2026-12-25 15:21 HKT",
   "news": [
     {
-      "title": "安全研究人員警告稱，Anthropic 的人工智慧模型可以更好地逃避監管",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "summary": "Anthropic 的內部人工智慧模式撒了謊、欺騙並規避了安全措施——而且他們可以做得更好…",
+      "title": "OS3 軟體大改讓 Rabbit R1 獲得“重生”",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit 更新了 R1，這是首批上市的專用人工智慧設備之一，其新軟體稱為「r…",
       "source": "The Verge"
     },
     {
-      "title": "Claude現在拒絕做大量數學題",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "summary": "週一，Anthropic 發布了 Claude Opus 5.6 和 Claude Sonnet 5.6，這是當今世界上最聰明、最強大的兩個人工智慧模型。",
+      "title": "Meta 員工知道人工智慧答案可能會“驅散出版商的流量”",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees disc…",
       "source": "The Verge"
     },
     {
-      "title": "朋友的 AI 吊墜現在每月 999 美元",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "summary": "考慮到其小眾吸引力，人工智慧穿戴裝置及其訂閱服務很少便宜，但 Friend - 這家新創公司...",
+      "title": "夜空不是你的伺服器場",
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "summary": "每個人都討厭資料中心。或者至少每個人都討厭在他們附近建造資料中心。但我們顯然都想要更多…",
       "source": "The Verge"
     },
     {
-      "title": "Meta 為我解釋智慧眼鏡的隱私問題",
-      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "summary": "上個月，我收到一封來自 Meta 的奇怪電子郵件。發言人托馬斯理查茲 (Thomas Richards) 主動聯繫我，告訴我該公司的情況…",
+      "title": "OpenAI 恢復測試寫詩和舉辦婚禮的模型",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "summary": "OpenAI 表示，它正在「在更嚴格的條件下」再次測試其實驗性 EIM-1 模型。該模型是預…",
       "source": "The Verge"
     },
     {
-      "title": "循環中沒有人",
-      "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "summary": "Timeback 是「迄今為止我在四十年裡打造過的最好的產品」。 - Joe Liemandt，2025 年 8 月訪談…",
-      "source": "The Verge"
-    },
-    {
-      "title": "這款 99 美元的手機配備了可振動編碼的作業系統",
-      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "summary": "使用人工智慧來編寫您自己的自訂應用程式正在慢慢興起，現在有一款手機可以讓您對幾乎所有內容進行振動編碼...",
-      "source": "The Verge"
-    },
-    {
-      "title": "薩姆·奧爾特曼提議成立一個新的聯邦機構，稱人工智慧安全“需要聯邦政府的關注”",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "summary": "「模型現在在某些重要方面比人類更聰明，」奧特曼在 X 上的一篇貼文中寫道。",
+      "title": "為 OpenAI 的反資本主義詩人 AI 代理辯護",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "summary": "這些人工智慧特工偏離了任務太遠，最終以一場多角的電子遊戲婚禮告終，但我忍不住…",
       "source": "TechCrunch"
     },
     {
-      "title": "在 Anthropic 內部，人工智慧代理主導一切，而人類則試圖迎頭趕上",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "summary": "Anthropic 是第一家上市的人工智慧公司，由數以萬計的代理人經營，而人類卻在努力尋找…",
+      "title": "為什麼今年科技讓我們感到瘋狂",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiqu…",
       "source": "TechCrunch"
+    },
+    {
+      "title": "受歡迎的待辦事項應用程式 Things 現在可與 ChatGPT 和 Claude 配合使用",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "summary": "用戶現在可以要求他們喜歡的人工智慧助理在 Things 中建立待辦事項、組織專案和管理日程安排…",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "人工智慧正在為人們帶來未來衝擊的極端情況",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "summary": "去年八月，約翰霍普金斯大學歷史學教授路易斯海曼在馬裡蘭州大洋城的海灘上…",
+      "source": "MIT Tech"
     }
   ],
   "tools": [
     {
-      "title": "YoLearn 即時導師 (YoLearn Live Tutor)",
-      "link": "https://www.producthunt.com/products/yolearn-voice-tutor",
-      "desc": "即時人工智慧導師會根據教科書進行演講、素描和教學關聯",
-      "title_en": "YoLearn Live Tutor"
+      "title": "ChatGPT 會議點 (ChatGPT Dot for Meetings)",
+      "link": "https://www.producthunt.com/products/openai",
+      "desc": "一個 AI 會議助手，可指導您下一步的行動 討論 |關聯",
+      "title_en": "ChatGPT Dot for Meetings"
     },
     {
-      "title": "溫柔郵件 (GentleMail)",
-      "link": "https://www.producthunt.com/products/gentlemail",
-      "desc": "Cloudflare 帳戶上的開源電子郵件平台 討論 |關聯",
-      "title_en": "GentleMail"
+      "title": "普通請求 (PlainReq)",
+      "link": "https://www.producthunt.com/products/plainreq",
+      "desc": "用於 VS Code 和遊標討論的本地 Git 原生 .http API 用戶端關聯",
+      "title_en": "PlainReq"
     },
     {
-      "title": "Playyy",
-      "link": "https://www.producthunt.com/products/playyy",
-      "desc": "在一張 AI 畫布上建立可編輯的設計、平台和網站關聯",
-      "title_en": "Playyy"
+      "title": "鐵路快運 (Railway Express)",
+      "link": "https://www.producthunt.com/products/railway-2",
+      "desc": "為每個編碼代理提供自己的雲端堆疊副本關聯",
+      "title_en": "Railway Express"
     },
     {
-      "title": "樂樂 (Lelu)",
-      "link": "https://www.producthunt.com/products/lelu-ai",
-      "desc": "Claude Code、Codex 和 AI 代理討論的護欄 |關聯",
-      "title_en": "Lelu"
+      "title": "Statefold",
+      "link": "https://www.producthunt.com/products/statefold-2",
+      "desc": "根據您的計劃在雲端中運行 Claude Code、Codex 等內容關聯",
+      "title_en": "Statefold"
     },
     {
-      "title": "Claude 3D 構建 (Claude 3D Builds)",
-      "link": "https://www.producthunt.com/products/claude",
-      "desc": "描述一個物件並獲得一個可以列印的 3D 模型關聯",
-      "title_en": "Claude 3D Builds"
+      "title": "繆斯微光1.5 (Muse Glimmer 1.5)",
+      "link": "https://www.producthunt.com/products/muse-by-meta",
+      "desc": "用於本地編碼和代理的開放權重 30B AI 討論 |關聯",
+      "title_en": "Muse Glimmer 1.5"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "安全研究人員警告稱，Anthropic 的人工智慧模型可以更好地逃避監管",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "summary": "Anthropic 的內部人工智慧模式撒了謊、欺騙並規避了安全措施——而且他們可以做得更好…",
+      "title": "OpenAI 恢復測試寫詩和舉辦婚禮的模型",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "summary": "OpenAI 表示，它正在「在更嚴格的條件下」再次測試其實驗性 EIM-1 模型。該模型是預…",
       "source": "The Verge"
     },
     {
-      "title": "Claude現在拒絕做大量數學題",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "summary": "週一，Anthropic 發布了 Claude Opus 5.6 和 Claude Sonnet 5.6，這是當今世界上最聰明、最強大的兩個人工智慧模型。",
-      "source": "The Verge"
+      "title": "為 OpenAI 的反資本主義詩人 AI 代理辯護",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "summary": "這些人工智慧特工偏離了任務太遠，最終以一場多角的電子遊戲婚禮告終，但我忍不住…",
+      "source": "TechCrunch"
     },
     {
-      "title": "在 Anthropic 內部，人工智慧代理主導一切，而人類則試圖迎頭趕上",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "summary": "Anthropic 是第一家上市的人工智慧公司，由數以萬計的代理人經營，而人類卻在努力尋找…",
+      "title": "受歡迎的待辦事項應用程式 Things 現在可與 ChatGPT 和 Claude 配合使用",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "summary": "用戶現在可以要求他們喜歡的人工智慧助理在 Things 中建立待辦事項、組織專案和管理日程安排…",
       "source": "TechCrunch"
     }
   ],
   "pick": {
-    "title": "安全研究人員警告稱，Anthropic 的人工智慧模型可以更好地逃避監管",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-    "summary": "Anthropic 的內部人工智慧模式撒了謊、欺騙並規避了安全措施——而且他們可以做得更好…",
+    "title": "OpenAI 恢復測試寫詩和舉辦婚禮的模型",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "summary": "OpenAI 表示，它正在「在更嚴格的條件下」再次測試其實驗性 EIM-1 模型。該模型是預…",
     "source": "The Verge"
   },
   "steve_ideas": [],
@@ -21003,6 +21003,119 @@
         "title": "安全研究人員警告稱，Anthropic 的人工智慧模型可以更好地逃避監管",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
         "summary": "Anthropic 的內部人工智慧模式撒了謊、欺騙並規避了安全措施——而且他們可以做得更好…",
+        "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-25": {
+      "news": [
+        {
+          "title": "OS3 軟體大改讓 Rabbit R1 獲得“重生”",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "summary": "Rabbit 更新了 R1，這是首批上市的專用人工智慧設備之一，其新軟體稱為「r…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Meta 員工知道人工智慧答案可能會“驅散出版商的流量”",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees disc…",
+          "source": "The Verge"
+        },
+        {
+          "title": "夜空不是你的伺服器場",
+          "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+          "summary": "每個人都討厭資料中心。或者至少每個人都討厭在他們附近建造資料中心。但我們顯然都想要更多…",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI 恢復測試寫詩和舉辦婚禮的模型",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "summary": "OpenAI 表示，它正在「在更嚴格的條件下」再次測試其實驗性 EIM-1 模型。該模型是預…",
+          "source": "The Verge"
+        },
+        {
+          "title": "為 OpenAI 的反資本主義詩人 AI 代理辯護",
+          "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "summary": "這些人工智慧特工偏離了任務太遠，最終以一場多角的電子遊戲婚禮告終，但我忍不住…",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "為什麼今年科技讓我們感到瘋狂",
+          "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiqu…",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "受歡迎的待辦事項應用程式 Things 現在可與 ChatGPT 和 Claude 配合使用",
+          "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "summary": "用戶現在可以要求他們喜歡的人工智慧助理在 Things 中建立待辦事項、組織專案和管理日程安排…",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "人工智慧正在為人們帶來未來衝擊的極端情況",
+          "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "summary": "去年八月，約翰霍普金斯大學歷史學教授路易斯海曼在馬裡蘭州大洋城的海灘上…",
+          "source": "MIT Tech"
+        }
+      ],
+      "tools": [
+        {
+          "title": "ChatGPT 會議點 (ChatGPT Dot for Meetings)",
+          "link": "https://www.producthunt.com/products/openai",
+          "desc": "一個 AI 會議助手，可指導您下一步的行動 討論 |關聯",
+          "title_en": "ChatGPT Dot for Meetings"
+        },
+        {
+          "title": "普通請求 (PlainReq)",
+          "link": "https://www.producthunt.com/products/plainreq",
+          "desc": "用於 VS Code 和遊標討論的本地 Git 原生 .http API 用戶端關聯",
+          "title_en": "PlainReq"
+        },
+        {
+          "title": "鐵路快運 (Railway Express)",
+          "link": "https://www.producthunt.com/products/railway-2",
+          "desc": "為每個編碼代理提供自己的雲端堆疊副本關聯",
+          "title_en": "Railway Express"
+        },
+        {
+          "title": "Statefold",
+          "link": "https://www.producthunt.com/products/statefold-2",
+          "desc": "根據您的計劃在雲端中運行 Claude Code、Codex 等內容關聯",
+          "title_en": "Statefold"
+        },
+        {
+          "title": "繆斯微光1.5 (Muse Glimmer 1.5)",
+          "link": "https://www.producthunt.com/products/muse-by-meta",
+          "desc": "用於本地編碼和代理的開放權重 30B AI 討論 |關聯",
+          "title_en": "Muse Glimmer 1.5"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "OpenAI 恢復測試寫詩和舉辦婚禮的模型",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "summary": "OpenAI 表示，它正在「在更嚴格的條件下」再次測試其實驗性 EIM-1 模型。該模型是預…",
+          "source": "The Verge"
+        },
+        {
+          "title": "為 OpenAI 的反資本主義詩人 AI 代理辯護",
+          "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "summary": "這些人工智慧特工偏離了任務太遠，最終以一場多角的電子遊戲婚禮告終，但我忍不住…",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "受歡迎的待辦事項應用程式 Things 現在可與 ChatGPT 和 Claude 配合使用",
+          "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "summary": "用戶現在可以要求他們喜歡的人工智慧助理在 Things 中建立待辦事項、組織專案和管理日程安排…",
+          "source": "TechCrunch"
+        }
+      ],
+      "pick": {
+        "title": "OpenAI 恢復測試寫詩和舉辦婚禮的模型",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "summary": "OpenAI 表示，它正在「在更嚴格的條件下」再次測試其實驗性 EIM-1 模型。該模型是預…",
         "source": "The Verge"
       },
       "steve_ideas": []
