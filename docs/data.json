@@ -1,113 +1,64 @@
 {
-  "updated": "2026-12-25 15:21 HKT",
+  "updated": "2026-12-26 14:57 HKT",
   "news": [
     {
-      "title": "OS3 軟體大改讓 Rabbit R1 獲得“重生”",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "summary": "Rabbit 更新了 R1，這是首批上市的專用人工智慧設備之一，其新軟體稱為「r…",
+      "title": "黃仁勳和創始人神話的陰暗面",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "讓黃仁勳重新掌管英偉達顯然是一個糟糕的主意，以至於我很有趣地發現有人會在廣告上做廣告…",
       "source": "The Verge"
     },
     {
-      "title": "Meta 員工知道人工智慧答案可能會“驅散出版商的流量”",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees disc…",
-      "source": "The Verge"
-    },
-    {
-      "title": "夜空不是你的伺服器場",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "summary": "每個人都討厭資料中心。或者至少每個人都討厭在他們附近建造資料中心。但我們顯然都想要更多…",
-      "source": "The Verge"
-    },
-    {
-      "title": "OpenAI 恢復測試寫詩和舉辦婚禮的模型",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "summary": "OpenAI 表示，它正在「在更嚴格的條件下」再次測試其實驗性 EIM-1 模型。該模型是預…",
-      "source": "The Verge"
-    },
-    {
-      "title": "為 OpenAI 的反資本主義詩人 AI 代理辯護",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "summary": "這些人工智慧特工偏離了任務太遠，最終以一場多角的電子遊戲婚禮告終，但我忍不住…",
+      "title": "2026 年是人工智慧放棄步伐成為流行的一年",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "忘記憤怒退出——人工智慧研究人員正在放棄步伐，因為他們擔心發展超出了安全性，助長了...",
       "source": "TechCrunch"
     },
     {
-      "title": "為什麼今年科技讓我們感到瘋狂",
-      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiqu…",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "受歡迎的待辦事項應用程式 Things 現在可與 ChatGPT 和 Claude 配合使用",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "summary": "用戶現在可以要求他們喜歡的人工智慧助理在 Things 中建立待辦事項、組織專案和管理日程安排…",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "人工智慧正在為人們帶來未來衝擊的極端情況",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "summary": "去年八月，約翰霍普金斯大學歷史學教授路易斯海曼在馬裡蘭州大洋城的海灘上…",
+      "title": "微型追蹤器正在解開昆蟲的生活",
+      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "summary": "在賈雷特·丹尼爾斯手機上的應用程式中，他可以看到從佛羅裡達州中部向北延伸的一排小藍點。他們站…",
       "source": "MIT Tech"
     }
   ],
   "tools": [
     {
-      "title": "ChatGPT 會議點 (ChatGPT Dot for Meetings)",
-      "link": "https://www.producthunt.com/products/openai",
-      "desc": "一個 AI 會議助手，可指導您下一步的行動 討論 |關聯",
-      "title_en": "ChatGPT Dot for Meetings"
+      "title": "嘿薄荷 (HeyMint)",
+      "link": "https://www.producthunt.com/products/hey-mint",
+      "desc": "與 Mac 媲美的開源語音助理關聯",
+      "title_en": "HeyMint"
     },
     {
-      "title": "普通請求 (PlainReq)",
-      "link": "https://www.producthunt.com/products/plainreq",
-      "desc": "用於 VS Code 和遊標討論的本地 Git 原生 .http API 用戶端關聯",
-      "title_en": "PlainReq"
+      "title": "為合作夥伴提供便利 (Pushary for Partners)",
+      "link": "https://www.producthunt.com/products/pushary",
+      "desc": "當您的 AI 代理需要 OK 時，將用戶帶回來 討論 |關聯",
+      "title_en": "Pushary for Partners"
     },
     {
-      "title": "鐵路快運 (Railway Express)",
-      "link": "https://www.producthunt.com/products/railway-2",
-      "desc": "為每個編碼代理提供自己的雲端堆疊副本關聯",
-      "title_en": "Railway Express"
+      "title": "Sound Generation in ChatGPT and Codex",
+      "link": "https://www.producthunt.com/products/chatgpt",
+      "desc": "為遊戲、影片和動畫產生逼真的聲音關聯",
+      "title_en": "Sound Generation in ChatGPT and Codex"
     },
     {
-      "title": "Statefold",
-      "link": "https://www.producthunt.com/products/statefold-2",
-      "desc": "根據您的計劃在雲端中運行 Claude Code、Codex 等內容關聯",
-      "title_en": "Statefold"
+      "title": "艾爾根 (Airgen)",
+      "link": "https://www.producthunt.com/products/airgen",
+      "desc": "在您自己的雲端中自我完善的 AI 代理團隊 討論 |關聯",
+      "title_en": "Airgen"
     },
     {
-      "title": "繆斯微光1.5 (Muse Glimmer 1.5)",
-      "link": "https://www.producthunt.com/products/muse-by-meta",
-      "desc": "用於本地編碼和代理的開放權重 30B AI 討論 |關聯",
-      "title_en": "Muse Glimmer 1.5"
+      "title": "浪鏈raven-1 (LangChain raven-1)",
+      "link": "https://www.producthunt.com/products/langchain",
+      "desc": "使用與證據相關的答案來評估代理軌跡關聯",
+      "title_en": "LangChain raven-1"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
-  "major": [
-    {
-      "title": "OpenAI 恢復測試寫詩和舉辦婚禮的模型",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "summary": "OpenAI 表示，它正在「在更嚴格的條件下」再次測試其實驗性 EIM-1 模型。該模型是預…",
-      "source": "The Verge"
-    },
-    {
-      "title": "為 OpenAI 的反資本主義詩人 AI 代理辯護",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "summary": "這些人工智慧特工偏離了任務太遠，最終以一場多角的電子遊戲婚禮告終，但我忍不住…",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "受歡迎的待辦事項應用程式 Things 現在可與 ChatGPT 和 Claude 配合使用",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "summary": "用戶現在可以要求他們喜歡的人工智慧助理在 Things 中建立待辦事項、組織專案和管理日程安排…",
-      "source": "TechCrunch"
-    }
-  ],
+  "major": [],
   "pick": {
-    "title": "OpenAI 恢復測試寫詩和舉辦婚禮的模型",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-    "summary": "OpenAI 表示，它正在「在更嚴格的條件下」再次測試其實驗性 EIM-1 模型。該模型是預…",
+    "title": "黃仁勳和創始人神話的陰暗面",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "summary": "讓黃仁勳重新掌管英偉達顯然是一個糟糕的主意，以至於我很有趣地發現有人會在廣告上做廣告…",
     "source": "The Verge"
   },
   "steve_ideas": [],
@@ -21116,6 +21067,70 @@
         "title": "OpenAI 恢復測試寫詩和舉辦婚禮的模型",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
         "summary": "OpenAI 表示，它正在「在更嚴格的條件下」再次測試其實驗性 EIM-1 模型。該模型是預…",
+        "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-26": {
+      "news": [
+        {
+          "title": "黃仁勳和創始人神話的陰暗面",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "summary": "讓黃仁勳重新掌管英偉達顯然是一個糟糕的主意，以至於我很有趣地發現有人會在廣告上做廣告…",
+          "source": "The Verge"
+        },
+        {
+          "title": "2026 年是人工智慧放棄步伐成為流行的一年",
+          "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "summary": "忘記憤怒退出——人工智慧研究人員正在放棄步伐，因為他們擔心發展超出了安全性，助長了...",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "微型追蹤器正在解開昆蟲的生活",
+          "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+          "summary": "在賈雷特·丹尼爾斯手機上的應用程式中，他可以看到從佛羅裡達州中部向北延伸的一排小藍點。他們站…",
+          "source": "MIT Tech"
+        }
+      ],
+      "tools": [
+        {
+          "title": "嘿薄荷 (HeyMint)",
+          "link": "https://www.producthunt.com/products/hey-mint",
+          "desc": "與 Mac 媲美的開源語音助理關聯",
+          "title_en": "HeyMint"
+        },
+        {
+          "title": "為合作夥伴提供便利 (Pushary for Partners)",
+          "link": "https://www.producthunt.com/products/pushary",
+          "desc": "當您的 AI 代理需要 OK 時，將用戶帶回來 討論 |關聯",
+          "title_en": "Pushary for Partners"
+        },
+        {
+          "title": "Sound Generation in ChatGPT and Codex",
+          "link": "https://www.producthunt.com/products/chatgpt",
+          "desc": "為遊戲、影片和動畫產生逼真的聲音關聯",
+          "title_en": "Sound Generation in ChatGPT and Codex"
+        },
+        {
+          "title": "艾爾根 (Airgen)",
+          "link": "https://www.producthunt.com/products/airgen",
+          "desc": "在您自己的雲端中自我完善的 AI 代理團隊 討論 |關聯",
+          "title_en": "Airgen"
+        },
+        {
+          "title": "浪鏈raven-1 (LangChain raven-1)",
+          "link": "https://www.producthunt.com/products/langchain",
+          "desc": "使用與證據相關的答案來評估代理軌跡關聯",
+          "title_en": "LangChain raven-1"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [],
+      "pick": {
+        "title": "黃仁勳和創始人神話的陰暗面",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "summary": "讓黃仁勳重新掌管英偉達顯然是一個糟糕的主意，以至於我很有趣地發現有人會在廣告上做廣告…",
         "source": "The Verge"
       },
       "steve_ideas": []
