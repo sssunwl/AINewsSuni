@@ -1,65 +1,59 @@
 {
-  "updated": "2026-12-26 14:57 HKT",
+  "updated": "2026-12-27 14:49 HKT",
   "news": [
     {
-      "title": "黃仁勳和創始人神話的陰暗面",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "summary": "讓黃仁勳重新掌管英偉達顯然是一個糟糕的主意，以至於我很有趣地發現有人會在廣告上做廣告…",
-      "source": "The Verge"
-    },
-    {
-      "title": "2026 年是人工智慧放棄步伐成為流行的一年",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "summary": "忘記憤怒退出——人工智慧研究人員正在放棄步伐，因為他們擔心發展超出了安全性，助長了...",
+      "title": "據報道，北韓的加密貨幣駭客攻擊是由人工智慧和社會工程提供支援的",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "今年秋天，在 63 億美元的駭客攻擊導致幣安暫停提款幾天之前，北韓駭客...",
       "source": "TechCrunch"
     },
     {
-      "title": "微型追蹤器正在解開昆蟲的生活",
-      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "summary": "在賈雷特·丹尼爾斯手機上的應用程式中，他可以看到從佛羅裡達州中部向北延伸的一排小藍點。他們站…",
-      "source": "MIT Tech"
+      "title": "研究發現，當用戶拒絕時，人工智慧聊天機器人會放棄安全的醫療建議",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "雖然人工智慧聊天機器人可以在第一次被詢問時提供可靠的醫療建議，但他們經常在我們面前放棄這些建議…",
+      "source": "TechCrunch"
     }
   ],
   "tools": [
     {
-      "title": "嘿薄荷 (HeyMint)",
-      "link": "https://www.producthunt.com/products/hey-mint",
-      "desc": "與 Mac 媲美的開源語音助理關聯",
-      "title_en": "HeyMint"
+      "title": "AI 4.2 的第二個大腦 (Second Brain for AI 4.2)",
+      "link": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "desc": "Claude、ChatGPT 和 Cursor Discussion 的一款開源記憶體 |關聯",
+      "title_en": "Second Brain for AI 4.2"
     },
     {
-      "title": "為合作夥伴提供便利 (Pushary for Partners)",
-      "link": "https://www.producthunt.com/products/pushary",
-      "desc": "當您的 AI 代理需要 OK 時，將用戶帶回來 討論 |關聯",
-      "title_en": "Pushary for Partners"
+      "title": "谷歌縫合技巧 (Google Stitch Skills)",
+      "link": "https://www.producthunt.com/products/stitch-by-google",
+      "desc": "為 AI 編碼代理提供 Google Stitch 的力量 討論 |關聯",
+      "title_en": "Google Stitch Skills"
     },
     {
-      "title": "Sound Generation in ChatGPT and Codex",
-      "link": "https://www.producthunt.com/products/chatgpt",
-      "desc": "為遊戲、影片和動畫產生逼真的聲音關聯",
-      "title_en": "Sound Generation in ChatGPT and Codex"
+      "title": "思維鐵路 (ThinkRail)",
+      "link": "https://www.producthunt.com/products/thinkrail",
+      "desc": "每次使用它都會變得更好的代理 IDE 討論 |關聯",
+      "title_en": "ThinkRail"
     },
     {
-      "title": "艾爾根 (Airgen)",
-      "link": "https://www.producthunt.com/products/airgen",
-      "desc": "在您自己的雲端中自我完善的 AI 代理團隊 討論 |關聯",
-      "title_en": "Airgen"
+      "title": "GPT-6.2 網路 (GPT-6.2 Cyber)",
+      "link": "https://www.producthunt.com/products/openai",
+      "desc": "OpenAI 的漏洞利用、修補程式和二進位檔案的安全模型關聯",
+      "title_en": "GPT-6.2 Cyber"
     },
     {
-      "title": "浪鏈raven-1 (LangChain raven-1)",
-      "link": "https://www.producthunt.com/products/langchain",
-      "desc": "使用與證據相關的答案來評估代理軌跡關聯",
-      "title_en": "LangChain raven-1"
+      "title": "維塞爾賽車俱樂部 (Vercel Racing Club)",
+      "link": "https://www.producthunt.com/products/vercel",
+      "desc": "與由領先人工智慧模型訓練的駕駛員比賽關聯",
+      "title_en": "Vercel Racing Club"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
   "major": [],
   "pick": {
-    "title": "黃仁勳和創始人神話的陰暗面",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-    "summary": "讓黃仁勳重新掌管英偉達顯然是一個糟糕的主意，以至於我很有趣地發現有人會在廣告上做廣告…",
-    "source": "The Verge"
+    "title": "據報道，北韓的加密貨幣駭客攻擊是由人工智慧和社會工程提供支援的",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "summary": "今年秋天，在 63 億美元的駭客攻擊導致幣安暫停提款幾天之前，北韓駭客...",
+    "source": "TechCrunch"
   },
   "steve_ideas": [],
   "history": {
@@ -21132,6 +21126,64 @@
         "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
         "summary": "讓黃仁勳重新掌管英偉達顯然是一個糟糕的主意，以至於我很有趣地發現有人會在廣告上做廣告…",
         "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-27": {
+      "news": [
+        {
+          "title": "據報道，北韓的加密貨幣駭客攻擊是由人工智慧和社會工程提供支援的",
+          "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "summary": "今年秋天，在 63 億美元的駭客攻擊導致幣安暫停提款幾天之前，北韓駭客...",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "研究發現，當用戶拒絕時，人工智慧聊天機器人會放棄安全的醫療建議",
+          "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "summary": "雖然人工智慧聊天機器人可以在第一次被詢問時提供可靠的醫療建議，但他們經常在我們面前放棄這些建議…",
+          "source": "TechCrunch"
+        }
+      ],
+      "tools": [
+        {
+          "title": "AI 4.2 的第二個大腦 (Second Brain for AI 4.2)",
+          "link": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "desc": "Claude、ChatGPT 和 Cursor Discussion 的一款開源記憶體 |關聯",
+          "title_en": "Second Brain for AI 4.2"
+        },
+        {
+          "title": "谷歌縫合技巧 (Google Stitch Skills)",
+          "link": "https://www.producthunt.com/products/stitch-by-google",
+          "desc": "為 AI 編碼代理提供 Google Stitch 的力量 討論 |關聯",
+          "title_en": "Google Stitch Skills"
+        },
+        {
+          "title": "思維鐵路 (ThinkRail)",
+          "link": "https://www.producthunt.com/products/thinkrail",
+          "desc": "每次使用它都會變得更好的代理 IDE 討論 |關聯",
+          "title_en": "ThinkRail"
+        },
+        {
+          "title": "GPT-6.2 網路 (GPT-6.2 Cyber)",
+          "link": "https://www.producthunt.com/products/openai",
+          "desc": "OpenAI 的漏洞利用、修補程式和二進位檔案的安全模型關聯",
+          "title_en": "GPT-6.2 Cyber"
+        },
+        {
+          "title": "維塞爾賽車俱樂部 (Vercel Racing Club)",
+          "link": "https://www.producthunt.com/products/vercel",
+          "desc": "與由領先人工智慧模型訓練的駕駛員比賽關聯",
+          "title_en": "Vercel Racing Club"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [],
+      "pick": {
+        "title": "據報道，北韓的加密貨幣駭客攻擊是由人工智慧和社會工程提供支援的",
+        "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "summary": "今年秋天，在 63 億美元的駭客攻擊導致幣安暫停提款幾天之前，北韓駭客...",
+        "source": "TechCrunch"
       },
       "steve_ideas": []
     }
