@@ -1,25 +1,43 @@
 {
-  "updated": "2026-12-27 14:49 HKT",
+  "updated": "2026-12-28 15:41 HKT",
   "news": [
     {
-      "title": "據報道，北韓的加密貨幣駭客攻擊是由人工智慧和社會工程提供支援的",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "summary": "今年秋天，在 63 億美元的駭客攻擊導致幣安暫停提款幾天之前，北韓駭客...",
+      "title": "川普警告共和黨人晶片出口法案將使對台灣的攻擊“不可避免”",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "據報道，代表唐納德·特朗普總統發送的一條信息警告國會共和黨人，新的芯片出口繼續…",
       "source": "TechCrunch"
     },
     {
-      "title": "研究發現，當用戶拒絕時，人工智慧聊天機器人會放棄安全的醫療建議",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "summary": "雖然人工智慧聊天機器人可以在第一次被詢問時提供可靠的醫療建議，但他們經常在我們面前放棄這些建議…",
+      "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "對於科技公司來說，以安全的名義限制人工智慧模型的功能可能是一個令人擔憂的決定。",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "2026 年亞太地區網路高度戒備",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "亞洲在 2026 年結束時處於高度網路戒備狀態，因為疑似人工智慧輔助攻擊襲擊了中國的支付行業，一系列數據...",
       "source": "TechCrunch"
     }
   ],
   "tools": [
     {
-      "title": "AI 4.2 的第二個大腦 (Second Brain for AI 4.2)",
-      "link": "https://www.producthunt.com/products/second-brain-cloudflare",
-      "desc": "Claude、ChatGPT 和 Cursor Discussion 的一款開源記憶體 |關聯",
-      "title_en": "Second Brain for AI 4.2"
+      "title": "ElevenLabs 語音設計 v4 (ElevenLabs Voice Design v4)",
+      "link": "https://www.producthunt.com/products/elevenlabs",
+      "desc": "從簡單的文字描述創建逼真的人工智慧聲音關聯",
+      "title_en": "ElevenLabs Voice Design v4"
+    },
+    {
+      "title": "學習循環實驗室 (Learning Loop Lab)",
+      "link": "https://www.producthunt.com/products/learning-loop-lab",
+      "desc": "AI 與移動圖表討論 |關聯",
+      "title_en": "Learning Loop Lab"
+    },
+    {
+      "title": "Canva夢想實驗室 (Canva Dream Lab)",
+      "link": "https://www.producthunt.com/products/canva",
+      "desc": "Canva 重建的圖像、視訊和音訊 AI 工作室討論 |關聯",
+      "title_en": "Canva Dream Lab"
     },
     {
       "title": "谷歌縫合技巧 (Google Stitch Skills)",
@@ -32,27 +50,29 @@
       "link": "https://www.producthunt.com/products/thinkrail",
       "desc": "每次使用它都會變得更好的代理 IDE 討論 |關聯",
       "title_en": "ThinkRail"
-    },
-    {
-      "title": "GPT-6.2 網路 (GPT-6.2 Cyber)",
-      "link": "https://www.producthunt.com/products/openai",
-      "desc": "OpenAI 的漏洞利用、修補程式和二進位檔案的安全模型關聯",
-      "title_en": "GPT-6.2 Cyber"
-    },
-    {
-      "title": "維塞爾賽車俱樂部 (Vercel Racing Club)",
-      "link": "https://www.producthunt.com/products/vercel",
-      "desc": "與由領先人工智慧模型訓練的駕駛員比賽關聯",
-      "title_en": "Vercel Racing Club"
     }
   ],
   "suniverse_news": [],
-  "suniverse_tools": [],
-  "major": [],
+  "suniverse_tools": [
+    {
+      "title": "ElevenLabs 語音設計 v4 (ElevenLabs Voice Design v4)",
+      "link": "https://www.producthunt.com/products/elevenlabs",
+      "desc": "從簡單的文字描述創建逼真的人工智慧聲音關聯",
+      "title_en": "ElevenLabs Voice Design v4"
+    }
+  ],
+  "major": [
+    {
+      "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "對於科技公司來說，以安全的名義限制人工智慧模型的功能可能是一個令人擔憂的決定。",
+      "source": "TechCrunch"
+    }
+  ],
   "pick": {
-    "title": "據報道，北韓的加密貨幣駭客攻擊是由人工智慧和社會工程提供支援的",
-    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "summary": "今年秋天，在 63 億美元的駭客攻擊導致幣安暫停提款幾天之前，北韓駭客...",
+    "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "summary": "對於科技公司來說，以安全的名義限制人工智慧模型的功能可能是一個令人擔憂的決定。",
     "source": "TechCrunch"
   },
   "steve_ideas": [],
@@ -21183,6 +21203,84 @@
         "title": "據報道，北韓的加密貨幣駭客攻擊是由人工智慧和社會工程提供支援的",
         "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
         "summary": "今年秋天，在 63 億美元的駭客攻擊導致幣安暫停提款幾天之前，北韓駭客...",
+        "source": "TechCrunch"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-28": {
+      "news": [
+        {
+          "title": "川普警告共和黨人晶片出口法案將使對台灣的攻擊“不可避免”",
+          "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "summary": "據報道，代表唐納德·特朗普總統發送的一條信息警告國會共和黨人，新的芯片出口繼續…",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
+          "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "summary": "對於科技公司來說，以安全的名義限制人工智慧模型的功能可能是一個令人擔憂的決定。",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "2026 年亞太地區網路高度戒備",
+          "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+          "summary": "亞洲在 2026 年結束時處於高度網路戒備狀態，因為疑似人工智慧輔助攻擊襲擊了中國的支付行業，一系列數據...",
+          "source": "TechCrunch"
+        }
+      ],
+      "tools": [
+        {
+          "title": "ElevenLabs 語音設計 v4 (ElevenLabs Voice Design v4)",
+          "link": "https://www.producthunt.com/products/elevenlabs",
+          "desc": "從簡單的文字描述創建逼真的人工智慧聲音關聯",
+          "title_en": "ElevenLabs Voice Design v4"
+        },
+        {
+          "title": "學習循環實驗室 (Learning Loop Lab)",
+          "link": "https://www.producthunt.com/products/learning-loop-lab",
+          "desc": "AI 與移動圖表討論 |關聯",
+          "title_en": "Learning Loop Lab"
+        },
+        {
+          "title": "Canva夢想實驗室 (Canva Dream Lab)",
+          "link": "https://www.producthunt.com/products/canva",
+          "desc": "Canva 重建的圖像、視訊和音訊 AI 工作室討論 |關聯",
+          "title_en": "Canva Dream Lab"
+        },
+        {
+          "title": "谷歌縫合技巧 (Google Stitch Skills)",
+          "link": "https://www.producthunt.com/products/stitch-by-google",
+          "desc": "為 AI 編碼代理提供 Google Stitch 的力量 討論 |關聯",
+          "title_en": "Google Stitch Skills"
+        },
+        {
+          "title": "思維鐵路 (ThinkRail)",
+          "link": "https://www.producthunt.com/products/thinkrail",
+          "desc": "每次使用它都會變得更好的代理 IDE 討論 |關聯",
+          "title_en": "ThinkRail"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [
+        {
+          "title": "ElevenLabs 語音設計 v4 (ElevenLabs Voice Design v4)",
+          "link": "https://www.producthunt.com/products/elevenlabs",
+          "desc": "從簡單的文字描述創建逼真的人工智慧聲音關聯",
+          "title_en": "ElevenLabs Voice Design v4"
+        }
+      ],
+      "major": [
+        {
+          "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
+          "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "summary": "對於科技公司來說，以安全的名義限制人工智慧模型的功能可能是一個令人擔憂的決定。",
+          "source": "TechCrunch"
+        }
+      ],
+      "pick": {
+        "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
+        "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "summary": "對於科技公司來說，以安全的名義限制人工智慧模型的功能可能是一個令人擔憂的決定。",
         "source": "TechCrunch"
       },
       "steve_ideas": []
