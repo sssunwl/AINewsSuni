@@ -1,78 +1,101 @@
 {
-  "updated": "2026-12-28 15:41 HKT",
+  "updated": "2026-12-29 15:52 HKT",
   "news": [
     {
-      "title": "川普警告共和黨人晶片出口法案將使對台灣的攻擊“不可避免”",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "summary": "據報道，代表唐納德·特朗普總統發送的一條信息警告國會共和黨人，新的芯片出口繼續…",
+      "title": "川普拒絕簽署更嚴格的人工智慧出口管制法案，但將讓它成為法律",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "summary": "唐納德·特朗普總統表示，他不會簽署限制中國獲得先進人工智慧晶片的出口管制法案，但會…",
+      "source": "The Verge"
+    },
+    {
+      "title": "我已準備好將我的收件匣交給人工智慧",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "summary": "我再也不想直接查看我的電子郵件收件匣了。我刪除了電子郵件，然後他們第二天就回來了…",
+      "source": "The Verge"
+    },
+    {
+      "title": "人工智慧打破了我們對書寫世界的信心",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "summary": "人工智慧寫作無所不在：在同人小說網站和主要報紙的評論頁面上，在小型文學期刊上…",
+      "source": "The Verge"
+    },
+    {
+      "title": "AI競賽走向何方？",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "summary": "無論我們試圖透過人工智慧實現什麼目標，我們感覺我們做得還不夠快。我們聽到很多關於…",
+      "source": "The Verge"
+    },
+    {
+      "title": "2027 年人工智慧給工人的禮物可能是更多需要修補的安全漏洞",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "人工智慧尚未帶來就業災難，但它在創造建築工作的同時擠壓了初級程式設計師的壓力，而且…",
       "source": "TechCrunch"
     },
     {
-      "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "summary": "對於科技公司來說，以安全的名義限制人工智慧模型的功能可能是一個令人擔憂的決定。",
+      "title": "猜詞遊戲能否控制人工智慧？",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "Perplexity 提供了一種準確衡量前沿人工智慧模型能力的方法——但它並不像聽起來那麼簡單…",
       "source": "TechCrunch"
     },
     {
-      "title": "2026 年亞太地區網路高度戒備",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "summary": "亞洲在 2026 年結束時處於高度網路戒備狀態，因為疑似人工智慧輔助攻擊襲擊了中國的支付行業，一系列數據...",
+      "title": "當 OpenAI 發布您的路線圖時：2027 年人工智慧創辦人的 5 堂課",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI …",
       "source": "TechCrunch"
+    },
+    {
+      "title": "這種不可見光可以使室內空氣更安全",
+      "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "summary": "流感病毒搭乘微小的呼吸道顆粒，從感染者的肺部侵入。之前…",
+      "source": "MIT Tech"
     }
   ],
   "tools": [
     {
-      "title": "ElevenLabs 語音設計 v4 (ElevenLabs Voice Design v4)",
-      "link": "https://www.producthunt.com/products/elevenlabs",
-      "desc": "從簡單的文字描述創建逼真的人工智慧聲音關聯",
-      "title_en": "ElevenLabs Voice Design v4"
+      "title": "代理商務的世界模型 (World Model for Agentic Commerce)",
+      "link": "https://www.producthunt.com/products/gordon-world-model",
+      "desc": "在發布之前使用人工智慧代理商對您的商店結帳進行壓力測試關聯",
+      "title_en": "World Model for Agentic Commerce"
     },
     {
-      "title": "學習循環實驗室 (Learning Loop Lab)",
-      "link": "https://www.producthunt.com/products/learning-loop-lab",
-      "desc": "AI 與移動圖表討論 |關聯",
-      "title_en": "Learning Loop Lab"
+      "title": "人工智慧寫書 (AIWriteBook)",
+      "link": "https://www.producthunt.com/products/aiwritebook",
+      "desc": "用您的聲音撰寫、編輯、格式化和分發書籍 討論 |關聯",
+      "title_en": "AIWriteBook"
     },
     {
-      "title": "Canva夢想實驗室 (Canva Dream Lab)",
-      "link": "https://www.producthunt.com/products/canva",
-      "desc": "Canva 重建的圖像、視訊和音訊 AI 工作室討論 |關聯",
-      "title_en": "Canva Dream Lab"
+      "title": "從零開始的人工智慧工程 (AI Engineering from Scratch)",
+      "link": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "desc": "542 堂免費課程，從神經網路到生產型人工智慧關聯",
+      "title_en": "AI Engineering from Scratch"
     },
     {
-      "title": "谷歌縫合技巧 (Google Stitch Skills)",
-      "link": "https://www.producthunt.com/products/stitch-by-google",
-      "desc": "為 AI 編碼代理提供 Google Stitch 的力量 討論 |關聯",
-      "title_en": "Google Stitch Skills"
+      "title": "不分類 (NotClass)",
+      "link": "https://www.producthunt.com/products/notclass",
+      "desc": "有人工智慧老師的白板不會為你思考 討論 |關聯",
+      "title_en": "NotClass"
     },
     {
-      "title": "思維鐵路 (ThinkRail)",
-      "link": "https://www.producthunt.com/products/thinkrail",
-      "desc": "每次使用它都會變得更好的代理 IDE 討論 |關聯",
-      "title_en": "ThinkRail"
+      "title": "Claude跨專案訊息傳遞 (Claude Cross-Project Messaging)",
+      "link": "https://www.producthunt.com/products/claude",
+      "desc": "讓您的 Claude 專案相互對話 討論 |關聯",
+      "title_en": "Claude Cross-Project Messaging"
     }
   ],
   "suniverse_news": [],
-  "suniverse_tools": [
-    {
-      "title": "ElevenLabs 語音設計 v4 (ElevenLabs Voice Design v4)",
-      "link": "https://www.producthunt.com/products/elevenlabs",
-      "desc": "從簡單的文字描述創建逼真的人工智慧聲音關聯",
-      "title_en": "ElevenLabs Voice Design v4"
-    }
-  ],
+  "suniverse_tools": [],
   "major": [
     {
-      "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "summary": "對於科技公司來說，以安全的名義限制人工智慧模型的功能可能是一個令人擔憂的決定。",
+      "title": "當 OpenAI 發布您的路線圖時：2027 年人工智慧創辦人的 5 堂課",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI …",
       "source": "TechCrunch"
     }
   ],
   "pick": {
-    "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
-    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "summary": "對於科技公司來說，以安全的名義限制人工智慧模型的功能可能是一個令人擔憂的決定。",
+    "title": "當 OpenAI 發布您的路線圖時：2027 年人工智慧創辦人的 5 堂課",
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI …",
     "source": "TechCrunch"
   },
   "steve_ideas": [],
@@ -21281,6 +21304,107 @@
         "title": "谷歌表示正在增加防護措施以防止 Gemini 削弱密碼學",
         "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
         "summary": "對於科技公司來說，以安全的名義限制人工智慧模型的功能可能是一個令人擔憂的決定。",
+        "source": "TechCrunch"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-29": {
+      "news": [
+        {
+          "title": "川普拒絕簽署更嚴格的人工智慧出口管制法案，但將讓它成為法律",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "summary": "唐納德·特朗普總統表示，他不會簽署限制中國獲得先進人工智慧晶片的出口管制法案，但會…",
+          "source": "The Verge"
+        },
+        {
+          "title": "我已準備好將我的收件匣交給人工智慧",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "summary": "我再也不想直接查看我的電子郵件收件匣了。我刪除了電子郵件，然後他們第二天就回來了…",
+          "source": "The Verge"
+        },
+        {
+          "title": "人工智慧打破了我們對書寫世界的信心",
+          "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "summary": "人工智慧寫作無所不在：在同人小說網站和主要報紙的評論頁面上，在小型文學期刊上…",
+          "source": "The Verge"
+        },
+        {
+          "title": "AI競賽走向何方？",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+          "summary": "無論我們試圖透過人工智慧實現什麼目標，我們感覺我們做得還不夠快。我們聽到很多關於…",
+          "source": "The Verge"
+        },
+        {
+          "title": "2027 年人工智慧給工人的禮物可能是更多需要修補的安全漏洞",
+          "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "summary": "人工智慧尚未帶來就業災難，但它在創造建築工作的同時擠壓了初級程式設計師的壓力，而且…",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "猜詞遊戲能否控制人工智慧？",
+          "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "summary": "Perplexity 提供了一種準確衡量前沿人工智慧模型能力的方法——但它並不像聽起來那麼簡單…",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "當 OpenAI 發布您的路線圖時：2027 年人工智慧創辦人的 5 堂課",
+          "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI …",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "這種不可見光可以使室內空氣更安全",
+          "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "summary": "流感病毒搭乘微小的呼吸道顆粒，從感染者的肺部侵入。之前…",
+          "source": "MIT Tech"
+        }
+      ],
+      "tools": [
+        {
+          "title": "代理商務的世界模型 (World Model for Agentic Commerce)",
+          "link": "https://www.producthunt.com/products/gordon-world-model",
+          "desc": "在發布之前使用人工智慧代理商對您的商店結帳進行壓力測試關聯",
+          "title_en": "World Model for Agentic Commerce"
+        },
+        {
+          "title": "人工智慧寫書 (AIWriteBook)",
+          "link": "https://www.producthunt.com/products/aiwritebook",
+          "desc": "用您的聲音撰寫、編輯、格式化和分發書籍 討論 |關聯",
+          "title_en": "AIWriteBook"
+        },
+        {
+          "title": "從零開始的人工智慧工程 (AI Engineering from Scratch)",
+          "link": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+          "desc": "542 堂免費課程，從神經網路到生產型人工智慧關聯",
+          "title_en": "AI Engineering from Scratch"
+        },
+        {
+          "title": "不分類 (NotClass)",
+          "link": "https://www.producthunt.com/products/notclass",
+          "desc": "有人工智慧老師的白板不會為你思考 討論 |關聯",
+          "title_en": "NotClass"
+        },
+        {
+          "title": "Claude跨專案訊息傳遞 (Claude Cross-Project Messaging)",
+          "link": "https://www.producthunt.com/products/claude",
+          "desc": "讓您的 Claude 專案相互對話 討論 |關聯",
+          "title_en": "Claude Cross-Project Messaging"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "當 OpenAI 發布您的路線圖時：2027 年人工智慧創辦人的 5 堂課",
+          "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI …",
+          "source": "TechCrunch"
+        }
+      ],
+      "pick": {
+        "title": "當 OpenAI 發布您的路線圖時：2027 年人工智慧創辦人的 5 堂課",
+        "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI …",
         "source": "TechCrunch"
       },
       "steve_ideas": []
