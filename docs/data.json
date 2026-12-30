@@ -1,102 +1,108 @@
 {
-  "updated": "2026-12-29 15:52 HKT",
+  "updated": "2026-12-30 15:35 HKT",
   "news": [
     {
-      "title": "川普拒絕簽署更嚴格的人工智慧出口管制法案，但將讓它成為法律",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "summary": "唐納德·特朗普總統表示，他不會簽署限制中國獲得先進人工智慧晶片的出口管制法案，但會…",
+      "title": "Meta 的人工智慧負責人稱人類“愚蠢”，並預測後人工智慧社會將出現人類無法工作的情況",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his…",
       "source": "The Verge"
     },
     {
-      "title": "我已準備好將我的收件匣交給人工智慧",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "summary": "我再也不想直接查看我的電子郵件收件匣了。我刪除了電子郵件，然後他們第二天就回來了…",
+      "title": "幾個月來，PlayStation 一直在根據你的個人資料訓練人工智慧",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "summary": "索尼可能一直在使用從 PlayStation 帳戶自動收集的個人資料來訓練其人工智慧系統…",
       "source": "The Verge"
     },
     {
-      "title": "人工智慧打破了我們對書寫世界的信心",
-      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "summary": "人工智慧寫作無所不在：在同人小說網站和主要報紙的評論頁面上，在小型文學期刊上…",
+      "title": "Claude的辦公室套件是朝著工作場所傾斜化邁出的合乎邏輯的一步",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "summary": "Claude版本的 Google 文件非常有意義。如果你在工作中花很多时间和克劳德在一起，而且我知道人们......",
       "source": "The Verge"
     },
     {
-      "title": "AI競賽走向何方？",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "summary": "無論我們試圖透過人工智慧實現什麼目標，我們感覺我們做得還不夠快。我們聽到很多關於…",
+      "title": "國會大型科技計畫指南",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "summary": "民主黨人在 2026 年中期選舉中談論了一場關於大型科技和人工智慧監管的大遊戲。到 1 月 3 日，他們將會…",
       "source": "The Verge"
     },
     {
-      "title": "2027 年人工智慧給工人的禮物可能是更多需要修補的安全漏洞",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "summary": "人工智慧尚未帶來就業災難，但它在創造建築工作的同時擠壓了初級程式設計師的壓力，而且…",
+      "title": "Anthropic 刪除了 Claude 靜默掃描您裝置的功能",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "Anthropic 已從 Claude 桌面應用程式中刪除了一個侵入性模組，該模組用於默默收集有關…的資訊。",
+      "source": "The Verge"
+    },
+    {
+      "title": "Meta一直在兜售一個關於人工智慧的陽光故事，但私下里，其首席人工智慧長描繪了一幅不同的圖畫",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "如果您認為有什麼事情是私人的，請詢問 Alexandr Wang 今天過得怎麼樣。",
       "source": "TechCrunch"
     },
     {
-      "title": "猜詞遊戲能否控制人工智慧？",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "summary": "Perplexity 提供了一種準確衡量前沿人工智慧模型能力的方法——但它並不像聽起來那麼簡單…",
+      "title": "我們挖掘、我們糾纏、我們發布：我們最喜歡的 2026 年獨家新聞",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, ventur…",
       "source": "TechCrunch"
     },
     {
-      "title": "當 OpenAI 發布您的路線圖時：2027 年人工智慧創辦人的 5 堂課",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI …",
+      "title": "小鵬汽車執行長表示，人形機器人可能比汽車更有利可圖",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary": "小鵬汽車創始人兼執行長何小鵬告訴 TechCrunch，他預計該公司的人形機器人業務將產生...",
       "source": "TechCrunch"
-    },
-    {
-      "title": "這種不可見光可以使室內空氣更安全",
-      "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-      "summary": "流感病毒搭乘微小的呼吸道顆粒，從感染者的肺部侵入。之前…",
-      "source": "MIT Tech"
     }
   ],
   "tools": [
     {
-      "title": "代理商務的世界模型 (World Model for Agentic Commerce)",
-      "link": "https://www.producthunt.com/products/gordon-world-model",
-      "desc": "在發布之前使用人工智慧代理商對您的商店結帳進行壓力測試關聯",
-      "title_en": "World Model for Agentic Commerce"
-    },
-    {
-      "title": "人工智慧寫書 (AIWriteBook)",
-      "link": "https://www.producthunt.com/products/aiwritebook",
-      "desc": "用您的聲音撰寫、編輯、格式化和分發書籍 討論 |關聯",
-      "title_en": "AIWriteBook"
-    },
-    {
-      "title": "從零開始的人工智慧工程 (AI Engineering from Scratch)",
-      "link": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-      "desc": "542 堂免費課程，從神經網路到生產型人工智慧關聯",
-      "title_en": "AI Engineering from Scratch"
-    },
-    {
-      "title": "不分類 (NotClass)",
-      "link": "https://www.producthunt.com/products/notclass",
-      "desc": "有人工智慧老師的白板不會為你思考 討論 |關聯",
-      "title_en": "NotClass"
-    },
-    {
-      "title": "Claude跨專案訊息傳遞 (Claude Cross-Project Messaging)",
+      "title": "Claude保存的登入訊息 (Claude Saved Logins)",
       "link": "https://www.producthunt.com/products/claude",
-      "desc": "讓您的 Claude 專案相互對話 討論 |關聯",
-      "title_en": "Claude Cross-Project Messaging"
+      "desc": "讓 Claude 登入網站並繼續為您工作 討論 |關聯",
+      "title_en": "Claude Saved Logins"
+    },
+    {
+      "title": "透過 AllthingsPM 詢問 (Ask by AllthingsPM)",
+      "link": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+      "desc": "問一個產品問題，看看是誰說的以及在哪裡說的 討論 |關聯",
+      "title_en": "Ask by AllthingsPM"
+    },
+    {
+      "title": "神經力 (Neuralis)",
+      "link": "https://www.producthunt.com/products/neuralis",
+      "desc": "適合您的團隊和代理的自託管人工智慧作業系統關聯",
+      "title_en": "Neuralis"
+    },
+    {
+      "title": "羅克 (Roque)",
+      "link": "https://www.producthunt.com/products/roque",
+      "desc": "One workspace and shared memory for all your AI agents Discussion | Link",
+      "title_en": "Roque"
+    },
+    {
+      "title": "NVIDIA 開放式電腦代理程式 (NOCA) (NVIDIA Open Computer Agent (NOCA))",
+      "link": "https://www.producthunt.com/products/nvidia",
+      "desc": "用於安全電腦自動化的開源人工智慧代理討論 |關聯",
+      "title_en": "NVIDIA Open Computer Agent (NOCA)"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "當 OpenAI 發布您的路線圖時：2027 年人工智慧創辦人的 5 堂課",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI …",
-      "source": "TechCrunch"
+      "title": "Claude的辦公室套件是朝著工作場所傾斜化邁出的合乎邏輯的一步",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "summary": "Claude版本的 Google 文件非常有意義。如果你在工作中花很多时间和克劳德在一起，而且我知道人们......",
+      "source": "The Verge"
+    },
+    {
+      "title": "Anthropic 刪除了 Claude 靜默掃描您裝置的功能",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "Anthropic 已從 Claude 桌面應用程式中刪除了一個侵入性模組，該模組用於默默收集有關…的資訊。",
+      "source": "The Verge"
     }
   ],
   "pick": {
-    "title": "當 OpenAI 發布您的路線圖時：2027 年人工智慧創辦人的 5 堂課",
-    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI …",
-    "source": "TechCrunch"
+    "title": "Claude的辦公室套件是朝著工作場所傾斜化邁出的合乎邏輯的一步",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "summary": "Claude版本的 Google 文件非常有意義。如果你在工作中花很多时间和克劳德在一起，而且我知道人们......",
+    "source": "The Verge"
   },
   "steve_ideas": [],
   "history": {
@@ -21406,6 +21412,113 @@
         "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
         "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI …",
         "source": "TechCrunch"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-30": {
+      "news": [
+        {
+          "title": "Meta 的人工智慧負責人稱人類“愚蠢”，並預測後人工智慧社會將出現人類無法工作的情況",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his…",
+          "source": "The Verge"
+        },
+        {
+          "title": "幾個月來，PlayStation 一直在根據你的個人資料訓練人工智慧",
+          "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "summary": "索尼可能一直在使用從 PlayStation 帳戶自動收集的個人資料來訓練其人工智慧系統…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Claude的辦公室套件是朝著工作場所傾斜化邁出的合乎邏輯的一步",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "summary": "Claude版本的 Google 文件非常有意義。如果你在工作中花很多时间和克劳德在一起，而且我知道人们......",
+          "source": "The Verge"
+        },
+        {
+          "title": "國會大型科技計畫指南",
+          "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+          "summary": "民主黨人在 2026 年中期選舉中談論了一場關於大型科技和人工智慧監管的大遊戲。到 1 月 3 日，他們將會…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Anthropic 刪除了 Claude 靜默掃描您裝置的功能",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "summary": "Anthropic 已從 Claude 桌面應用程式中刪除了一個侵入性模組，該模組用於默默收集有關…的資訊。",
+          "source": "The Verge"
+        },
+        {
+          "title": "Meta一直在兜售一個關於人工智慧的陽光故事，但私下里，其首席人工智慧長描繪了一幅不同的圖畫",
+          "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "summary": "如果您認為有什麼事情是私人的，請詢問 Alexandr Wang 今天過得怎麼樣。",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "我們挖掘、我們糾纏、我們發布：我們最喜歡的 2026 年獨家新聞",
+          "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, ventur…",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "小鵬汽車執行長表示，人形機器人可能比汽車更有利可圖",
+          "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "summary": "小鵬汽車創始人兼執行長何小鵬告訴 TechCrunch，他預計該公司的人形機器人業務將產生...",
+          "source": "TechCrunch"
+        }
+      ],
+      "tools": [
+        {
+          "title": "Claude保存的登入訊息 (Claude Saved Logins)",
+          "link": "https://www.producthunt.com/products/claude",
+          "desc": "讓 Claude 登入網站並繼續為您工作 討論 |關聯",
+          "title_en": "Claude Saved Logins"
+        },
+        {
+          "title": "透過 AllthingsPM 詢問 (Ask by AllthingsPM)",
+          "link": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+          "desc": "問一個產品問題，看看是誰說的以及在哪裡說的 討論 |關聯",
+          "title_en": "Ask by AllthingsPM"
+        },
+        {
+          "title": "神經力 (Neuralis)",
+          "link": "https://www.producthunt.com/products/neuralis",
+          "desc": "適合您的團隊和代理的自託管人工智慧作業系統關聯",
+          "title_en": "Neuralis"
+        },
+        {
+          "title": "羅克 (Roque)",
+          "link": "https://www.producthunt.com/products/roque",
+          "desc": "One workspace and shared memory for all your AI agents Discussion | Link",
+          "title_en": "Roque"
+        },
+        {
+          "title": "NVIDIA 開放式電腦代理程式 (NOCA) (NVIDIA Open Computer Agent (NOCA))",
+          "link": "https://www.producthunt.com/products/nvidia",
+          "desc": "用於安全電腦自動化的開源人工智慧代理討論 |關聯",
+          "title_en": "NVIDIA Open Computer Agent (NOCA)"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "Claude的辦公室套件是朝著工作場所傾斜化邁出的合乎邏輯的一步",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "summary": "Claude版本的 Google 文件非常有意義。如果你在工作中花很多时间和克劳德在一起，而且我知道人们......",
+          "source": "The Verge"
+        },
+        {
+          "title": "Anthropic 刪除了 Claude 靜默掃描您裝置的功能",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "summary": "Anthropic 已從 Claude 桌面應用程式中刪除了一個侵入性模組，該模組用於默默收集有關…的資訊。",
+          "source": "The Verge"
+        }
+      ],
+      "pick": {
+        "title": "Claude的辦公室套件是朝著工作場所傾斜化邁出的合乎邏輯的一步",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+        "summary": "Claude版本的 Google 文件非常有意義。如果你在工作中花很多时间和克劳德在一起，而且我知道人们......",
+        "source": "The Verge"
       },
       "steve_ideas": []
     }
