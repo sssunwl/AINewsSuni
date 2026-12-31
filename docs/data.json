@@ -1,107 +1,107 @@
 {
-  "updated": "2026-12-30 15:35 HKT",
+  "updated": "2026-12-31 15:39 HKT",
   "news": [
     {
-      "title": "Meta 的人工智慧負責人稱人類“愚蠢”，並預測後人工智慧社會將出現人類無法工作的情況",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his…",
+      "title": "FBI 正在調查谷歌 Gemini AI 代碼洩漏事件",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "據報道，美國聯邦調查局正在調查針對谷歌的網路攻擊，該攻擊使駭客最近竊取了兩個人的代碼…",
       "source": "The Verge"
     },
     {
-      "title": "幾個月來，PlayStation 一直在根據你的個人資料訓練人工智慧",
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "summary": "索尼可能一直在使用從 PlayStation 帳戶自動收集的個人資料來訓練其人工智慧系統…",
+      "title": "英偉達資助了大量人工智慧公司——現在可能會讓它們陷入困境",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "Neoclouds 是一家購買 Nvidia 晶片並將計算出租給開發和運行人工智慧模型的公司的公司，...",
       "source": "The Verge"
     },
     {
-      "title": "Claude的辦公室套件是朝著工作場所傾斜化邁出的合乎邏輯的一步",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "summary": "Claude版本的 Google 文件非常有意義。如果你在工作中花很多时间和克劳德在一起，而且我知道人们......",
+      "title": "人工智慧破解了這一切的那一年",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "summary": "2026 年是 FiberMaxxing 的一年、羅伯特·帕丁森 (Robert Pattinson) 的無所不在以及尼克斯隊 (Knicks) 歷史性奪冠的一年。這是…",
       "source": "The Verge"
     },
     {
-      "title": "國會大型科技計畫指南",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "summary": "民主黨人在 2026 年中期選舉中談論了一場關於大型科技和人工智慧監管的大遊戲。到 1 月 3 日，他們將會…",
+      "title": "谷歌取消了其在發佈時大肆宣傳的另一個 Pixel AI 功能",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "summary": "去年在 Pixel 10 上首次亮相後，谷歌現在正在取消相機教練功能，該功能旨在…",
       "source": "The Verge"
     },
     {
-      "title": "Anthropic 刪除了 Claude 靜默掃描您裝置的功能",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "summary": "Anthropic 已從 Claude 桌面應用程式中刪除了一個侵入性模組，該模組用於默默收集有關…的資訊。",
-      "source": "The Verge"
-    },
-    {
-      "title": "Meta一直在兜售一個關於人工智慧的陽光故事，但私下里，其首席人工智慧長描繪了一幅不同的圖畫",
-      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "summary": "如果您認為有什麼事情是私人的，請詢問 Alexandr Wang 今天過得怎麼樣。",
+      "title": "如何讓 Google 文件中的 AI 彈出視窗消失",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary": "您需要執行以下操作才能消除那些討厭的「與 Gemini 一起寫作」彈出視窗。",
       "source": "TechCrunch"
     },
     {
-      "title": "我們挖掘、我們糾纏、我們發布：我們最喜歡的 2026 年獨家新聞",
-      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, ventur…",
-      "source": "TechCrunch"
+      "title": "未來的職位：神經植入訓練師",
+      "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a cl…",
+      "source": "MIT Tech"
     },
     {
-      "title": "小鵬汽車執行長表示，人形機器人可能比汽車更有利可圖",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "summary": "小鵬汽車創始人兼執行長何小鵬告訴 TechCrunch，他預計該公司的人形機器人業務將產生...",
-      "source": "TechCrunch"
+      "title": "以下是 2026 年的氣候最高點和最低點",
+      "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "summary": "報導任何一年的氣候變遷都需要理解進步和挫折的混雜。我們不斷地…",
+      "source": "MIT Tech"
+    },
+    {
+      "title": "圓桌會議：揭曉2027年10項突破性技術",
+      "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "summary": "2027 年 1 月 12 日，星期二 每年，《麻省理工學院技術評論》都會發布年度十大突破性技術列表…",
+      "source": "MIT Tech"
     }
   ],
   "tools": [
     {
-      "title": "Claude保存的登入訊息 (Claude Saved Logins)",
-      "link": "https://www.producthunt.com/products/claude",
-      "desc": "讓 Claude 登入網站並繼續為您工作 討論 |關聯",
-      "title_en": "Claude Saved Logins"
+      "title": "人工智慧USB集線器 (AI USB Hub)",
+      "link": "https://www.producthunt.com/products/ai-usb-hub",
+      "desc": "讓您的 AI 代理程式一次重新啟動一個 USB 裝置 討論 |關聯",
+      "title_en": "AI USB Hub"
     },
     {
-      "title": "透過 AllthingsPM 詢問 (Ask by AllthingsPM)",
-      "link": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
-      "desc": "問一個產品問題，看看是誰說的以及在哪裡說的 討論 |關聯",
-      "title_en": "Ask by AllthingsPM"
+      "title": "CPM-o 桌面版 (CPM-o Desktop)",
+      "link": "https://www.producthunt.com/products/minicpm-4-0",
+      "desc": "在 AI 代理工作時與它交談 討論 |關聯",
+      "title_en": "CPM-o Desktop"
     },
     {
-      "title": "神經力 (Neuralis)",
-      "link": "https://www.producthunt.com/products/neuralis",
-      "desc": "適合您的團隊和代理的自託管人工智慧作業系統關聯",
-      "title_en": "Neuralis"
+      "title": "工作流程 (workflou)",
+      "link": "https://www.producthunt.com/products/workflou",
+      "desc": "人工智慧編寫了你的應用程式。現在看看它是如何工作的。討論 |關聯",
+      "title_en": "workflou"
     },
     {
-      "title": "羅克 (Roque)",
-      "link": "https://www.producthunt.com/products/roque",
-      "desc": "One workspace and shared memory for all your AI agents Discussion | Link",
-      "title_en": "Roque"
+      "title": "JetBrains 的 GitHub Copilot 自動化 (GitHub Copilot Automations for JetBrains)",
+      "link": "https://www.producthunt.com/products/github-copilot",
+      "desc": "在 JetBrains IDE 中安排重複的 AI 編碼任務關聯",
+      "title_en": "GitHub Copilot Automations for JetBrains"
     },
     {
-      "title": "NVIDIA 開放式電腦代理程式 (NOCA) (NVIDIA Open Computer Agent (NOCA))",
-      "link": "https://www.producthunt.com/products/nvidia",
-      "desc": "用於安全電腦自動化的開源人工智慧代理討論 |關聯",
-      "title_en": "NVIDIA Open Computer Agent (NOCA)"
+      "title": "雅普貨架 (YapShelf)",
+      "link": "https://www.producthunt.com/products/yapshelf",
+      "desc": "將您已有的 AI 聊天變成第二個大腦 討論 |關聯",
+      "title_en": "YapShelf"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "Claude的辦公室套件是朝著工作場所傾斜化邁出的合乎邏輯的一步",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "summary": "Claude版本的 Google 文件非常有意義。如果你在工作中花很多时间和克劳德在一起，而且我知道人们......",
+      "title": "FBI 正在調查谷歌 Gemini AI 代碼洩漏事件",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "據報道，美國聯邦調查局正在調查針對谷歌的網路攻擊，該攻擊使駭客最近竊取了兩個人的代碼…",
       "source": "The Verge"
     },
     {
-      "title": "Anthropic 刪除了 Claude 靜默掃描您裝置的功能",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "summary": "Anthropic 已從 Claude 桌面應用程式中刪除了一個侵入性模組，該模組用於默默收集有關…的資訊。",
-      "source": "The Verge"
+      "title": "如何讓 Google 文件中的 AI 彈出視窗消失",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary": "您需要執行以下操作才能消除那些討厭的「與 Gemini 一起寫作」彈出視窗。",
+      "source": "TechCrunch"
     }
   ],
   "pick": {
-    "title": "Claude的辦公室套件是朝著工作場所傾斜化邁出的合乎邏輯的一步",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-    "summary": "Claude版本的 Google 文件非常有意義。如果你在工作中花很多时间和克劳德在一起，而且我知道人们......",
+    "title": "FBI 正在調查谷歌 Gemini AI 代碼洩漏事件",
+    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+    "summary": "據報道，美國聯邦調查局正在調查針對谷歌的網路攻擊，該攻擊使駭客最近竊取了兩個人的代碼…",
     "source": "The Verge"
   },
   "steve_ideas": [],
@@ -21518,6 +21518,113 @@
         "title": "Claude的辦公室套件是朝著工作場所傾斜化邁出的合乎邏輯的一步",
         "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
         "summary": "Claude版本的 Google 文件非常有意義。如果你在工作中花很多时间和克劳德在一起，而且我知道人们......",
+        "source": "The Verge"
+      },
+      "steve_ideas": []
+    },
+    "2026-12-31": {
+      "news": [
+        {
+          "title": "FBI 正在調查谷歌 Gemini AI 代碼洩漏事件",
+          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "summary": "據報道，美國聯邦調查局正在調查針對谷歌的網路攻擊，該攻擊使駭客最近竊取了兩個人的代碼…",
+          "source": "The Verge"
+        },
+        {
+          "title": "英偉達資助了大量人工智慧公司——現在可能會讓它們陷入困境",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "summary": "Neoclouds 是一家購買 Nvidia 晶片並將計算出租給開發和運行人工智慧模型的公司的公司，...",
+          "source": "The Verge"
+        },
+        {
+          "title": "人工智慧破解了這一切的那一年",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+          "summary": "2026 年是 FiberMaxxing 的一年、羅伯特·帕丁森 (Robert Pattinson) 的無所不在以及尼克斯隊 (Knicks) 歷史性奪冠的一年。這是…",
+          "source": "The Verge"
+        },
+        {
+          "title": "谷歌取消了其在發佈時大肆宣傳的另一個 Pixel AI 功能",
+          "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "summary": "去年在 Pixel 10 上首次亮相後，谷歌現在正在取消相機教練功能，該功能旨在…",
+          "source": "The Verge"
+        },
+        {
+          "title": "如何讓 Google 文件中的 AI 彈出視窗消失",
+          "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "summary": "您需要執行以下操作才能消除那些討厭的「與 Gemini 一起寫作」彈出視窗。",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "未來的職位：神經植入訓練師",
+          "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+          "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a cl…",
+          "source": "MIT Tech"
+        },
+        {
+          "title": "以下是 2026 年的氣候最高點和最低點",
+          "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+          "summary": "報導任何一年的氣候變遷都需要理解進步和挫折的混雜。我們不斷地…",
+          "source": "MIT Tech"
+        },
+        {
+          "title": "圓桌會議：揭曉2027年10項突破性技術",
+          "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+          "summary": "2027 年 1 月 12 日，星期二 每年，《麻省理工學院技術評論》都會發布年度十大突破性技術列表…",
+          "source": "MIT Tech"
+        }
+      ],
+      "tools": [
+        {
+          "title": "人工智慧USB集線器 (AI USB Hub)",
+          "link": "https://www.producthunt.com/products/ai-usb-hub",
+          "desc": "讓您的 AI 代理程式一次重新啟動一個 USB 裝置 討論 |關聯",
+          "title_en": "AI USB Hub"
+        },
+        {
+          "title": "CPM-o 桌面版 (CPM-o Desktop)",
+          "link": "https://www.producthunt.com/products/minicpm-4-0",
+          "desc": "在 AI 代理工作時與它交談 討論 |關聯",
+          "title_en": "CPM-o Desktop"
+        },
+        {
+          "title": "工作流程 (workflou)",
+          "link": "https://www.producthunt.com/products/workflou",
+          "desc": "人工智慧編寫了你的應用程式。現在看看它是如何工作的。討論 |關聯",
+          "title_en": "workflou"
+        },
+        {
+          "title": "JetBrains 的 GitHub Copilot 自動化 (GitHub Copilot Automations for JetBrains)",
+          "link": "https://www.producthunt.com/products/github-copilot",
+          "desc": "在 JetBrains IDE 中安排重複的 AI 編碼任務關聯",
+          "title_en": "GitHub Copilot Automations for JetBrains"
+        },
+        {
+          "title": "雅普貨架 (YapShelf)",
+          "link": "https://www.producthunt.com/products/yapshelf",
+          "desc": "將您已有的 AI 聊天變成第二個大腦 討論 |關聯",
+          "title_en": "YapShelf"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "FBI 正在調查谷歌 Gemini AI 代碼洩漏事件",
+          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "summary": "據報道，美國聯邦調查局正在調查針對谷歌的網路攻擊，該攻擊使駭客最近竊取了兩個人的代碼…",
+          "source": "The Verge"
+        },
+        {
+          "title": "如何讓 Google 文件中的 AI 彈出視窗消失",
+          "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "summary": "您需要執行以下操作才能消除那些討厭的「與 Gemini 一起寫作」彈出視窗。",
+          "source": "TechCrunch"
+        }
+      ],
+      "pick": {
+        "title": "FBI 正在調查谷歌 Gemini AI 代碼洩漏事件",
+        "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "summary": "據報道，美國聯邦調查局正在調查針對谷歌的網路攻擊，該攻擊使駭客最近竊取了兩個人的代碼…",
         "source": "The Verge"
       },
       "steve_ideas": []
