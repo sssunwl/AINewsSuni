@@ -1,78 +1,84 @@
 {
-  "updated": "2027-01-01 15:50 HKT",
+  "updated": "2027-01-02 15:27 HKT",
   "news": [
     {
-      "title": "2026 年最大的權力遊戲",
-      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "summary": "今年年初，Meta 在路易斯安那州農村地區新建的人工智慧資料中心預計將消耗三倍的電力…",
+      "title": "普勞德說駭客可能已經訪問了你的私人錄音和對話",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "summary": "有人用 Plaud AI 錄音機來錄音你嗎？駭客現在可能擁有完整的錄音…",
       "source": "The Verge"
     },
     {
-      "title": "人工智慧正在提出連專家都覺得奇怪的數學",
-      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "summary": "人工智慧現在可能會提出自己的想法，包括一種奇怪的新型數學。",
+      "title": "Anthropic 表示，它「無意」將聊天和位置資料發送給第三方",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "summary": "Anthropic 表示，它「無意中」將Claude的聊天標題和位置數據發送到第三方詐欺預防平台…",
+      "source": "The Verge"
+    },
+    {
+      "title": "滿足 2027 年新技術法規",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "summary": "截至今天，許多州的人工智慧和社交媒體用戶都生活在旨在限制線上心理健康危害的新規則之下…",
+      "source": "The Verge"
+    },
+    {
+      "title": "如果您堅持使用社群媒體，如何重新掌控您的訊息流",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "summary": "退出社群媒體說來容易做來難。但是，如果您厭倦了自己的動態並且不准備放棄社交我…",
       "source": "TechCrunch"
     },
     {
-      "title": "人工智慧墓地：未成功的項目和新創公司的清單",
-      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "summary": "從蘋果公司一再推遲 Siri AI 到 OpenAI 混亂的「超級應用程式」發布，以下是關閉的人工智慧專案…",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "哥本哈根如何規劃清潔航運的前進道路",
-      "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-      "summary": "丹麥在氣候變遷績效指數中名列前五，該指數追蹤各國為緩解氣候變遷所做的努力…",
+      "title": "直到呼吸感覺良好為止",
+      "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "summary": "“农场里可能发生凶杀案，”赫胥黎在墙上的屏幕上说道。 「三名嫌疑人，他們都還在現場。來吧，庫…",
       "source": "MIT Tech"
     }
   ],
   "tools": [
     {
-      "title": "0安全 (0security)",
-      "link": "https://www.producthunt.com/products/0security",
-      "desc": "尋找並修復安全漏洞的開源人工智慧代理關聯",
-      "title_en": "0security"
+      "title": "斯科普 (Skope)",
+      "link": "https://www.producthunt.com/products/skope-4",
+      "desc": "為您的 AI 代理提供設計品味 討論 |關聯",
+      "title_en": "Skope"
     },
     {
-      "title": "不懶創意工作室 (Unsloth Creative Studio)",
-      "link": "https://www.producthunt.com/products/unsloth",
-      "desc": "使用本地 AI 討論創建圖像、視訊和音訊關聯",
-      "title_en": "Unsloth Creative Studio"
+      "title": "杜特蒂 (DoTell)",
+      "link": "https://www.producthunt.com/products/dotell",
+      "desc": "人工智慧繪製出你的想法的無盡畫布關聯",
+      "title_en": "DoTell"
     },
     {
-      "title": "Firecrawl 人物搜尋 (Firecrawl People Search)",
-      "link": "https://www.producthunt.com/products/extract-by-firecrawl",
-      "desc": "直接在 ChatGPT 和 Claude 討論中搜尋超過 2.5 億人 |關聯",
-      "title_en": "Firecrawl People Search"
+      "title": "圖形化 (Graphify)",
+      "link": "https://www.producthunt.com/products/graphify-4",
+      "desc": "Shared context for your team and AI coding agents Discussion | Link",
+      "title_en": "Graphify"
     },
     {
-      "title": "人工智慧USB集線器 (AI USB Hub)",
-      "link": "https://www.producthunt.com/products/ai-usb-hub",
-      "desc": "讓您的 AI 代理程式一次重新啟動一個 USB 裝置 討論 |關聯",
-      "title_en": "AI USB Hub"
+      "title": "小米機器人2 (Xiaomi-Robotics-2)",
+      "link": "https://www.producthunt.com/products/xiaomi",
+      "desc": "一個 AI 模型可用於 200 多個現實世界的機器人任務關聯",
+      "title_en": "Xiaomi-Robotics-2"
     },
     {
-      "title": "表意文字畫布 (Ideogram Canvas)",
-      "link": "https://www.producthunt.com/products/ideogram",
-      "desc": "為圖像、影片和 3D 討論建立可重複使用的 AI 工作流程 |關聯",
-      "title_en": "Ideogram Canvas"
+      "title": "近江組隊 (Omi TeamUp)",
+      "link": "https://www.producthunt.com/products/omi-teamup",
+      "desc": "AI隊友與自己的電腦討論|關聯",
+      "title_en": "Omi TeamUp"
     }
   ],
   "suniverse_news": [],
   "suniverse_tools": [],
   "major": [
     {
-      "title": "人工智慧墓地：未成功的項目和新創公司的清單",
-      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "summary": "從蘋果公司一再推遲 Siri AI 到 OpenAI 混亂的「超級應用程式」發布，以下是關閉的人工智慧專案…",
-      "source": "TechCrunch"
+      "title": "Anthropic 表示，它「無意」將聊天和位置資料發送給第三方",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "summary": "Anthropic 表示，它「無意中」將Claude的聊天標題和位置數據發送到第三方詐欺預防平台…",
+      "source": "The Verge"
     }
   ],
   "pick": {
-    "title": "人工智慧墓地：未成功的項目和新創公司的清單",
-    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-    "summary": "從蘋果公司一再推遲 Siri AI 到 OpenAI 混亂的「超級應用程式」發布，以下是關閉的人工智慧專案…",
-    "source": "TechCrunch"
+    "title": "Anthropic 表示，它「無意」將聊天和位置資料發送給第三方",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "summary": "Anthropic 表示，它「無意中」將Claude的聊天標題和位置數據發送到第三方詐欺預防平台…",
+    "source": "The Verge"
   },
   "steve_ideas": [],
   "history": {
@@ -21673,6 +21679,89 @@
         "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
         "summary": "從蘋果公司一再推遲 Siri AI 到 OpenAI 混亂的「超級應用程式」發布，以下是關閉的人工智慧專案…",
         "source": "TechCrunch"
+      },
+      "steve_ideas": []
+    },
+    "2027-01-02": {
+      "news": [
+        {
+          "title": "普勞德說駭客可能已經訪問了你的私人錄音和對話",
+          "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "summary": "有人用 Plaud AI 錄音機來錄音你嗎？駭客現在可能擁有完整的錄音…",
+          "source": "The Verge"
+        },
+        {
+          "title": "Anthropic 表示，它「無意」將聊天和位置資料發送給第三方",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "summary": "Anthropic 表示，它「無意中」將Claude的聊天標題和位置數據發送到第三方詐欺預防平台…",
+          "source": "The Verge"
+        },
+        {
+          "title": "滿足 2027 年新技術法規",
+          "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "summary": "截至今天，許多州的人工智慧和社交媒體用戶都生活在旨在限制線上心理健康危害的新規則之下…",
+          "source": "The Verge"
+        },
+        {
+          "title": "如果您堅持使用社群媒體，如何重新掌控您的訊息流",
+          "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "summary": "退出社群媒體說來容易做來難。但是，如果您厭倦了自己的動態並且不准備放棄社交我…",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "直到呼吸感覺良好為止",
+          "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+          "summary": "“农场里可能发生凶杀案，”赫胥黎在墙上的屏幕上说道。 「三名嫌疑人，他們都還在現場。來吧，庫…",
+          "source": "MIT Tech"
+        }
+      ],
+      "tools": [
+        {
+          "title": "斯科普 (Skope)",
+          "link": "https://www.producthunt.com/products/skope-4",
+          "desc": "為您的 AI 代理提供設計品味 討論 |關聯",
+          "title_en": "Skope"
+        },
+        {
+          "title": "杜特蒂 (DoTell)",
+          "link": "https://www.producthunt.com/products/dotell",
+          "desc": "人工智慧繪製出你的想法的無盡畫布關聯",
+          "title_en": "DoTell"
+        },
+        {
+          "title": "圖形化 (Graphify)",
+          "link": "https://www.producthunt.com/products/graphify-4",
+          "desc": "Shared context for your team and AI coding agents Discussion | Link",
+          "title_en": "Graphify"
+        },
+        {
+          "title": "小米機器人2 (Xiaomi-Robotics-2)",
+          "link": "https://www.producthunt.com/products/xiaomi",
+          "desc": "一個 AI 模型可用於 200 多個現實世界的機器人任務關聯",
+          "title_en": "Xiaomi-Robotics-2"
+        },
+        {
+          "title": "近江組隊 (Omi TeamUp)",
+          "link": "https://www.producthunt.com/products/omi-teamup",
+          "desc": "AI隊友與自己的電腦討論|關聯",
+          "title_en": "Omi TeamUp"
+        }
+      ],
+      "suniverse_news": [],
+      "suniverse_tools": [],
+      "major": [
+        {
+          "title": "Anthropic 表示，它「無意」將聊天和位置資料發送給第三方",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "summary": "Anthropic 表示，它「無意中」將Claude的聊天標題和位置數據發送到第三方詐欺預防平台…",
+          "source": "The Verge"
+        }
+      ],
+      "pick": {
+        "title": "Anthropic 表示，它「無意」將聊天和位置資料發送給第三方",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "summary": "Anthropic 表示，它「無意中」將Claude的聊天標題和位置數據發送到第三方詐欺預防平台…",
+        "source": "The Verge"
       },
       "steve_ideas": []
     }
